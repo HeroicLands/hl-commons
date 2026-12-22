@@ -1,0 +1,99 @@
+contentPackage: commons
+packageKind: modules
+userAgentUrl: https://www.heroiclands.org/
+
+authors:
+    - name: Tom Rodriguez
+      email: toasty@heroiclands.org
+      discord: toasty#8538
+
+stats:
+    lastModifiedBy: commonsbuild0000
+
+compatibility:
+    minimum: "14.359"
+    verified: "14.367"
+
+# This module depends on no game system and ships no `requiresSystem`, so a
+# world loads whichever of the item packs matches the system it runs.
+systems:
+    hm3:
+        manifest: https://github.com/HeroicLands/HarnMaster-3-FoundryVTT/releases/download/v1.6.5/system.json
+        compatibility:
+            verified: "1.6.5"
+    sohl:
+        manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.10/system.json
+        compatibility:
+            verified: "0.8.10"
+
+# Each system's own Item catalog is extracted as a resolution source, pinned to
+# the `verified` version beside it.
+relationships:
+    systems:
+        - id: sohl
+          type: system
+          manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.10/system.json
+          compatibility:
+              verified: "0.8.10"
+          itemCatalog: true
+        - id: hm3
+          type: system
+          manifest: https://github.com/HeroicLands/HarnMaster-3-FoundryVTT/releases/download/v1.6.5/system.json
+          compatibility:
+              verified: "1.6.5"
+          itemCatalog: true
+
+itemBuilders: [sohl, hm3]
+
+# `journals` is undivided by system: the text of an item compiles into a
+# JournalEntry, which is not a system-specific document. Each item pack holds
+# the Foundry items one system builds from the same notes.
+packs:
+    - name: items-hm3
+      label: Items
+      type: Item
+      system: hm3
+    - name: items-sohl
+      label: Items
+      type: Item
+      system: sohl
+    - name: journals
+      label: Journals
+      type: JournalEntry
+      default: true
+
+site:
+    assets: https://cdn.heroiclands.org
+
+    description: HeroicLands Common Items, the gear, afflictions and conditions shared by every setting and game system.
+
+    notfound:
+        tagline: This site has no page at
+        sitenoun: site
+        links:
+            - title: HeroicLands Common Items
+              url: /
+              text: What the module is, and how to install it.
+
+packageBuild:
+    assets:
+        - { from: LICENSE.md, to: LICENSE.md }
+        - { from: LICENSE, to: LICENSE }
+        - { from: assets/LICENSE, to: assets/LICENSE }
+        - { from: README.md, to: README.md }
+
+    manifest:
+        descriptionHtml: HeroicLands Common Items, the gear, afflictions and conditions shared by every setting and game system.
+        title: HeroicLands Common Items
+        license: LICENSE.md
+        readme: README.md
+        packFolders:
+            - name: HeroicLands Common Items
+              sorting: m
+              color: "#3d5a80"
+              packs:
+                  - items-hm3
+                  - items-sohl
+                  - journals
+        flags:
+            allowBugReporter: true

@@ -1,0 +1,17 @@
+{
+    "$schema": "https://unpkg.com/@changesets/config@4.0.0/schema.json",
+    "changelog": [
+        "@heroiclands/package-build/changelog",
+        {
+            "labels": ["Compendiums", "Website"]
+        }
+    ],
+    "commit": true,
+    "baseBranch": "main",
+    "privatePackages": {
+        "version": true,
+        "tag": false
+    },
+    "updateInternalDependencies": "patch",
+    "ignore": []
+}
