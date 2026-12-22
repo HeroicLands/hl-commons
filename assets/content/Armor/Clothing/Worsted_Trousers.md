@@ -1,0 +1,30 @@
+---
+shortcode: wtrsr
+name: {full: Worsted Trousers}
+type: armorgear
+description: "Tightly-spun wool trousers; warm, durable leg wear."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
+  armorType: Trousers
+  detailMaterial: Worsted
+  material: Cloth
+  weight: 1.6
+  value: 95
+  durability: 9
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations:
+      flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]
+      rigid: []
+    protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Made from tightly-spun wool fibers, Worsted Trousers offer warmth and durability. They are versatile and suitable for various activities and weather conditions, providing a reliable and stylish option.

@@ -1,0 +1,30 @@
+---
+shortcode: slslgsh
+name: {full: Sealskin Longshirt}
+type: armorgear
+description: "Waterproof seal-fur shirt; extended coverage for wet climates."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
+  armorType: Longshirt
+  detailMaterial: Sealskin
+  material: Leather
+  weight: 7.6
+  value: 520
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Leather
+    locations:
+      flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc, plvisloc]
+      rigid: []
+    protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Water-resistant and warm, the Sealskin Longshirt is ideal for harsh, wet, and cold environments. It offers excellent protection against the elements while providing comfort.

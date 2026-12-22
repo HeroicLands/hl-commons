@@ -1,8 +1,8 @@
 ---
 shortcode: miscgear
-name: {full: "Misc Gear"}
+name: {full: "Misc_Gear"}
 type: folder
-data: {color: "#808080"}
+data: {parent: possessions, color: "#6B8E23"}
 ---
 
-This folder holds the notes for everyday gear that is not a weapon or armor.
+This folder gathers miscellaneous gear that fits none of the weapon, armor or projectile folders. It is divided into subfolders by kind of equipment, among them cooking, lighting, food, tack, instruments, scribe's tools, religious items and jewelry.

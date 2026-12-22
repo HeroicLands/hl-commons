@@ -1,0 +1,28 @@
+---
+shortcode: emntl
+name: {full: Ermine Mantle}
+type: armorgear
+description: "White ermine mantle signifying wealth and elite nobility."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-cape
+  armorType: Mantle
+  detailMaterial: Ermine
+  material: Leather
+  weight: 2
+  value: 505
+  durability: 7
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Leather
+    locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc], rigid: []}
+    protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+The Ermine Mantle, crafted from soft white ermine fur, signifies wealth and nobility. It provides excellent insulation and a plush texture, ideal for elite individuals needing both warmth and a show of prestige.

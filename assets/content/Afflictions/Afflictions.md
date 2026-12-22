@@ -1,0 +1,96 @@
+---
+shortcode: affliction
+name: {full: Afflictions}
+type: doc
+subType: reference
+description: "Diseases, curses, poisons, and other ailments."
+---
+
+Diseases, curses, poisons, and other ailments.
+
+An **affliction** is a hostile agent with a course of its own: it is contracted,
+it runs, and it ends in cure, in a lasting condition, or in death. A **trauma**
+is a state the body or mind is left in, graded rather than contracted. The
+catalogues below cover both — the afflictions a character can contract, and the
+trauma whose forms are written as content rather than raised by an event at the
+table.
+
+## Disease
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'affliction'
+  AND subType = 'disease'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
+ORDER BY name.full COLLATE NOCASE
+```
+
+## Poison/Toxin
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'affliction'
+  AND subType = 'poisontoxin'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
+ORDER BY name.full COLLATE NOCASE
+```
+
+## Privation
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'trauma'
+  AND data.category = 'physprivations'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
+ORDER BY name.full COLLATE NOCASE
+```
+
+Privations are one family of physical condition.
+
+## Fatigue
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'trauma'
+  AND subType = 'fatigue'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
+ORDER BY name.full COLLATE NOCASE
+```
+
+## Fear
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'trauma'
+  AND subType = 'fear'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
+ORDER BY name.full COLLATE NOCASE
+```
+
+## Psychological Condition
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'trauma'
+  AND subType = 'psycond'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
+ORDER BY name.full COLLATE NOCASE
+```

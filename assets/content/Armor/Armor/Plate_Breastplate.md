@@ -1,0 +1,31 @@
+---
+shortcode: plbreast
+name: {full: Plate Breastplate}
+type: armorgear
+description: "Steel plate protecting torso; cornerstone of knightly armor."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-breastplate
+  armorType: Breastplate
+  detailMaterial: Plate
+  material: Plate
+  weight: 4.6
+  value: 240
+  durability: 14
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Plate
+    locations:
+      flexible: []
+      rigid: [thrxloc, abdmnloc]
+      facing: [{location: thrxloc, side: front}, {location: abdmnloc, side: front}]
+    protectionBase: {blunt: 6, edged: 11, piercing: 9, fire: 5}
+    encumbrance: 5
+    perceptionPenaltyBase: 0
+---
+
+Made from solid steel, the Plate Breastplate provides maximum torso protection. It’s the cornerstone of knightly armor, designed to deflect blows and prevent penetration from weapons, though it sacrifices mobility for defense.

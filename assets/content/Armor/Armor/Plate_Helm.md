@@ -1,0 +1,28 @@
+---
+shortcode: phlm
+name: {full: Plate Helm}
+type: armorgear
+description: "Plain steel skullcap helm; covers the crown alone and leaves the face open."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-crestedhelmet
+  armorType: Helm
+  detailMaterial: Plate
+  material: Plate
+  weight: 3
+  value: 80
+  durability: 14
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Plate
+    locations: {flexible: [], rigid: [skullloc]}
+    protectionBase: {blunt: 6, edged: 11, piercing: 9, fire: 5}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+A plain steel bowl covering the crown of the head, raised from a single plate or riveted from two halves along a central ridge. It leaves the face and ears open, which costs protection but keeps sight and hearing clear — and so carries none of the perception penalty a closed helm does. Every soldier who can afford steel at all owns one of these before anything more elaborate.

@@ -1,0 +1,30 @@
+---
+shortcode: khlfhelm
+name: {full: Kûrbúl Halfhelm}
+type: armorgear
+description: "Leather helm covering head and jawline with styled design and reduced weight."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-barbute
+  armorType: Halfhelm
+  detailMaterial: Kûrbúl
+  material: Kûrbúl
+  weight: 2.7
+  value: 35
+  durability: 13
+  craft: {skill: wpnc, secondary: [hide]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Kûrbúl
+    locations:
+      flexible: []
+      rigid: [skullloc, jawloc, lcheekloc, rcheekloc, learloc, rearloc, mouthloc, noseloc]
+    protectionBase: {blunt: 4, edged: 6, piercing: 5, fire: 4}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+The Kûrbúl Halfhelm, made from treated leather, covers the top of the head and down to the jawline, offering moderate protection and reduced weight. It is decorated with intricate designs, combining function with a stylish appearance.

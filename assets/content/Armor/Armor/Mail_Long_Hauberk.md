@@ -1,0 +1,43 @@
+---
+shortcode: mlhbk
+name: {full: Mail Long Hauberk}
+type: armorgear
+description: "Lengthy metal ring torso armor for extended leg protection."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-chainmail
+  armorType: Long Hauberk
+  detailMaterial: Mail
+  material: Mail
+  weight: 28.8
+  value: 960
+  durability: 13
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Mail
+    locations:
+      flexible: []
+      rigid:
+        - lshldloc
+        - rshldloc
+        - lupaloc
+        - rupaloc
+        - lelbloc
+        - relbloc
+        - lfraloc
+        - rfraloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+        - lthghloc
+        - rthghloc
+    protectionBase: {blunt: 2, edged: 8, piercing: 7, fire: 3}
+    encumbrance: 20
+    perceptionPenaltyBase: 0
+---
+
+The Mail Long Hauberk is a lengthy chainmail shirt offering significant protection for the torso and upper legs. Its interlinked metal rings provide excellent defense against slashes and thrusts while maintaining flexibility.

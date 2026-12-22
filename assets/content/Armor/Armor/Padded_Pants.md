@@ -1,0 +1,30 @@
+---
+shortcode: ppant
+name: {full: Padded Pants}
+type: armorgear
+description: "Cushioned leg covering providing warmth under armor or standalone."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
+  armorType: Pants
+  detailMaterial: Padded
+  material: Padded
+  weight: 3.1
+  value: 80
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Padded
+    locations:
+      flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]
+      rigid: []
+    protectionBase: {blunt: 2, edged: 2, piercing: 1, fire: 2}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Padded Pants offer cushioning and warmth, ideal for wear under other armor or on their own. They provide comfort and added protection, suitable for both combat and everyday use.

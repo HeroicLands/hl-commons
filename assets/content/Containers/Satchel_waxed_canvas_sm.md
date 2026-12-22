@@ -1,0 +1,20 @@
+---
+shortcode: satchwcsm
+name: {full: "Satchel, waxed canvas, sm"}
+type: containergear
+description: "Small waxed canvas shoulder bag; sheds rain."
+tags: []
+data:
+  kind: container
+  icon: sohl-none-icon-knapsack
+  weight: 0.6
+  value: 2
+  quality: 0
+  durability: 8
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 10}}
+---
+
+Canvas worked through with wax and oil, cut into a small flap-closed shoulder bag. Rain beads and runs off it where plain canvas would soak through, at the cost of some weight, a higher price, and a garment that will take light near a fire.

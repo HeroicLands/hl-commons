@@ -49,10 +49,12 @@ itemBuilders: [sohl, hm3]
 # JournalEntry, which is not a system-specific document. Each item pack holds
 # the Foundry items one system builds from the same notes.
 packs:
+    # No note carries an `hm3:` block, so this pack compiles empty.
     - name: items-hm3
       label: Items
       type: Item
       system: hm3
+      mayBeEmpty: true
     - name: items-sohl
       label: Items
       type: Item
@@ -81,6 +83,11 @@ packageBuild:
         - { from: LICENSE, to: LICENSE }
         - { from: assets/LICENSE, to: assets/LICENSE }
         - { from: README.md, to: README.md }
+
+    # Matches the SoHL system: every icon's default-black fill is rewritten to
+    # follow the Foundry theme, so a module icon and a system icon sitting in
+    # the same compendium listing look the same.
+    assetTransform: ./utils/svg-theme.mjs
 
     manifest:
         descriptionHtml: HeroicLands Common Items, the gear, afflictions and conditions shared by every setting and game system.

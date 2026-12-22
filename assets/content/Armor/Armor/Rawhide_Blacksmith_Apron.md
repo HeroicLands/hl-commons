@@ -1,0 +1,28 @@
+---
+shortcode: rhapr
+name: {full: Rawhide Blacksmith Apron}
+type: armorgear
+description: "Thick hide apron; guards against forge-spark and heat."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-cook
+  armorType: Blacksmith Apron
+  detailMaterial: Rawhide
+  material: Leather
+  weight: 7.6
+  value: 195
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Leather
+    locations: {flexible: [thrxloc, abdmnloc, plvisloc, lthghloc, rthghloc], rigid: []}
+    protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+The Rawhide Blacksmith Apron is built for heavy-duty protection. Thick and rugged, it guards against sparks, heat, and sharp objects, making it the go-to choice for blacksmiths and other metalworkers who need serious armor for their craft.

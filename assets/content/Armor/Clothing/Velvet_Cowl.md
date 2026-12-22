@@ -1,0 +1,28 @@
+---
+shortcode: vcowl
+name: {full: Velvet Cowl}
+type: armorgear
+description: "Soft plush velvet cowl; elegant, luxury garment for formal occasions."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-hood
+  armorType: Cowl
+  detailMaterial: Velvet
+  material: Cloth
+  weight: 0.3
+  value: 25
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations: {flexible: [skullloc, neckloc], rigid: []}
+    protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Soft and plush, the Velvet Cowl exudes elegance and luxury. While not exceptionally durable, it’s perfect for formal settings and individuals of high status looking for a touch of refinement.

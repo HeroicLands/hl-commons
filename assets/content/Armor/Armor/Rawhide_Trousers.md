@@ -1,0 +1,30 @@
+---
+shortcode: rhtrsr
+name: {full: Rawhide Trousers}
+type: armorgear
+description: "Thick untanned hide leg-wear for rough labor and harsh climates."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
+  armorType: Trousers
+  detailMaterial: Rawhide
+  material: Leather
+  weight: 6.2
+  value: 156
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Leather
+    locations:
+      flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]
+      rigid: []
+    protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Rawhide Trousers cover the leg from pelvis to calf in thick untanned hide. They are stiff, heavy and slow to soften, and they stand up to thorn, rock and weather that would ruin a tanned garment — worn by those who work rough ground rather than by those who care how they look doing it.

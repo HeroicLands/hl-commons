@@ -1,0 +1,41 @@
+---
+shortcode: rstnc
+name: {full: Russet Sleeved Tunic}
+type: armorgear
+description: "Reddish-brown wool tunic; full-arm coverage for warmth."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
+  armorType: Sleeved Tunic
+  detailMaterial: Russet
+  material: Cloth
+  weight: 1.3
+  value: 60
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - lupaloc
+        - rupaloc
+        - lelbloc
+        - relbloc
+        - lfraloc
+        - rfraloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+      rigid: []
+    protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Crafted from coarse wool dyed reddish-brown, the Russet Sleeved Tunic offers warmth and durability. It is practical for colder weather and rougher environments, providing reliable coverage.

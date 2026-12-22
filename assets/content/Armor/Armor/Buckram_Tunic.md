@@ -1,0 +1,39 @@
+---
+shortcode: btunic
+name: {full: Buckram Tunic}
+type: armorgear
+description: "Stiff buckram tunic offering durability and reliable rigid protection."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
+  armorType: Tunic
+  detailMaterial: Buckram
+  material: Cloth
+  weight: 2.3
+  value: 45
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Cloth
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - lupaloc
+        - rupaloc
+        - lelbloc
+        - relbloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+      rigid: []
+    protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+The Buckram Tunic is stiff and structured, crafted from coarse cloth stiffened with glue. It offers durability and a reliable fit, suitable for tasks requiring a more rigid garment.

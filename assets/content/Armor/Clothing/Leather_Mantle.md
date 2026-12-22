@@ -1,0 +1,28 @@
+---
+shortcode: ltmntl
+name: {full: Leather Mantle}
+type: armorgear
+description: "Rugged leather outer garment protecting against elements for travelers."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-cape
+  armorType: Mantle
+  detailMaterial: Leather
+  material: Leather
+  weight: 2.1
+  value: 170
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Leather
+    locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc], rigid: []}
+    protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+A Leather Mantle combines rugged style with moderate protection against wind and light rain. It’s an excellent choice for adventurers and travelers who need an outer garment that can withstand the elements.

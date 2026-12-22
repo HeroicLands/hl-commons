@@ -1,0 +1,51 @@
+---
+shortcode: wxcvcloak
+name: {full: Waxed Canvas Cloak}
+type: armorgear
+description: "Wax-impregnated canvas cloak turning rain and spray."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-cloak
+  armorType: Cloak
+  detailMaterial: Waxed Canvas
+  material: Cloth
+  weight: 2.6
+  value: 45
+  durability: 12
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Cloth
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+        - lthghloc
+        - rthghloc
+        - lkneeloc
+        - rkneeloc
+        - lcalfloc
+        - rcalfloc
+      rigid: []
+      facing:
+        - {location: thrxloc, side: back}
+        - {location: abdmnloc, side: back}
+        - {location: plvisloc, side: back}
+        - {location: lthghloc, side: back}
+        - {location: rthghloc, side: back}
+        - {location: lkneeloc, side: back}
+        - {location: rkneeloc, side: back}
+        - {location: lcalfloc, side: back}
+        - {location: rcalfloc, side: back}
+    protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 0}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+The Waxed Canvas Cloak is heavy hemp cloth worked through with wax and oil until it turns water. Sailors and long-road travellers prize it in foul weather. It is heavier and dearer than plain canvas, and it takes light readily — a hazard near open flame.

@@ -1,0 +1,51 @@
+---
+shortcode: lclk
+name: {full: Linen Cloak}
+type: armorgear
+description: "Breathable outer garment protecting from sun without causing overheating."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
+  armorType: Cloak
+  detailMaterial: Linen
+  material: Cloth
+  weight: 0.4
+  value: 18
+  durability: 5
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+        - lthghloc
+        - rthghloc
+        - lkneeloc
+        - rkneeloc
+        - lcalfloc
+        - rcalfloc
+      rigid: []
+      facing:
+        - {location: thrxloc, side: back}
+        - {location: abdmnloc, side: back}
+        - {location: plvisloc, side: back}
+        - {location: lthghloc, side: back}
+        - {location: rthghloc, side: back}
+        - {location: lkneeloc, side: back}
+        - {location: rkneeloc, side: back}
+        - {location: lcalfloc, side: back}
+        - {location: rcalfloc, side: back}
+    protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Light and breathable, the Linen Cloak is perfect for warmer climates. It offers a bit of sun protection without causing the wearer to overheat, making it ideal for casual strolls or outdoor work during mild weather.

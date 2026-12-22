@@ -1,0 +1,28 @@
+---
+shortcode: rswd
+name: {full: Russet Swaddle}
+type: armorgear
+description: "Reddish-brown wool wrap; infant comfort in cold."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
+  armorType: Swaddle
+  detailMaterial: Russet
+  material: Cloth
+  weight: 0.5
+  value: 25
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations: {flexible: [lcalfloc, rcalfloc, lfootloc, rfootloc], rigid: []}
+    protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Crafted from coarse wool dyed reddish-brown, the Russet Swaddle offers warmth and durability. It’s practical for cooler climates, providing reliable coverage and coziness for infants.

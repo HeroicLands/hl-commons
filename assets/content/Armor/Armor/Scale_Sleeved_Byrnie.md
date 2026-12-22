@@ -1,0 +1,40 @@
+---
+shortcode: sslbyrn
+name: {full: Scale Sleeved Byrnie}
+type: armorgear
+description: "Scale-armored torso and arms; sleeves add shoulder and arm coverage."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-scalemail
+  armorType: Sleeved Byrnie
+  detailMaterial: Scale
+  material: Scale
+  weight: 22
+  value: 400
+  durability: 14
+  craft: {skill: wpnc, secondary: [hide, mtlc]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Scale
+    locations:
+      flexible: []
+      rigid:
+        - lshldloc
+        - rshldloc
+        - lupaloc
+        - rupaloc
+        - lelbloc
+        - relbloc
+        - lfraloc
+        - rfraloc
+        - thrxloc
+        - abdmnloc
+    protectionBase: {blunt: 4, edged: 8, piercing: 5, fire: 5}
+    encumbrance: 15
+    perceptionPenaltyBase: 0
+---
+
+The Scale Sleeved Byrnie, consisting of overlapping metal scales sewn onto a fabric or leather backing, provides strong protection for the torso and arms. It maintains flexibility, suitable for various combat scenarios.

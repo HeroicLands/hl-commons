@@ -1,0 +1,28 @@
+---
+shortcode: slsshirt
+name: {full: Sealskin Shirt}
+type: armorgear
+description: "Waterproof seal-fur shirt; basic upper-body weather protection."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
+  armorType: Shirt
+  detailMaterial: Sealskin
+  material: Leather
+  weight: 5.8
+  value: 400
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Leather
+    locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc], rigid: []}
+    protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Water-resistant and warm, the Sealskin Shirt is ideal for harsh, wet, and cold environments. It offers excellent protection against the elements while providing comfort for seafaring folk or those living in extreme conditions.

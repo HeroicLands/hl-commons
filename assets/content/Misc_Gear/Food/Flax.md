@@ -1,0 +1,21 @@
+---
+shortcode: flax
+name: {full: Flax}
+type: miscgear
+description: "Dried stalks; raw material of linen, seeds press for oil and meal."
+tags: [food]
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  weight: 60
+  value: 3
+  quality: 0
+  durability: 0
+  craft: {skill: agri, secondary: []}
+  templatePriority: 0
+  packFolder: food
+sohl: {}
+---
+
+A bushel of dried flax stalks, woody and fibrous, ready for retting or scutching by a fiber-worker. Flax is the raw material of linen; a merchant trades the harvest by weight to weavers and rope-makers. The seeds are also valuable for oil and meal, pressed by a chandler or miller and used in cooking, lamps, and as a purgative tonic.

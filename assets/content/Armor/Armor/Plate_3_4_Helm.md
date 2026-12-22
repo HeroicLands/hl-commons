@@ -1,0 +1,30 @@
+---
+shortcode: pl34hlm
+name: {full: Plate ¾-Helm}
+type: armorgear
+description: "Steel helm covering crown and face; knight-favored with narrow sight-slit."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-crestedhelmet
+  armorType: 3/4-Helm
+  detailMaterial: Plate
+  material: Plate
+  weight: 5.3
+  value: 140
+  durability: 14
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Plate
+    locations:
+      flexible: []
+      rigid: [skullloc, jawloc, lcheekloc, rcheekloc, learloc, rearloc, mouthloc, noseloc]
+    protectionBase: {blunt: 6, edged: 11, piercing: 9, fire: 5}
+    encumbrance: 0
+    perceptionPenaltyBase: -5
+---
+
+The Plate 3/4-Helm is crafted from solid steel and covers the head and most of the face, leaving only a narrow slit for visibility. It is a mainstay for knights and heavily armored warriors, offering maximum protection. The helm is often adorned with simple engravings and a smooth, polished surface that reflects the sun on the battlefield, intimidating foes with its robust appearance.

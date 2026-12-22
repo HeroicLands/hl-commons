@@ -1,0 +1,21 @@
+---
+shortcode: traphuntin2
+name: {full: "Trap, hunting, small"}
+type: miscgear
+description: "Compact gin-trap for rabbit and hare; sets a dozen along warren paths."
+tags: [expedition]
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  weight: 2
+  value: 30
+  quality: 0
+  durability: 8
+  craft: {skill: mtlc, secondary: []}
+  templatePriority: 0
+  packFolder: expedition
+sohl: {}
+---
+
+A compact iron gin-trap, forged for rabbit and hare, its spring-jaw closing on legs or neck. Lighter than the large trap, a hunter or trapper sets a dozen of them along a warren or woodland path. Most catch their game; when the snare is reset, a skilled woodsman can make a living from the fur and meat.

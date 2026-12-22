@@ -1,0 +1,39 @@
+---
+shortcode: lscoat
+name: {full: Linen Surcoat}
+type: armorgear
+description: "Light breathable outer layer suitable for warm weather casual wear."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
+  armorType: Surcoat
+  detailMaterial: Linen
+  material: Cloth
+  weight: 0.7
+  value: 30
+  durability: 5
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+        - lthghloc
+        - rthghloc
+        - lkneeloc
+        - rkneeloc
+      rigid: []
+    protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Light and breathable, the Linen Surcoat is perfect for warm weather. It offers comfort and ease of movement, suitable for casual wear and outdoor activities.

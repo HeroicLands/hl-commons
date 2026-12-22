@@ -1,0 +1,21 @@
+---
+shortcode: saltsack
+name: {full: "Salt, sack"}
+type: miscgear
+description: "Bulk coarse crystals, preserves a dozen fish or full ham."
+tags: [food]
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  weight: 51
+  value: 10
+  quality: 0
+  durability: 0
+  craft: {skill: mnrl, secondary: []}
+  templatePriority: 0
+  packFolder: food
+sohl: {}
+---
+
+A large sack holds bulk salt, a bushel's worth of coarse crystals used by merchants, salters, and provisioning officers. Such quantities are stored in cool cellars where salt will not cake, and parceled out in smaller measures to cooks and curers. A single sack is enough to preserve a dozen fish or a full ham, making it a valuable trade good and hedge against scarcity.

@@ -1,0 +1,51 @@
+---
+shortcode: hsclk
+name: {full: Homespun Cloak}
+type: armorgear
+description: "Practical homemade cloak providing basic weather protection."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
+  armorType: Cloak
+  detailMaterial: Homespun
+  material: Cloth
+  weight: 0.4
+  value: 11
+  durability: 5
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+        - lthghloc
+        - rthghloc
+        - lkneeloc
+        - rkneeloc
+        - lcalfloc
+        - rcalfloc
+      rigid: []
+      facing:
+        - {location: thrxloc, side: back}
+        - {location: abdmnloc, side: back}
+        - {location: plvisloc, side: back}
+        - {location: lthghloc, side: back}
+        - {location: rthghloc, side: back}
+        - {location: lkneeloc, side: back}
+        - {location: rkneeloc, side: back}
+        - {location: lcalfloc, side: back}
+        - {location: rcalfloc, side: back}
+    protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+The Homespun Cloak is a practical and simple garment woven from homemade fabric. It provides basic protection against the elements, making it suitable for peasants and everyday wearers who need a reliable, no-frills outer layer.

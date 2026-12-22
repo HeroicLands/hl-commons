@@ -1,0 +1,43 @@
+---
+shortcode: ccoat
+name: {full: Cloth Coat}
+type: armorgear
+description: "Simple cloth coat providing comfort and warmth for everyday use."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
+  armorType: Coat
+  detailMaterial: Cloth
+  material: Cloth
+  weight: 3.2
+  value: 65
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Cloth
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - lupaloc
+        - rupaloc
+        - lelbloc
+        - relbloc
+        - lfraloc
+        - rfraloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+        - lthghloc
+        - rthghloc
+      rigid: []
+    protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+A simple, versatile Cloth Coat made from various softer fabrics offers basic comfort and warmth. It’s suitable for everyday wear, perfect for a wide range of casual activities.

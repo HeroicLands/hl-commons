@@ -1,0 +1,47 @@
+---
+shortcode: ldress
+name: {full: Linen Dress}
+type: armorgear
+description: "Light breathable torso garment perfect for warm weather activities."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-dress
+  armorType: Dress
+  detailMaterial: Linen
+  material: Cloth
+  weight: 1
+  value: 40
+  durability: 5
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - lupaloc
+        - rupaloc
+        - lelbloc
+        - relbloc
+        - lfraloc
+        - rfraloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+        - lthghloc
+        - rthghloc
+        - lkneeloc
+        - rkneeloc
+        - lcalfloc
+        - rcalfloc
+      rigid: []
+    protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+The Linen Dress is light and breathable, perfect for warm weather. It offers comfort and ease of movement, suitable for day-to-day activities or casual outings.

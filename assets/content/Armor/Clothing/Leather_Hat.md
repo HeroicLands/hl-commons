@@ -1,0 +1,28 @@
+---
+shortcode: lthat
+name: {full: Leather Hat}
+type: armorgear
+description: "Rugged leather head covering providing basic weather protection with adventurer charm."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-pointyhat
+  armorType: Hat
+  detailMaterial: Leather
+  material: Leather
+  weight: 0.4
+  value: 35
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Leather
+    locations: {flexible: [skullloc], rigid: []}
+    protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+The Leather Hat provides a rugged style and basic protection from the elements. Lightweight and versatile, it’s suitable for everyday wear and offers a touch of adventurer's charm.

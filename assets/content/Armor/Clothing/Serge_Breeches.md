@@ -1,0 +1,28 @@
+---
+shortcode: sgbrch
+name: {full: Serge Breeches}
+type: armorgear
+description: "Durable twilled serge breeches for everyday wear and reliable attire."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
+  armorType: Breeches
+  detailMaterial: Serge
+  material: Cloth
+  weight: 0.5
+  value: 10
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations: {flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc], rigid: []}
+    protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+These Serge Breeches are made from a durable, twilled fabric, offering both comfort and resilience. Suitable for a variety of activities, they are a common choice for those who need reliable, everyday attire.

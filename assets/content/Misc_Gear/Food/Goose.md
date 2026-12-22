@@ -1,0 +1,21 @@
+---
+shortcode: goose
+name: {full: Goose}
+type: miscgear
+description: "Plucked rich waterfowl; dark robust meat, rendered fat serves kitchen and lamp."
+tags: [food]
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  weight: 1
+  value: 2
+  quality: 0
+  durability: 0
+  craft: {skill: anmcft, secondary: []}
+  templatePriority: 0
+  packFolder: food
+sohl: {}
+---
+
+Plucked and gutted goose, rich with fat, is favored at autumn feasts and keeps well when smoked over hardwood. The meat is darker and more robust than chicken, and the rendered fat serves both kitchen and lamp. A single bird yields enough for a family meal or becomes jerky for weeks of travel.

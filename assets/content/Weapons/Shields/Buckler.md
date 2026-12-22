@@ -1,0 +1,59 @@
+---
+shortcode: bklr
+name: {full: Buckler}
+type: weapongear
+description: "Small light shield for rapid parries; duelist's off-hand ward."
+tags: []
+data:
+  kind: weapon
+  icon: roundshield
+  category: Shield
+  weight: 3
+  value: 30
+  durability: 9
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: weapons
+sohl:
+  system:
+    heftBase: 8
+    strikeModes:
+      - shortcode: bash
+        type: melee
+        name: Bash
+        assocSkillCode: melee
+        minParts: 1
+        attack: {spread: 4, modifier: 0}
+        impactBase: {numDice: 1, die: 6, modifier: 0, aspect: blunt}
+        traits:
+          meleeMod: 0
+          blockSLMod: 0
+          durabilityMod: 0
+          cxSLMod: 0
+          oppDef: 0
+          impTA: 3
+          AR: 0
+          noAttack: false
+          noBlock: false
+          entangle: false
+          envelop: false
+          couched: false
+          long: false
+          onlyInClose: false
+          shieldMod: 5
+          slow: false
+          thrust: false
+          swung: false
+          halfSword: false
+          bleed: false
+          twoHndLen: 0
+          shaft: false
+          pommel: false
+          noStrMod: false
+          halfImpact: false
+          lowAim: false
+        lengthBase: 1
+        defense: {block: {modifier: 0}, counterstrike: {modifier: 0}}
+---
+
+A small round shield held by a central grip or worn on the forearm, the buckler is light and quick. Its narrow face suits rapid parries and punches; duellists and swordsmen favor it for one-handed blade work, using the buckler's weight and rim to deflect cuts and thrust the boss at close range.

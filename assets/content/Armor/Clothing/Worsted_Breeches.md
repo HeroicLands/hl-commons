@@ -1,0 +1,28 @@
+---
+shortcode: wbrch
+name: {full: Worsted Breeches}
+type: armorgear
+description: "Tightly-spun wool breeches; durable, comfortable for regular wear."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
+  armorType: Breeches
+  detailMaterial: Worsted
+  material: Cloth
+  weight: 0.7
+  value: 45
+  durability: 9
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations: {flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc], rigid: []}
+    protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Worsted Breeches are made from tightly-spun wool fibers, providing a durable yet comfortable garment. They are ideal for those in need of attire that looks good and holds up under regular wear and tear.

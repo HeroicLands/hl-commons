@@ -1,0 +1,27 @@
+---
+shortcode: ptnnars
+name: {full: Lotus Ease, en: ["Potion, Narcotic, Strong"]}
+type: concoctiongear
+subType: exotic
+description: "Deep amber golden liquid; brings great peace and calm."
+tags: [strong-elixir]
+data:
+  kind: potion
+  icon: icon-potion
+  weight: 0.25
+  value: 48
+  quality: 0
+  durability: 5
+  templatePriority: null
+  packFolder: strong
+sohl: {system: {potency: "strong", strength: 0}}
+
+# hmk:
+#   name: "Potion, Narcotic, Strong"
+---
+
+Lotus Ease is a deep amber liquid that seems almost golden when held to candlelight, thick enough that it clings to the sides of its container. The scent is far more potent than the mild variety—sweet and heavy, with underlayers of bitter almond and something faintly metallic. A small sip induces immediate numbness in the mouth, and the herbalist who handles it too carelessly may find themselves drowsy for hours.
+
+Within a single minute, the narcotic takes hold of the imbiber's whole body. Pain dissolves into an almost dreamy absence. The user receives an SV × 2 bonus to Shock Rolls and suffers half that amount (SV × 1) as a penalty to Move, Agility, and Agility-based skills. Limbs become heavy and sluggish, as though moving through deep water. The strong potion lasts four hours, which makes it dangerous for those who must move swiftly or dodge threats. Many warriors report feeling invulnerable on this draft, and that false confidence has killed many of them.
+
+Users speak of euphoria, a disconnection from the world almost as deep as dreaming, combined with a dangerous inability to accurately gauge threats to their bodies.

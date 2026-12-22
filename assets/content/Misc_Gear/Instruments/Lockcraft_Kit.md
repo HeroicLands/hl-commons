@@ -1,0 +1,21 @@
+---
+shortcode: lkcrftkt
+name: {full: Lockcraft Kit}
+type: miscgear
+description: "Leather case with picks, files, hammer, key blanks; locksmith's tools."
+tags: [instruments]
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: instruments
+  weight: 4
+  value: 65
+  quality: 0
+  durability: 4
+  craft: {skill: mtlc, secondary: []}
+  templatePriority: 0
+  packFolder: instruments
+sohl: {}
+---
+
+A leather case holding a locksmith's working tools: multiple grades of picks and tension bars, files for shaping wards, a hammer and drift for pin work, and a small spring-steel blank for casting new keys. Locksmiths, ironworkers, and master craftspeople assemble and carry such kits; legitimate use ranges from making and repairing household locks to crafting secure strongboxes for nobles. Unauthorized possession of such a kit draws suspicion in most towns.

@@ -1,0 +1,29 @@
+---
+shortcode: sgntl
+name: {full: Scale Gauntlets}
+type: armorgear
+description: "Reinforced gloves with sewn metal scales; hand-and-wrist protection."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-gauntlet
+  armorType: Gauntlets
+  detailMaterial: Scale
+  material: Scale
+  weight: 2.8
+  value: 50
+  durability: 14
+  craft: {skill: wpnc, secondary: [hide, mtlc]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Scale
+    locations: {flexible: [], rigid: [lhandloc, rhandloc]}
+    protectionBase: {blunt: 4, edged: 8, piercing: 5, fire: 5}
+    encumbrance: 0
+    encumbranceGroup: arm
+    perceptionPenaltyBase: 0
+---
+
+Scale Gauntlets consist of overlapping metal scales sewn onto a fabric or leather backing. They provide excellent protection and flexibility, suitable for various combat scenarios.

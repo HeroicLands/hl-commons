@@ -1,0 +1,41 @@
+---
+shortcode: qstnc
+name: {full: Quilted Sleeved Tunic}
+type: armorgear
+description: "Padded sleeved tunic; cold-weather garment with full-arm coverage."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
+  armorType: Sleeved Tunic
+  detailMaterial: Quilted
+  material: Quilted
+  weight: 9
+  value: 200
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Quilted
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - lupaloc
+        - rupaloc
+        - lelbloc
+        - relbloc
+        - lfraloc
+        - rfraloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+      rigid: []
+    protectionBase: {blunt: 4, edged: 3, piercing: 2, fire: 3}
+    encumbrance: 5
+    perceptionPenaltyBase: 0
+---
+
+Featuring layers of fabric stitched together, the Quilted Sleeved Tunic offers excellent insulation and comfort. It's suitable for colder climates and provides a bit of extra protection and warmth.

@@ -1,0 +1,28 @@
+---
+shortcode: pmntl
+name: {full: Padded Mantle}
+type: armorgear
+description: "Well-insulated outer garment providing warmth and protection in cold climates."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-cape
+  armorType: Mantle
+  detailMaterial: Padded
+  material: Padded
+  weight: 1.7
+  value: 45
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Padded
+    locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc], rigid: []}
+    protectionBase: {blunt: 2, edged: 2, piercing: 1, fire: 2}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+A Padded Mantle offers excellent insulation and warmth, made with cushioning materials. It’s ideal for cold climates, providing both comfort and protection from harsh weather.

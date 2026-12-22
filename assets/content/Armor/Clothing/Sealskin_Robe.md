@@ -1,0 +1,47 @@
+---
+shortcode: slsrobe
+name: {full: Sealskin Robe}
+type: armorgear
+description: "Water-resistant seal-fur robe; comfort for seafaring folk."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-robe
+  armorType: Robe
+  detailMaterial: Sealskin
+  material: Leather
+  weight: 14
+  value: 950
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Leather
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - lupaloc
+        - rupaloc
+        - lelbloc
+        - relbloc
+        - lfraloc
+        - rfraloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+        - lthghloc
+        - rthghloc
+        - lkneeloc
+        - rkneeloc
+        - lcalfloc
+        - rcalfloc
+      rigid: []
+    protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Water-resistant and warm, the Sealskin Robe is ideal for harsh, wet, and cold environments. It provides excellent protection against the elements, perfect for seafaring folk or those living in extreme conditions.

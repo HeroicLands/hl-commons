@@ -1,0 +1,25 @@
+---
+shortcode: photophb
+name: {full: Photophobia}
+type: trauma
+subType: physcond
+description: "Photophobia is a condition characterized by an intense sensitivity and light."
+tags: []
+data:
+  kind: physcond
+  icon: sohl-none-icon-dread
+  category: physfeature
+  templatePriority: 0
+  packFolder: traumaphysical
+sohl: {system: {category: trait, levelBase: 0}}
+---
+
+Photophobia is a condition characterized by an intense sensitivity and light. People with photophobia may experience a range of symptoms when they are exposed to bright light.
+
+### Behaviors
+
+Wearing sunglasses indoors, keeping lights dim, or avoiding outdoor activities during daylight.
+
+### Physical Symptoms
+
+Squinting, headaches, nausea, dizziness, and pain in the eyes.

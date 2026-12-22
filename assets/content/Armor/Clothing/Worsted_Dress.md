@@ -1,0 +1,47 @@
+---
+shortcode: wdress
+name: {full: Worsted Dress}
+type: armorgear
+description: "Tightly-spun wool dress; durable, versatile garment for activities."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-dress
+  armorType: Dress
+  detailMaterial: Worsted
+  material: Cloth
+  weight: 3.2
+  value: 190
+  durability: 9
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations:
+      flexible:
+        - lshldloc
+        - rshldloc
+        - lupaloc
+        - rupaloc
+        - lelbloc
+        - relbloc
+        - lfraloc
+        - rfraloc
+        - thrxloc
+        - abdmnloc
+        - plvisloc
+        - lthghloc
+        - rthghloc
+        - lkneeloc
+        - rkneeloc
+        - lcalfloc
+        - rcalfloc
+      rigid: []
+    protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Made from tightly-spun wool fibers, the Worsted Dress offers both style and durability. It’s a versatile garment providing warmth and resilience, suitable for various activities and weather conditions.

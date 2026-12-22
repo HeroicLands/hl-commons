@@ -1,0 +1,28 @@
+---
+shortcode: qcui
+name: {full: Quilted Cuisse}
+type: armorgear
+description: "Stitched thigh-guard; adds padding beneath heavier armor."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
+  armorType: Cuisse
+  detailMaterial: Quilted
+  material: Quilted
+  weight: 3.1
+  value: 70
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Quilted
+    locations: {flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc], rigid: []}
+    protectionBase: {blunt: 4, edged: 3, piercing: 2, fire: 3}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+Quilted Cuisse, featuring layers of fabric sewn together, offers excellent insulation and protection for the thighs. It’s suitable for colder climates or added cushioning beneath other armor.

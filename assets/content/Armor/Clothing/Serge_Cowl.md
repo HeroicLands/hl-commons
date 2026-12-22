@@ -1,0 +1,28 @@
+---
+shortcode: sgcowl
+name: {full: Serge Cowl}
+type: armorgear
+description: "Twilled serge cowl; provides warmth and protection for everyday wear."
+tags: []
+data:
+  kind: clothing
+  icon: sohl-none-icon-hood
+  armorType: Cowl
+  detailMaterial: Serge
+  material: Cloth
+  weight: 0.2
+  value: 4
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  system:
+    material: Cloth
+    locations: {flexible: [skullloc, neckloc], rigid: []}
+    protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+The Serge Cowl is made from durable twilled fabric, offering comfort and resilience. It’s suitable for everyday wear, providing reliable protection and a bit of extra warmth.

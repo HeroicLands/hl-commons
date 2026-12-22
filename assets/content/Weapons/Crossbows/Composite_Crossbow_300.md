@@ -1,0 +1,61 @@
+---
+shortcode: ccxbw300
+name: {full: Composite Crossbow 300}
+type: weapongear
+description: "Three-hundred pound windlass-spanned arbalest; wall-breach devastating volley."
+tags: []
+data:
+  kind: weapon
+  icon: sohl-none-icon-crossbow
+  category: Crossbow
+  weight: 9
+  value: 205
+  durability: 12
+  craft: {skill: fltch, secondary: [wood, timb]}
+  templatePriority: 0
+  packFolder: weapons
+sohl:
+  system:
+    heftBase: 0
+    strikeModes:
+      - shortcode: ranged
+        type: missile
+        name: Ranged
+        assocSkillCode: archery
+        minParts: 2
+        attack: {spread: 0, modifier: 0}
+        impactBase: {numDice: 0, die: null, modifier: 6, aspect: piercing}
+        traits:
+          meleeMod: 0
+          blockSLMod: 0
+          durabilityMod: 0
+          cxSLMod: 0
+          oppDef: 0
+          impTA: 0
+          AR: 0
+          noAttack: false
+          noBlock: false
+          entangle: false
+          envelop: false
+          couched: false
+          long: false
+          onlyInClose: false
+          shieldMod: 0
+          slow: false
+          thrust: false
+          swung: false
+          halfSword: false
+          bleed: false
+          twoHndLen: 0
+          shaft: false
+          pommel: false
+          noStrMod: false
+          halfImpact: false
+          lowAim: false
+        projectileType: bolt
+        maxVolleyMult: 4
+        baseRangeBase: 300
+        drawBase: 300
+---
+
+The heaviest arbalest, a horn-and-sinew laminate prod drawing three hundred pounds and spanned only by windlass. Issued to picked crews breaching walls or held in reserve for devastating short-range volleys, this weapon's slow spanning is accepted cost for unmatched penetration against plate and formations. Devastating in close combat at wall-breach and devastating when properly placed.

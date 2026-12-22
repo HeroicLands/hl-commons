@@ -1,0 +1,21 @@
+---
+shortcode: platetin
+name: {full: "Plate, tin"}
+type: miscgear
+description: "Thin stamped tin plate for military camps and common inns; cheap."
+tags: [cooking]
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: cooking
+  weight: 1
+  value: 2
+  quality: 0
+  durability: 3
+  craft: {skill: mtlc, secondary: []}
+  templatePriority: 0
+  packFolder: cooking
+sohl: {}
+---
+
+A thin tin plate, stamped from sheet metal and simple in finish, used in soldiers' mess-tents, military camps, and common inns where cheap, serviceable ware is needed in quantity. Tin is soft—it dents and creases easily—and rust eats at its edges over time, but a new tin plate costs little and replacements come readily. Armies march with trunks of them, and they are passed along to scullery maids who scour and stack them back into formation.

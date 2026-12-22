@@ -1,0 +1,28 @@
+---
+shortcode: bcowl
+name: {full: Buckram Cowl}
+type: armorgear
+description: "Stiff buckram cowl providing durability and rigid head-shoulder coverage."
+tags: []
+data:
+  kind: armor
+  icon: sohl-none-icon-hood
+  armorType: Cowl
+  detailMaterial: Buckram
+  material: Cloth
+  weight: 0.3
+  value: 6
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  system:
+    material: Cloth
+    locations: {flexible: [skullloc, neckloc], rigid: []}
+    protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}
+    encumbrance: 0
+    perceptionPenaltyBase: 0
+---
+
+The Buckram Cowl is stiff and structured, made from coarse cloth stiffened with glue. It offers durability and reliable coverage, suitable for activities requiring a more rigid head and shoulder covering.
