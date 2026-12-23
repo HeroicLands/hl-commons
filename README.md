@@ -33,7 +33,7 @@ This package depends on no game system. It declares the systems it knows in `pac
 
 | System | Version | Manifest                                                                                                                     |
 | ------ | ------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| `sohl` | 0.8.10  | [Song of Heroic Lands](https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.10/system.json) |
+| `sohl` | 0.8.12  | [Song of Heroic Lands](https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.12/system.json) |
 | `hm3`  | 1.6.5   | [HârnMaster 3](https://github.com/HeroicLands/HarnMaster-3-FoundryVTT/releases/download/v1.6.5/system.json)                  |
 
 The module has no `requiresSystem`. A world loads the item pack that matches its system.

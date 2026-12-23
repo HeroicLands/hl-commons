@@ -22,9 +22,9 @@ systems:
         compatibility:
             verified: "1.6.5"
     sohl:
-        manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.10/system.json
+        manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.12/system.json
         compatibility:
-            verified: "0.8.10"
+            verified: "0.8.12"
 
 # Each system's own Item catalog is extracted as a resolution source, pinned to
 # the `verified` version beside it.
@@ -32,9 +32,9 @@ relationships:
     systems:
         - id: sohl
           type: system
-          manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.10/system.json
+          manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.12/system.json
           compatibility:
-              verified: "0.8.10"
+              verified: "0.8.12"
           itemCatalog: true
         - id: hm3
           type: system
