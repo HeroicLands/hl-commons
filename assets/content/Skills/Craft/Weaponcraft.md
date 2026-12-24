@@ -1,0 +1,91 @@
+---
+shortcode: wpnc
+name: {full: Weaponcraft}
+type: skill
+subType: craft
+description: "Forging swords, axes, and weapons with superior balance and performance."
+tags: []
+data: {icon: icon-lorcswordsmithing, category: craft, templatePriority: 0, packFolder: craft}
+sohl:
+  system:
+    skillBaseFormula: sb(attr.dex, attr.str)
+    improveFlag: false
+    combatCategory: none
+    initSkillMult: 0
+    impairedByRoles: [core, vital, manipulator]
+---
+
+Weaponcraft is the making and repair of arms and armor. It is the most exacting of the metal trades because the product is expected to survive being used as intended, and the difference between a sound blade and a brittle one is invisible until somebody is depending on it.
+
+# Crafting {#crafting}
+
+Arms and armor are made by the common crafting routine — workshop, expense, test, result, masterwork rolls, repair. A weaponsmith works in a workshop matching the skill tested below. What follows is what is particular to this bench.
+
+## Weapons
+
+**Expense.**
+
+| Weapon         | Cost | Time | Weapon          | Cost | Time |
+| -------------- | ---- | ---- | --------------- | ---- | ---- |
+| Ball and chain | 6d   | 120h | Maul [w] or [m] | 10d  | 8h   |
+| Bastard sword  | 14d  | 360h | Morningstar     | 9d   | 60h  |
+| Battleaxe      | 9d   | 190h | Net [t]         | 22d  | 80h  |
+| Battlesword    | 22d  | 450h | Pickaxe [m]     | 12d  | 20h  |
+| Broadsword     | 12d  | 240h | Pike            | 15d  | 160h |
+| Buckler        | 7d   | 30h  | Pitchfork [m]   | 4d   | 10h  |
+| Club [w]       | 4d   | 10h  | Poleaxe         | 14d  | 70h  |
+| Dagger         | 3d   | 35h  | Roundshield     | 8d   | 60h  |
+| Estoc          | 11d  | 250h | Scimitar        | 11d  | 270h |
+| Falchion       | 10d  | 230h | Shortsword      | 7d   | 170h |
+| Glaive         | 10d  | 90h  | Sickle [m]      | 3d   | 20h  |
+| Grainflail [m] | 6d   | 25h  | Spear           | 10d  | 80h  |
+| Handaxe        | 12d  | 110h | Staff [w]       | 1d   | 50h  |
+| Hatchet [m]    | 3d   | 10h  | Stick [w]       | 1d   | 10h  |
+| Javelin        | 4d   | 60h  | Tower shield    | 20d  | 130h |
+| Jousting pole  | 2d   | 80h  | Trident         | 10d  | 120h |
+| Kite shield    | 16d  | 100h | Warflail        | 5d   | 110h |
+| Knife [m]      | 3d   | 10h  | Warhammer       | 12d  | 150h |
+| Knight shield  | 14d  | 100h | Whip [h]        | 4d   | 25h  |
+| Lance          | 9d   | 220h | Wood axe [m]    | 9d   | 10h  |
+| Longknife      | 5d   | 200h |                 |      |      |
+| Mace           | 6d   | 140h |                 |      |      |
+
+**Test.** The formula depends on what is being made.
+
+| Mark      | Success Value test                   |
+| --------- | ------------------------------------ |
+| (default) | Weaponcraft (Metalcraft, Mineralogy) |
+| [h]       | Hideworking                          |
+| [m]       | Metalcraft (Woodworking)             |
+| [t]       | Textilecraft (Metalcraft)            |
+| [w]       | Woodworking                          |
+
+**A flaw** costs the weapon one Weapon Quality and one impact for every point of Success Value below 3.
+
+**Masterwork** reads as Weapon Quality and impact — impact being this trade's modifier. Applicable successes are capped at the weapon's base Weapon Quality minus eight, so a WQ 10 weapon takes at most two.
+
+## Armor
+
+Armor follows the same shape, with the test set by the material rather than by the article. Materials and hours are derived from sale price and coverage, with labor capped at the plain grade's price; see the generated armor expense tables.
+
+| Material                         | Success Value test                    |
+| -------------------------------- | ------------------------------------- |
+| Cloth, padded, quilted, gambeson | Textilecraft                          |
+| Leather                          | Hideworking                           |
+| Kurbul                           | Weaponcraft (Hideworking)             |
+| Scale                            | Weaponcraft (Hideworking, Metalcraft) |
+| Mail, plate                      | Weaponcraft (Metalcraft, Mineralogy)  |
+
+**A flaw** costs the article one Armor Quality and one Armor Value — two of each at SV 0 or less.
+
+**Masterwork** reads as Armor Quality and Armor Value in place of weapon quality and impact, and the material itself caps how many successes can actually be applied:
+
+| Material | Max MWS | Material | Max MWS |
+| -------- | ------- | -------- | ------- |
+| Cloth    | 1       | Gambeson | 2       |
+| Leather  | 1       | Kurbul   | 3       |
+| Padded   | 1       | Scale    | 4       |
+| Quilted  | 1       | Mail     | 5       |
+|          |         | Plate    | 5       |
+
+There is only so much that can be done with a quilted coat, however good the tailor.
