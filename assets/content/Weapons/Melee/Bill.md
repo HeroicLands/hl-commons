@@ -1,6 +1,6 @@
 ---
-shortcode: falcstra
-name: {full: Falcastra}
+shortcode: bill
+name: {full: Bill}
 type: weapongear
 description: "Curved-blade polearm for shield-wall sweeping; foot soldier's reach."
 tags: []
@@ -164,4 +164,4 @@ sohl:
         defense: {block: {modifier: 0}, counterstrike: {modifier: 0}}
 ---
 
-A curved single-edged blade hafted to a long shaft, the falcastra is part sword and part axe in conception. The curve of the steel gathers momentum in the downward stroke, and the reach allows a foot soldier to strike from behind the shield-wall’s front rank. Light enough for a trained warrior, heavy enough to cleave through bone.
+A curved single-edged blade hafted to a long shaft, the bill is part sword and part axe in conception. The curve of the steel gathers momentum in the downward stroke, and the reach allows a foot soldier to strike from behind the shield-wall’s front rank. Light enough for a trained warrior, heavy enough to cleave through bone.
