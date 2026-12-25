@@ -6,7 +6,7 @@ description: "Mid-length metal ring shirt offering substantial protection agains
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-willdabeastchainmail
+  icon: icon-willdabeastchainmail
   armorType: Habergeon
   detailMaterial: Mail
   material: Mail

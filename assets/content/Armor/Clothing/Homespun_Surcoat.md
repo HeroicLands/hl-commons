@@ -6,7 +6,7 @@ description: "Simple homemade surcoat providing coverage and practical wear."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lucasmsshirt
+  icon: icon-lucasmsshirt
   armorType: Surcoat
   detailMaterial: Homespun
   material: Cloth

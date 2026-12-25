@@ -6,7 +6,7 @@ description: "Single-wheeled barrow for moving earth, stone, or dung by hand."
 tags: [tack]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: tack
   weight: 24
   value: 10

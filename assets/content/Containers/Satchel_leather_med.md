@@ -6,7 +6,7 @@ description: "Moderate leather shoulder bag with a buckled flap."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 1.1
   value: 4.5
   quality: 0

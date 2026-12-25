@@ -6,7 +6,7 @@ description: "Lightweight leather hand covering offering style and minor protect
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouitegloves
+  icon: icon-delapouitegloves
   armorType: Gloves
   detailMaterial: Leather
   material: Leather

@@ -6,7 +6,7 @@ description: "Indigo or woad-derived; marks official margins and decorative chap
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcinkswirl
+  icon: icon-lorcinkswirl
   category: scribe
   weight: 2
   value: 10

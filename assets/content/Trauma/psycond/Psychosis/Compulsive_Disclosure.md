@@ -7,7 +7,7 @@ description: "Compulsive Disclosure is an urge a person cannot master to tell ot
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psypsychosis
   templatePriority: 0
   packFolder: disorders

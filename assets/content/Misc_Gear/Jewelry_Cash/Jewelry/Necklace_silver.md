@@ -6,7 +6,7 @@ description: "Silver chain or collar; a prosperous household's showpiece, worn o
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: jewelry
   weight: 0.25
   value: 124

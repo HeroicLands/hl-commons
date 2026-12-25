@@ -6,7 +6,7 @@ description: "Young sheep pelt with wool; light, dyes well; pliant warm leather.
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: natural
   weight: 0.75
   value: 2

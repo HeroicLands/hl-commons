@@ -6,7 +6,7 @@ description: "Glazed earthenware plate, eight inches across."
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: cooking
   weight: 2
   value: 3

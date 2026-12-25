@@ -6,7 +6,7 @@ description: "Treated leather chest armor offering agility without sacrificing d
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorcbreastplate
+  icon: icon-lorcbreastplate
   armorType: Breastplate
   detailMaterial: Courbuli
   material: Courbuli

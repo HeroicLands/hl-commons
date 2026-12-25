@@ -6,7 +6,7 @@ description: "Plain treated-leather skullcap helm; covers the crown alone and le
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorccrestedhelmet
+  icon: icon-lorccrestedhelmet
   armorType: Helm
   detailMaterial: Courbuli
   material: Courbuli

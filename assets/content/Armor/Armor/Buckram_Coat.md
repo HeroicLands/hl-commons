@@ -6,7 +6,7 @@ description: "Stiff buckram coat offering durable, reliable outer protection."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lucasmsshirt
+  icon: icon-lucasmsshirt
   armorType: Coat
   detailMaterial: Buckram
   material: Cloth

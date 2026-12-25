@@ -6,7 +6,7 @@ description: "Massive twin-faced forge-hammer for breaching timber, stone, and m
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorcclawhammer
+  icon: icon-lorcclawhammer
   category: Axe
   weight: 6
   value: 25

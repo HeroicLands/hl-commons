@@ -6,7 +6,7 @@ description: "Hog hide thicker than sheep; moderately soft leather for gloves an
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: natural
   weight: 1.75
   value: 5

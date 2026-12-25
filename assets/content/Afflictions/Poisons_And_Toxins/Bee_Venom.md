@@ -7,7 +7,7 @@ description: "Melittin; localized pain and swelling; systemic anaphylaxis in all
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-lorcpoisonbottle
+  icon: icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

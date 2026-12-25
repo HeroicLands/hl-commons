@@ -7,7 +7,7 @@ description: "Sustained weariness from prolonged heat exposure short of heat inj
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-lorcsleepy
+  icon: icon-lorcsleepy
   category: fatigue
   templatePriority: 0
   packFolder: fatigue

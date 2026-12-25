@@ -6,7 +6,7 @@ description: "Beaver fur gloves delivering warmth and luxury for the cold-season
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouitegloves
+  icon: icon-delapouitegloves
   armorType: Gloves
   detailMaterial: Beaver
   material: Leather

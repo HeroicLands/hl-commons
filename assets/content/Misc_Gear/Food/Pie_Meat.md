@@ -6,7 +6,7 @@ description: "Baked dough with minced spiced meat, feeds one hungry traveler dai
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: food
   weight: 0.5
   value: 1

@@ -6,7 +6,7 @@ description: "Water-resistant seal-fur hood; ideal for coastal regions."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorchood
+  icon: icon-lorchood
   armorType: Cowl
   detailMaterial: Sealskin
   material: Leather

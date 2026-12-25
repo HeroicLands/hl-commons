@@ -6,7 +6,7 @@ description: "Stiff hide garment; minimal coverage for rough environments."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-delapouiteloincloth
+  icon: icon-delapouiteloincloth
   armorType: Loincloth
   detailMaterial: Rawhide
   material: Leather

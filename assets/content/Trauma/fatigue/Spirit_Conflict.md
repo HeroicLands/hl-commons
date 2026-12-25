@@ -7,7 +7,7 @@ description: "Acute windedness from spiritual struggle against a contesting enti
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-lorcsleepy
+  icon: icon-lorcsleepy
   category: fatigue
   templatePriority: 0
   packFolder: fatigue

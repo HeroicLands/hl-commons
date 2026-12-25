@@ -6,7 +6,7 @@ description: "Coopered wooden bucket with an iron bail (3 gallons)."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   weight: 10
   value: 3
   quality: 0

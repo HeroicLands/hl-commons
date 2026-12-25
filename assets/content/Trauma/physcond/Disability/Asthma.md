@@ -7,7 +7,7 @@ description: "Asthma is a chronic condition of the lungs, where the airways beco
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

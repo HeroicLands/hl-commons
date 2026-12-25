@@ -7,7 +7,7 @@ description: "A discrete act carried out through an allied spirit, governed by i
 tags: []
 data:
   kind: psychicgift
-  icon: sohl-none-icon-lorcpsychicwaves
+  icon: icon-lorcpsychicwaves
   templatePriority: 0
   packFolder: mysticalabilities
 sohl: {system: {assocSkillCode: spirit, masteryLevelBase: 0, levelBase: 0}}

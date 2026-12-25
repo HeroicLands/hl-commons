@@ -6,7 +6,7 @@ description: "Distilled wine spirit in sealed keg; merchant treasure, used spari
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcbrandybottle
+  icon: icon-lorcbrandybottle
   category: spirits
   weight: 85
   value: 360

@@ -6,7 +6,7 @@ description: "Frameless canvas pack with shoulder straps."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 1.2
   value: 3
   quality: 0

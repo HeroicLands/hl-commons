@@ -54,4 +54,4 @@ Run `npm ci`, then `npm run build`. The [contributing guide](CONTRIBUTING.md) li
 
 ## License
 
-Prose is licensed CC-BY-SA-4.0. Tooling is licensed GPL-3.0-or-later. No copyrighted third-party content goes into a statistics block. See [LICENSE.md](LICENSE.md).
+Prose is licensed CC-BY-SA-4.0. Tooling is licensed GPL-3.0-or-later. No copyrighted third-party content goes into a statistics block. The icons that the notes name from the Game-Icons project (<https://game-icons.net>) are not covered by these licences. Each is under the terms of its contributor, CC BY 3.0 (<https://creativecommons.org/licenses/by/3.0/>) unless marked CC0, and each is a recoloured, resized copy of the original. [LICENSE.md](LICENSE.md) has a separate Game-Icons section that names the contributors and their terms.

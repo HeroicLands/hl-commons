@@ -7,7 +7,7 @@ description: "Blood sugar crashes; tremor, sweating, confusion, collapse."
 tags: []
 data:
   kind: privation
-  icon: sohl-none-icon-delapouitestomach
+  icon: icon-delapouitestomach
   category: physprivations
   templatePriority: 0
   packFolder: privations

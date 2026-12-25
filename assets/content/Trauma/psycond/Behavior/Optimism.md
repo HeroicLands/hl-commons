@@ -7,7 +7,7 @@ description: "Optimism is a hopeful view of life: the optimist expects good thin
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

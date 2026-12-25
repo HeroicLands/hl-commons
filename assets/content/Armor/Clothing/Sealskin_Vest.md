@@ -6,7 +6,7 @@ description: "Water-resistant seal-fur sleeveless vest; core protection from wet
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcleathervest
+  icon: icon-lorcleathervest
   armorType: Vest
   detailMaterial: Sealskin
   material: Leather

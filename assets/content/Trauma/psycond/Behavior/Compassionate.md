@@ -7,7 +7,7 @@ description: "A compassionate person feels deep sympathy for others and cares ab
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

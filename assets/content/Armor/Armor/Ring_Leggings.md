@@ -6,7 +6,7 @@ description: "Leather leggings studded with rings; thigh and shin protection."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorctrousers
+  icon: icon-lorctrousers
   armorType: Leggings
   detailMaterial: Ring
   material: Ring

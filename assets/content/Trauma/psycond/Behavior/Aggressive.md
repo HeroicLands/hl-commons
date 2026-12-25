@@ -7,7 +7,7 @@ description: "An aggressive person meets challenge, conflict and frustration wit
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

@@ -6,7 +6,7 @@ description: "Wrought-iron tripod frame for hanging cauldron over open fire."
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: cooking
   weight: 8
   value: 10

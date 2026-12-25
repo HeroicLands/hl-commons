@@ -6,7 +6,7 @@ description: "Pitch-lined hide waterskin with horn plug; essential traveling gea
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   weight: 1
   value: 2
   quality: 0

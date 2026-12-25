@@ -6,7 +6,7 @@ description: "Curved iron plate nailed to hoof; distributes wear, grips stone an
 tags: [tack]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: tack
   weight: 1
   value: 1

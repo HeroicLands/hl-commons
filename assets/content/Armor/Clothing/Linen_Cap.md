@@ -6,7 +6,7 @@ description: "Light breathable head covering protecting from sun in warmer weath
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouitebilledcap
+  icon: icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Linen
   material: Cloth

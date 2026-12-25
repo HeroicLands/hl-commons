@@ -6,7 +6,7 @@ description: "Soft silk apron for formal settings; luxurious but delicate."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouitecook
+  icon: icon-delapouitecook
   armorType: Apron
   detailMaterial: Silk
   material: Cloth

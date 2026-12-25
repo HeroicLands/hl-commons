@@ -6,7 +6,7 @@ description: "Leather roll with scrapers, stretching pegs, fleshing knife; tanne
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: instruments
   weight: 3
   value: 24

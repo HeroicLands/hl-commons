@@ -6,7 +6,7 @@ description: "Fresh dairy, curdles into cheese and butter by afternoon daily."
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: food
   weight: 8
   value: 1

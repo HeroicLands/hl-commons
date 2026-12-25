@@ -6,7 +6,7 @@ description: "Sandstone or granite disc; horizontal axle; grinds grain, ore, pig
 tags: [stone]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: stone
   weight: 17
   value: 12

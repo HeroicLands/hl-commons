@@ -7,7 +7,7 @@ description: "An irresponsible person neglects duties, promises and consequences
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

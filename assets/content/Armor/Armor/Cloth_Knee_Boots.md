@@ -6,7 +6,7 @@ description: "Soft, breathable cloth knee boots for casual and light duty."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorcleatherboot
+  icon: icon-lorcleatherboot
   armorType: Knee Boots
   detailMaterial: Cloth
   material: Cloth

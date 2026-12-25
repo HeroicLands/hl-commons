@@ -6,7 +6,7 @@ description: "Plain steel skullcap helm; covers the crown alone and leaves the f
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorccrestedhelmet
+  icon: icon-lorccrestedhelmet
   armorType: Helm
   detailMaterial: Plate
   material: Plate

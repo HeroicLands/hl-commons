@@ -7,7 +7,7 @@ description: "Responsiveness is the habit of reacting swiftly and favorably to t
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

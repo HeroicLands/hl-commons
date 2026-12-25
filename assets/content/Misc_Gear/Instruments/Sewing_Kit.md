@@ -6,7 +6,7 @@ description: "Small cloth roll with bone and iron needles, linen and silk thread
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: instruments
   weight: 0.5
   value: 22

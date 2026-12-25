@@ -6,7 +6,7 @@ description: "Hinged wooden case with quills, penknife, inkhorns, sand caster, w
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: instruments
   weight: 1.5
   value: 45

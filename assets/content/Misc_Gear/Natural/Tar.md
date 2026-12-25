@@ -6,7 +6,7 @@ description: "Pine-birch pitch sold in pots; seals hull seams, waterproofs leath
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: natural
   weight: 12
   value: 9

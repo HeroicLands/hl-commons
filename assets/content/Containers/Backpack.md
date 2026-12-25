@@ -6,7 +6,7 @@ description: "Canvas or oiled-linen shoulder pack for travelers and soldiers."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 2
   value: 8
   quality: 0

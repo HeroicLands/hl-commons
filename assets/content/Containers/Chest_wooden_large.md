@@ -6,7 +6,7 @@ description: "Large joined wooden chest."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-delapouitechest
+  icon: icon-delapouitechest
   weight: 40
   value: 90
   quality: 0

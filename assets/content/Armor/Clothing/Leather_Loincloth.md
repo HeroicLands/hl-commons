@@ -6,7 +6,7 @@ description: "Simple lightweight leather garment providing basic coverage and ru
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouiteloincloth
+  icon: icon-delapouiteloincloth
   armorType: Loincloth
   detailMaterial: Leather
   material: Leather

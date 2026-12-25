@@ -6,7 +6,7 @@ description: "Leather forearm guards with intricate designs providing function a
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-delapouitebracer
+  icon: icon-delapouitebracer
   armorType: Vambraces
   detailMaterial: Courbuli
   material: Courbuli

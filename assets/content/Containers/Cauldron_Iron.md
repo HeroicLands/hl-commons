@@ -6,7 +6,7 @@ description: "Heavy cast-iron pot for communal cooking or laundry."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   weight: 30
   value: 72
   quality: 0

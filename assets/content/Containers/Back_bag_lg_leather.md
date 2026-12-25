@@ -6,7 +6,7 @@ description: "Leather shoulder sack for substantial travel or carrying loads."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 2.5
   value: 6
   quality: 0

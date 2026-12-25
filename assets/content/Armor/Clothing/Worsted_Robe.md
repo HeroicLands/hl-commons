@@ -6,7 +6,7 @@ description: "Tightly-spun wool robe; durable, practical versatile garment."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcrobe
+  icon: icon-lorcrobe
   armorType: Robe
   detailMaterial: Worsted
   material: Cloth

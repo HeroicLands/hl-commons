@@ -6,7 +6,7 @@ description: "Stiff buckram hat providing durability and reliable rigid headwear
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorcpointyhat
+  icon: icon-lorcpointyhat
   armorType: Hat
   detailMaterial: Buckram
   material: Cloth

@@ -6,7 +6,7 @@ description: "Spiked iron sphere on short haft; mounted man-at-arms' shock-versa
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-delapouiteflangedmace
+  icon: icon-delapouiteflangedmace
   category: Club
   weight: 5
   value: 50

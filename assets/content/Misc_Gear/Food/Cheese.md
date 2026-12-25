@@ -6,7 +6,7 @@ description: "Aged or fresh curd rounds; soft or hard, keeps weeks traveling saf
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: food
   weight: 1
   value: 1

@@ -6,7 +6,7 @@ description: "Stout hide boots; heavy protection for rough travel."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorcleatherboot
+  icon: icon-lorcleatherboot
   armorType: Calf Boots
   detailMaterial: Rawhide
   material: Leather

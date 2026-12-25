@@ -7,7 +7,7 @@ description: "Enthusiasm is a lively, eager, energetic spirit toward tasks, idea
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

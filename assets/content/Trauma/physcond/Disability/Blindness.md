@@ -7,7 +7,7 @@ description: "Total Blindness is the complete loss of sight: the blind person ca
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

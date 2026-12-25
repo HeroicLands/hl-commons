@@ -7,7 +7,7 @@ description: "A narcissistic person has a swollen sense of their own importance,
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

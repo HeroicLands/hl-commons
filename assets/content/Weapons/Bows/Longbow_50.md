@@ -6,7 +6,7 @@ description: "Fifty-pound short bow for small-game and practice."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorcpocketbow
+  icon: icon-lorcpocketbow
   category: Bow
   weight: 2
   value: 40

@@ -6,7 +6,7 @@ description: "Golden neutral vegetable oil for frying and lighting, gallons at m
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-caroasercionroundpotion
+  icon: icon-caroasercionroundpotion
   category: food
   weight: 12
   value: 3

@@ -7,7 +7,7 @@ description: "Acute windedness from armed close combat."
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-lorcsleepy
+  icon: icon-lorcsleepy
   category: fatigue
   templatePriority: 0
   packFolder: fatigue

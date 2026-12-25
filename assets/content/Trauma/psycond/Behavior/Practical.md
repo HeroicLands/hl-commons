@@ -7,7 +7,7 @@ description: "A practical person looks for the realistic, thrifty, workable way 
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

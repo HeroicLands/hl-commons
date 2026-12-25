@@ -7,7 +7,7 @@ description: "Viral infection; fever, cough, characteristic red rash; highly con
 tags: []
 data:
   kind: disease
-  icon: sohl-none-icon-lorcvirus
+  icon: icon-lorcvirus
   category: diseases
   templatePriority: 0
   packFolder: diseases

@@ -7,7 +7,7 @@ description: "A playful person is lighthearted and fun-loving, with a ready wit,
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

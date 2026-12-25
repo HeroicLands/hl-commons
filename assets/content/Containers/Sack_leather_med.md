@@ -6,7 +6,7 @@ description: "Moderate leather sack closed by a drawstring."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   weight: 0.9
   value: 2.25
   quality: 0

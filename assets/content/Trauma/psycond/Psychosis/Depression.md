@@ -7,7 +7,7 @@ description: "Depression is a lasting darkness of mood: sadness and hopelessness
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psypsychosis
   templatePriority: 0
   packFolder: disorders

@@ -6,7 +6,7 @@ description: "Leather straps, brass rings, iron buckles; distributes wagon-pull 
 tags: [tack]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: tack
   weight: 8
   value: 18

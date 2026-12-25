@@ -6,7 +6,7 @@ description: "Sturdy hide hood; protects head and shoulders."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorchood
+  icon: icon-lorchood
   armorType: Cowl
   detailMaterial: Rawhide
   material: Leather

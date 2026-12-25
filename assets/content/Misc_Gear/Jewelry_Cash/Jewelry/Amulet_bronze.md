@@ -6,7 +6,7 @@ description: "Cast bronze charm-pendant; hard-wearing, and old ones are common h
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: jewelry
   weight: 0.1
   value: 15

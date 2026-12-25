@@ -6,7 +6,7 @@ description: "Small bronze-iron bell with handle; bright clear note for summons 
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: music
   weight: 1
   value: 5

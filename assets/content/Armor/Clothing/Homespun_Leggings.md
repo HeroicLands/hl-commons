@@ -6,7 +6,7 @@ description: "Simple homemade leggings offering coverage and warmth."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorctrousers
+  icon: icon-lorctrousers
   armorType: Leggings
   detailMaterial: Homespun
   material: Cloth

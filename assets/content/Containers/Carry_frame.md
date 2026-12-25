@@ -6,7 +6,7 @@ description: "Wooden pack frame for lashing loads to."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 5
   value: 1
   quality: 0

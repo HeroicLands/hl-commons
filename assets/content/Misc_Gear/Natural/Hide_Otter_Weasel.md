@@ -6,7 +6,7 @@ description: "Riverland otter-weasel pelt; dense guard hair sheds water; lining 
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: natural
   weight: 1.5
   value: 24

@@ -6,7 +6,7 @@ description: "Metal ring shirt providing significant protection against slashes 
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-willdabeastchainmail
+  icon: icon-willdabeastchainmail
   armorType: Byrnie
   detailMaterial: Mail
   material: Mail

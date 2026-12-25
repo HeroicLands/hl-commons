@@ -6,7 +6,7 @@ description: "Full-length supple leather leg covering for travel and hard wear."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorctrousers
+  icon: icon-lorctrousers
   armorType: Trousers
   detailMaterial: Leather
   material: Leather

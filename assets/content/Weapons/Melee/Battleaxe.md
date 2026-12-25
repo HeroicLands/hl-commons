@@ -6,7 +6,7 @@ description: "Massive double-bladed ash-haft for two-handed cleaves; line-breake
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorcbattleaxe
+  icon: icon-lorcbattleaxe
   category: Axe
   weight: 6
   value: 110

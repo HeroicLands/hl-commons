@@ -6,7 +6,7 @@ description: "Waxed canvas cowl keeping rain off head and shoulders."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorchood
+  icon: icon-lorchood
   armorType: Cowl
   detailMaterial: Waxed Canvas
   material: Cloth

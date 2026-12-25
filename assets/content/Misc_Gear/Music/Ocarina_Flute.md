@@ -6,7 +6,7 @@ description: "Egg-shaped clay-wood vessel with holes; soft mournful voice; sheph
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: music
   weight: 0.75
   value: 18

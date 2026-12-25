@@ -6,7 +6,7 @@ description: "Lightweight stylish leather leg covering for rugged adventuring or
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorctrousers
+  icon: icon-lorctrousers
   armorType: Breeches
   detailMaterial: Leather
   material: Leather

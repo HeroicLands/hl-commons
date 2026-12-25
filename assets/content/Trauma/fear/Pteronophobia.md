@@ -7,7 +7,7 @@ description: "Pteronophobia is an intense, irrational fear of feathers or being 
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-cathelineaudread
+  icon: icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

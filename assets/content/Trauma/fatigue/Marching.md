@@ -7,7 +7,7 @@ description: "Sustained weariness from long-distance walking at travel pace."
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-lorcsleepy
+  icon: icon-lorcsleepy
   category: fatigue
   templatePriority: 0
   packFolder: fatigue

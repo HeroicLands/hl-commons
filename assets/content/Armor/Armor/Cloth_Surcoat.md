@@ -6,7 +6,7 @@ description: "Simple cloth surcoat providing comfort and practical outer wear."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lucasmsshirt
+  icon: icon-lucasmsshirt
   armorType: Surcoat
   detailMaterial: Cloth
   material: Cloth

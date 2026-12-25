@@ -7,7 +7,7 @@ description: "Team-orientation is the natural bent toward cooperation and collec
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

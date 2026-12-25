@@ -7,7 +7,7 @@ description: "Wolfsbane alkaloid; burning, numbness, cardiac arrest; smeared on 
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-lorcpoisonbottle
+  icon: icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

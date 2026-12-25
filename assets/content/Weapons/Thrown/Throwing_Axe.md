@@ -6,7 +6,7 @@ description: "Balanced head tumbling end-over-end to break skirmish formation."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorcbattleaxe
+  icon: icon-lorcbattleaxe
   category: Axe
   weight: 2
   value: 50

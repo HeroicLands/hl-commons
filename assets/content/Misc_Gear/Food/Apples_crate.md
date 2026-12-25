@@ -6,7 +6,7 @@ description: "Straw-packed apples in wooden crate; heavy, protects fruit on long
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: food
   weight: 51.25
   value: 7.5

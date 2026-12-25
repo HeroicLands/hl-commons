@@ -6,7 +6,7 @@ description: "Substantial blown glass bottle for liquids and provisions."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   weight: 4
   value: 48
   quality: 0

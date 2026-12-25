@@ -6,7 +6,7 @@ description: "Stoneware bottle with a corked neck; travels better than glass (2 
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   weight: 1
   value: 6
   quality: 0

@@ -6,7 +6,7 @@ description: "Moderate leather shoulder pouch for daily personal belongings."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 2
   value: 5
   quality: 0

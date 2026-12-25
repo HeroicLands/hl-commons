@@ -6,7 +6,7 @@ description: "Water-resistant seal-fur robe; comfort for seafaring folk."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcrobe
+  icon: icon-lorcrobe
   armorType: Robe
   detailMaterial: Sealskin
   material: Leather

@@ -6,7 +6,7 @@ description: "Beaver fur tunic providing warmth and elegance for northern climat
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lucasmsshirt
+  icon: icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Beaver
   material: Leather

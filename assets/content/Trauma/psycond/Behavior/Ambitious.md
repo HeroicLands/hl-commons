@@ -7,7 +7,7 @@ description: "Ambition is a strong desire for success, power or renown."
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

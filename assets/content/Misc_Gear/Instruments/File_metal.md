@@ -6,7 +6,7 @@ description: "Broad coarse-toothed steel file hafted in wood; blacksmiths use to
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: instruments
   weight: 0.75
   value: 15

@@ -7,7 +7,7 @@ description: "Arthritis is swelling and stiffness of the joints, bringing pain a
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

@@ -6,7 +6,7 @@ description: "Large leather pouch for coins, rations, or daily essentials."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 1
   value: 6
   quality: 0

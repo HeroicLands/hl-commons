@@ -6,7 +6,7 @@ description: "Hundred-fifty pound border-garrison warbow; armor-penetrating dist
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorcpocketbow
+  icon: icon-lorcpocketbow
   category: Bow
   weight: 4
   value: 75

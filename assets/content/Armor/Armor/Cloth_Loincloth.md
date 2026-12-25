@@ -6,7 +6,7 @@ description: "Soft cloth loincloth offering basic coverage and casual comfort."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-delapouiteloincloth
+  icon: icon-delapouiteloincloth
   armorType: Loincloth
   detailMaterial: Cloth
   material: Cloth

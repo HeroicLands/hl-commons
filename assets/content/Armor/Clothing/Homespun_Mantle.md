@@ -6,7 +6,7 @@ description: "Simple homemade mantle providing weather protection for folk."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouitecape
+  icon: icon-delapouitecape
   armorType: Mantle
   detailMaterial: Homespun
   material: Cloth

@@ -6,7 +6,7 @@ description: "Coastal oiled hide; waterproof supple leather for sea-boots, deckc
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: natural
   weight: 6
   value: 24

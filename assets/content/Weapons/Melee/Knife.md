@@ -6,7 +6,7 @@ description: "Single-edged blade for camp work and brawl alike."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorcplaindagger
+  icon: icon-lorcplaindagger
   category: Knife
   weight: 1
   value: 6

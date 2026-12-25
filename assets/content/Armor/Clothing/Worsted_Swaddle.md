@@ -6,7 +6,7 @@ description: "Tightly-spun wool swaddle; warm, durable infant wrapping."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorctrousers
+  icon: icon-lorctrousers
   armorType: Swaddle
   detailMaterial: Worsted
   material: Cloth

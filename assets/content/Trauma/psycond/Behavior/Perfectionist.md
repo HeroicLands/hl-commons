@@ -7,7 +7,7 @@ description: "A perfectionist strives to be flawless and sets very high standard
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

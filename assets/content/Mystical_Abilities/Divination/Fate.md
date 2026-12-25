@@ -7,7 +7,7 @@ description: "A thread of destiny held and spent to raise a roll that has alread
 tags: []
 data:
   kind: divination
-  icon: sohl-none-icon-lorccrystalball
+  icon: icon-lorccrystalball
   templatePriority: 0
   packFolder: mysticalabilities
 sohl:

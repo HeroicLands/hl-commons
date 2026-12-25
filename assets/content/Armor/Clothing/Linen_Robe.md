@@ -6,7 +6,7 @@ description: "Light breathable long garment perfect for warm weather wear."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcrobe
+  icon: icon-lorcrobe
   armorType: Robe
   detailMaterial: Linen
   material: Cloth

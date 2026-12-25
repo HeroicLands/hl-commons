@@ -6,7 +6,7 @@ description: "Rugged styled leather outer layer offering minimal protection and 
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lucasmsshirt
+  icon: icon-lucasmsshirt
   armorType: Surcoat
   detailMaterial: Leather
   material: Leather

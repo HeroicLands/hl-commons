@@ -6,7 +6,7 @@ description: "Coarse canvas cowl giving hard-wearing head and shoulder cover."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorchood
+  icon: icon-lorchood
   armorType: Cowl
   detailMaterial: Canvas
   material: Cloth

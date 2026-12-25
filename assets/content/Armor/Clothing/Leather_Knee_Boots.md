@@ -6,7 +6,7 @@ description: "Durable leather foot coverings extending above the knee for flexib
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcleatherboot
+  icon: icon-lorcleatherboot
   armorType: Knee Boots
   detailMaterial: Leather
   material: Leather

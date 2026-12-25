@@ -7,7 +7,7 @@ description: "Megalomania is an obsession with power, wealth or superiority."
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psypsychosis
   templatePriority: 0
   packFolder: disorders

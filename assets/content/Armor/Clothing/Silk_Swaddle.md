@@ -6,7 +6,7 @@ description: "Luxurious silk swaddle for infants; soft, elegant formal wear."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorctrousers
+  icon: icon-lorctrousers
   armorType: Swaddle
   detailMaterial: Silk
   material: Cloth

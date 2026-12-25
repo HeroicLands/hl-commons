@@ -6,7 +6,7 @@ description: "Stitched-layer shirt; winter-weight padding for torso."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lucasmsshirt
+  icon: icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Quilted
   material: Quilted

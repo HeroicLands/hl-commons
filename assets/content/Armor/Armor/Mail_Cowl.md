@@ -6,7 +6,7 @@ description: "Metal ring head and neck armor providing substantial combat protec
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorchood
+  icon: icon-lorchood
   armorType: Cowl
   detailMaterial: Mail
   material: Mail

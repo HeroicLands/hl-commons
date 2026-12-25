@@ -6,7 +6,7 @@ description: "Y-framed pouch-cord; concealed, silent, favored by hunters and foo
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-delapouiteslingshot
+  icon: icon-delapouiteslingshot
   category: Thrown
   weight: 0.7
   value: 12

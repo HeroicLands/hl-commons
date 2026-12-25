@@ -6,7 +6,7 @@ description: "Plucked rich waterfowl; dark robust meat, rendered fat serves kitc
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: food
   weight: 1
   value: 2

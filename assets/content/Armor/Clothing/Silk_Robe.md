@@ -6,7 +6,7 @@ description: "Elegant silk robe; luxurious garment for formal occasions and refi
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcrobe
+  icon: icon-lorcrobe
   armorType: Robe
   detailMaterial: Silk
   material: Cloth

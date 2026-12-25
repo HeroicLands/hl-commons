@@ -6,7 +6,7 @@ description: "White ermine mantle signifying wealth and elite nobility."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouitecape
+  icon: icon-delapouitecape
   armorType: Mantle
   detailMaterial: Ermine
   material: Leather

@@ -6,7 +6,7 @@ description: "Thick hide cap; durable head-cover for tough work."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-delapouitebilledcap
+  icon: icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Rawhide
   material: Leather

@@ -6,7 +6,7 @@ description: "Melted sand cast or blown into vessels, lamps, windows, and goblet
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: jewelry
   weight: 0.0625
   value: 6

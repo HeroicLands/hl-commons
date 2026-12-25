@@ -19,16 +19,39 @@ See the file `LICENSE` for the full license text. The full license can also be f
 
 ## Content License
 
-All creative content and documentation in this project, such as item descriptions, narrative text, images and icons, is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
+All creative content and documentation in this project, such as item descriptions, narrative text and images, is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
 
 You are free to share and adapt the content as long as you provide attribution and license your changes under the same terms.
 
 All creative content is located in the following files and folders:
 
 - All Markdown (`*.md`) files in the repository
-- The entire `assets` directory and its contents
+- The entire `assets` directory and its contents, except the Game-Icons icons described in the next section
 
 See the file `assets/LICENSE` for the full license text. The full license can also be found at: [https://creativecommons.org/licenses/by-sa/4.0/](https://creativecommons.org/licenses/by-sa/4.0/)
+
+## Game-Icons
+
+The icons that the notes name with `icon: icon-<shortcode>`, where the shortcode is a Game-Icons icon, are from the Game-Icons project (<https://game-icons.net>). The module's own licence does not cover them. Each icon is under the terms of its contributor: CC BY 3.0 (<https://creativecommons.org/licenses/by/3.0/>), or CC0 for each contributor that the collection's `license.txt` marks CC0.
+
+The build converts each icon: it is recoloured and resized into the module's icon files, so each icon file is a changed copy of the original. The credit for each icon goes to the contributor that its folder names. The collection asks for a mention in the form "Icons made by {author}".
+
+The notes of this repository name icons from these contributors. The counts are the number of different icons of that contributor that the notes name.
+
+| Contributor                                        | Licence   | Icons named |
+| -------------------------------------------------- | --------- | ----------- |
+| Lorc (<http://lorcblog.blogspot.com>)              | CC BY 3.0 | 54          |
+| Delapouite (<http://delapouite.com>)               | CC BY 3.0 | 41          |
+| Willdabeast (<http://wjbstories.blogspot.com>)     | CC BY 3.0 | 2           |
+| Caro Asercion                                      | CC BY 3.0 | 2           |
+| Lucas                                              | CC BY 3.0 | 2           |
+| Carl Olsen (<https://twitter.com/unstoppableCarl>) | CC BY 3.0 | 1           |
+| Cathelineau                                        | CC BY 3.0 | 1           |
+| DarkZaitzev (<http://darkzaitzev.deviantart.com>)  | CC BY 3.0 | 1           |
+| Faithtoken (<http://fungustoken.deviantart.com>)   | CC BY 3.0 | 1           |
+| Skoll                                              | CC BY 3.0 | 1           |
+
+Three more icons come from the collection's `badges` folder. The collection's `license.txt` names no contributor for that folder, so the notes carry no credit for them beyond the Game-Icons project. No contributor in the list above is marked CC0.
 
 ## Trademarks & Service Marks
 

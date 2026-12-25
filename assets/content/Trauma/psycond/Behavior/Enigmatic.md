@@ -7,7 +7,7 @@ description: "An enigmatic person has an air of mystery that makes others curiou
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

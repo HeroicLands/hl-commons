@@ -6,7 +6,7 @@ description: "Steel knee-guards; protects joints from heavy blows."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-delapouitekneepad
+  icon: icon-delapouitekneepad
   armorType: Kneecops
   detailMaterial: Plate
   material: Plate

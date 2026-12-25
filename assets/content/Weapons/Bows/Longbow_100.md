@@ -6,7 +6,7 @@ description: "Hundred-pound yew warbow; footman archer's competent field standar
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorcpocketbow
+  icon: icon-lorcpocketbow
   category: Bow
   weight: 3
   value: 55

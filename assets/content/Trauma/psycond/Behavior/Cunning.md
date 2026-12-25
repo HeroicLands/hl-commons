@@ -7,7 +7,7 @@ description: "A cunning person gets what they want through cleverness, scheming 
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

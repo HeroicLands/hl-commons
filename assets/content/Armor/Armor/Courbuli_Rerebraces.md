@@ -6,7 +6,7 @@ description: "Leather upper arm guards offering protection and flexibility with 
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorcdorsalscales
+  icon: icon-lorcdorsalscales
   armorType: Rerebraces
   detailMaterial: Courbuli
   material: Courbuli

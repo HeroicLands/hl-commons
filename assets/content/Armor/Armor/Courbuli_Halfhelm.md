@@ -6,7 +6,7 @@ description: "Leather helm covering head and jawline with styled design and redu
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorcbarbute
+  icon: icon-lorcbarbute
   armorType: Halfhelm
   detailMaterial: Courbuli
   material: Courbuli

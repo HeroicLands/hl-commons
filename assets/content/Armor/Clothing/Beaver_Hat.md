@@ -6,7 +6,7 @@ description: "Beaver fur hat combining warmth and opulent comfort for winter mon
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcpointyhat
+  icon: icon-lorcpointyhat
   armorType: Hat
   detailMaterial: Beaver
   material: Leather

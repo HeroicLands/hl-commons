@@ -6,7 +6,7 @@ description: "Small lightweight canvas pouch for grain or spices."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 0.5
   value: 0.5
   quality: 0

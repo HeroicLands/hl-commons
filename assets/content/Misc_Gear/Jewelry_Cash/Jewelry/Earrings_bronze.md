@@ -6,7 +6,7 @@ description: "Hard cast bronze pair; keeps its shape where softer wire pulls ope
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: jewelry
   weight: 0.02
   value: 8

@@ -7,7 +7,7 @@ description: "Nerve toxin; paralysis and convulsions; disrupts neurotransmission
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-lorcpoisonbottle
+  icon: icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

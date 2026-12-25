@@ -6,7 +6,7 @@ description: "Oiled leather roll with files, polishing stones, peening hammer, h
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: instruments
   weight: 12
   value: 120

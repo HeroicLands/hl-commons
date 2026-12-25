@@ -7,7 +7,7 @@ description: "A stubborn person resists change, clings to their opinions and dec
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

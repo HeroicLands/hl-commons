@@ -6,7 +6,7 @@ description: "Tightly-spun wool sleeved tunic; durable, practical garment."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lucasmsshirt
+  icon: icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Worsted
   material: Cloth

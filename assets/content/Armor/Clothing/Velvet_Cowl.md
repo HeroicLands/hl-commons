@@ -6,7 +6,7 @@ description: "Soft plush velvet cowl; elegant, luxury garment for formal occasio
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorchood
+  icon: icon-lorchood
   armorType: Cowl
   detailMaterial: Velvet
   material: Cloth

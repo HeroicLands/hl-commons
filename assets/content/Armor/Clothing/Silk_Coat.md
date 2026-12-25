@@ -6,7 +6,7 @@ description: "Elegant silk coat; luxurious garment for formal events and occasio
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lucasmsshirt
+  icon: icon-lucasmsshirt
   armorType: Coat
   detailMaterial: Silk
   material: Cloth

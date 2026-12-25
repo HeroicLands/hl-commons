@@ -7,7 +7,7 @@ description: "Arrogance is a swollen sense of one's own importance, a belief tha
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

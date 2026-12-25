@@ -6,7 +6,7 @@ description: "Single-edged polearm cleaver; line infantry cavalry-breaker."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorchalberd
+  icon: icon-lorchalberd
   category: Polearm
   weight: 7
   value: 60

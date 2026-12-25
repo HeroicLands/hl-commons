@@ -6,7 +6,7 @@ description: "Flat-faced hammer with spike; one-handed armor-breaker for knights
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-delapouitewarhammer
+  icon: icon-delapouitewarhammer
   category: Axe
   weight: 4
   value: 85

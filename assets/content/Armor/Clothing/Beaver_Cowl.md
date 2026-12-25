@@ -6,7 +6,7 @@ description: "Beaver-fur cowl offering warmth and quiet opulence in cold weather
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorchood
+  icon: icon-lorchood
   armorType: Cowl
   detailMaterial: Beaver
   material: Leather

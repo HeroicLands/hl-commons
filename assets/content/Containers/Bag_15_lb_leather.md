@@ -6,7 +6,7 @@ description: "Leather shoulder bag with a buckled flap (15 lb capacity)."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   weight: 1.2
   value: 2
   quality: 0

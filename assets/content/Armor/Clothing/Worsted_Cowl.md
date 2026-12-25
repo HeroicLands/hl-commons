@@ -6,7 +6,7 @@ description: "Tightly-spun wool cowl; durable, versatile head covering."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorchood
+  icon: icon-lorchood
   armorType: Cowl
   detailMaterial: Worsted
   material: Cloth

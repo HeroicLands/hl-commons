@@ -6,7 +6,7 @@ description: "Stiff hide forearm-guards; durable wrist and arm defense."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-delapouitebracer
+  icon: icon-delapouitebracer
   armorType: Bracers
   detailMaterial: Rawhide
   material: Leather

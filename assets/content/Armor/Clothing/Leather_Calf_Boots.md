@@ -6,7 +6,7 @@ description: "Lightweight leather leg coverings extending below the knee for act
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcleatherboot
+  icon: icon-lorcleatherboot
   armorType: Calf Boots
   detailMaterial: Leather
   material: Leather

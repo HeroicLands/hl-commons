@@ -6,7 +6,7 @@ description: "Moderate leather belt pouch for coins and small items."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 0.5
   value: 4
   quality: 0

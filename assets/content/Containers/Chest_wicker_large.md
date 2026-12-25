@@ -6,7 +6,7 @@ description: "Large lidded wicker chest."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-delapouitebasket
+  icon: icon-delapouitebasket
   weight: 15
   value: 18
   quality: 0

@@ -6,7 +6,7 @@ description: "Fabric-backed overlapping metal scales; flexible torso defense."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorcscalemail
+  icon: icon-lorcscalemail
   armorType: Byrnie
   detailMaterial: Scale
   material: Scale

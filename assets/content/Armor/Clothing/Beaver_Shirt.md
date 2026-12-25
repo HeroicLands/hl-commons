@@ -6,7 +6,7 @@ description: "Beaver fur shirt combining function and status for cold regions."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lucasmsshirt
+  icon: icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Beaver
   material: Leather

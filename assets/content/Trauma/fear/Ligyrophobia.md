@@ -7,7 +7,7 @@ description: "Ligyrophobia is an intense, irrational fear of loud noises."
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-cathelineaudread
+  icon: icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

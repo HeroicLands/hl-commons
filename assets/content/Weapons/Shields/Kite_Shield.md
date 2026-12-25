@@ -6,7 +6,7 @@ description: "Tall teardrop shield protects mounted leg; cavalry skirmisher's de
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-badgesshield
+  icon: icon-badgesshield
   category: Shield
   weight: 7
   value: 75

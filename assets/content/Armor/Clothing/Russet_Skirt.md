@@ -6,7 +6,7 @@ description: "Reddish-brown wool skirt; practical leg-wear for colder climes."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouiteskirt
+  icon: icon-delapouiteskirt
   armorType: Skirt
   detailMaterial: Russet
   material: Cloth

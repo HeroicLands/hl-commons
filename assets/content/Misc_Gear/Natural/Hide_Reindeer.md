@@ -6,7 +6,7 @@ description: "Thick northern hide; salted, dried, water-resistant; arctic cloaks
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: natural
   weight: 4.5
   value: 16

@@ -6,7 +6,7 @@ description: "Small silk belt pouch; display rather than security."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 0.3
   value: 36
   quality: 0

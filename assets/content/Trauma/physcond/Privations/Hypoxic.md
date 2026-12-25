@@ -7,7 +7,7 @@ description: "Insufficient oxygen reaching tissues; breathlessness, blue lips, c
 tags: []
 data:
   kind: privation
-  icon: sohl-none-icon-delapouitestomach
+  icon: icon-delapouitestomach
   category: physprivations
   templatePriority: 0
   packFolder: privations

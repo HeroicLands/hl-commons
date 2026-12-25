@@ -6,7 +6,7 @@ description: "Twilled serge shirt; practical, versatile garment for various acti
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lucasmsshirt
+  icon: icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Serge
   material: Cloth

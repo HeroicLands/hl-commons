@@ -6,7 +6,7 @@ description: "Full-length ermine robe; ceremonial dress of the highest rank."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcrobe
+  icon: icon-lorcrobe
   armorType: Robe
   detailMaterial: Ermine
   material: Leather

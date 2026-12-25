@@ -6,7 +6,7 @@ description: "Rugged leather head covering providing basic weather protection wi
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcpointyhat
+  icon: icon-lorcpointyhat
   armorType: Hat
   detailMaterial: Leather
   material: Leather

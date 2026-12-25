@@ -7,7 +7,7 @@ description: "A limb pinned, bound, or paralyzed — it cannot be moved, but it 
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-delapouitehandcuffed
+  icon: icon-delapouitehandcuffed
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

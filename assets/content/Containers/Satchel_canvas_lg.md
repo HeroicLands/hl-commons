@@ -6,7 +6,7 @@ description: "Large canvas shoulder bag with a folding flap."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 0.9
   value: 2
   quality: 0

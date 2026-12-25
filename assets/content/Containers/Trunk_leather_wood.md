@@ -6,7 +6,7 @@ description: "Leather-covered wooden travelling trunk."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-delapouitechest
+  icon: icon-delapouitechest
   weight: 7.5
   value: 18
   quality: 0

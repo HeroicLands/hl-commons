@@ -6,7 +6,7 @@ description: "Fabric-backed metal scales covering thighs; flexible leg armor."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorcscalemail
+  icon: icon-lorcscalemail
   armorType: Cuisse
   detailMaterial: Scale
   material: Scale

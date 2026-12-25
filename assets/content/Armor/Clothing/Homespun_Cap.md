@@ -6,7 +6,7 @@ description: "Simple homemade cap offering warmth for common folk."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouitebilledcap
+  icon: icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Homespun
   material: Cloth

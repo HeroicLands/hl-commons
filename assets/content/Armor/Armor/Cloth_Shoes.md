@@ -6,7 +6,7 @@ description: "Breathable cloth footwear for casual, light-duty wear."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-lorcleatherboot
+  icon: icon-lorcleatherboot
   armorType: Shoes
   detailMaterial: Cloth
   material: Cloth

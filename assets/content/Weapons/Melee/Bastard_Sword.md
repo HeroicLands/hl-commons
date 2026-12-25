@@ -6,7 +6,7 @@ description: "Versatile straight blade for one or two hands; knight's choice."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorcbroadsword
+  icon: icon-lorcbroadsword
   category: Sword
   weight: 5
   value: 185

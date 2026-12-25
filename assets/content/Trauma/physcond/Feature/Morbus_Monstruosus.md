@@ -7,7 +7,7 @@ description: "Morbus Monstruosus is a growth of many or large neurofibromas: har
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

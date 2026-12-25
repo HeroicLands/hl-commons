@@ -6,7 +6,7 @@ description: "Trestle-mounted board seating several (roughly 4 x 6 feet)."
 tags: [furniture]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: furniture
   weight: 47
   value: 36

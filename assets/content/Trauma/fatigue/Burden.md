@@ -7,7 +7,7 @@ description: "Sustained weariness from carrying a heavy load."
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-lorcsleepy
+  icon: icon-lorcsleepy
   category: fatigue
   templatePriority: 0
   packFolder: fatigue

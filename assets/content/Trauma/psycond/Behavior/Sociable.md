@@ -7,7 +7,7 @@ description: "Sociability is the natural draw toward others, the ease of mind th
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

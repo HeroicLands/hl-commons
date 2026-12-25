@@ -6,7 +6,7 @@ description: "Tightly-spun wool apron; durable for tasks requiring resilience."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouitecook
+  icon: icon-delapouitecook
   armorType: Apron
   detailMaterial: Worsted
   material: Cloth

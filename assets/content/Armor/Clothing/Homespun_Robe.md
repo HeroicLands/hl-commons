@@ -6,7 +6,7 @@ description: "Simple homemade robe providing comfort and warmth for everyday."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-lorcrobe
+  icon: icon-lorcrobe
   armorType: Robe
   detailMaterial: Homespun
   material: Cloth

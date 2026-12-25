@@ -7,7 +7,7 @@ description: "Filarial worm parasite; intense itching and skin rashes; eventual 
 tags: []
 data:
   kind: disease
-  icon: sohl-none-icon-lorcvirus
+  icon: icon-lorcvirus
   category: diseases
   templatePriority: 0
   packFolder: diseases

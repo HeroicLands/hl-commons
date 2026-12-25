@@ -6,7 +6,7 @@ description: "Soft cloth hand coverings offering basic protection for light work
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-delapouitegloves
+  icon: icon-delapouitegloves
   armorType: Gauntlets
   detailMaterial: Cloth
   material: Cloth

@@ -6,7 +6,7 @@ description: "Prime even-grained oxhide; strong stock for saddles, breeches, sho
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: natural
   weight: 7.5
   value: 12

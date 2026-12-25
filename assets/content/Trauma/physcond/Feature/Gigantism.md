@@ -7,7 +7,7 @@ description: "Gigantism is abnormal, excessive growth caused by too much growth 
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

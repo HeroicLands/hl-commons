@@ -6,7 +6,7 @@ description: "Light tool-blade for kindling and ambush; road's most common sidea
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorcbattleaxe
+  icon: icon-lorcbattleaxe
   category: Axe
   weight: 2
   value: 6

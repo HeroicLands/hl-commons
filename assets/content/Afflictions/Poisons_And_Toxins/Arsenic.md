@@ -7,7 +7,7 @@ description: "Metalloid poison; causes gastrointestinal bleeding and organ failu
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-lorcpoisonbottle
+  icon: icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

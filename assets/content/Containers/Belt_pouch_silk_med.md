@@ -6,7 +6,7 @@ description: "Moderate silk belt pouch; conspicuous wealth worn at the hip."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-lorcknapsack
+  icon: icon-lorcknapsack
   weight: 0.6
   value: 72
   quality: 0

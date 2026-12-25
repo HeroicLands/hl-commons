@@ -7,7 +7,7 @@ description: "Chronic Nervousness refers to a persistent state of anxiety and un
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

@@ -6,7 +6,7 @@ description: "Dairy cow hide; tannery workhorse; russet leather for jerkins and 
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-lorcswapbag
+  icon: icon-lorcswapbag
   category: natural
   weight: 22
   value: 24

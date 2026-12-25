@@ -7,7 +7,7 @@ description: "An independent person thinks, acts and decides for themselves, lea
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-lorcbattlegear
+  icon: icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

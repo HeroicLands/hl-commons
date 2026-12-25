@@ -6,7 +6,7 @@ description: "Plush velvet gloves; opulent garment for high-status formal occasi
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-delapouitegloves
+  icon: icon-delapouitegloves
   armorType: Gloves
   detailMaterial: Velvet
   material: Cloth
