@@ -72,7 +72,7 @@ Armor follows the same shape, with the test set by the material rather than by t
 | -------------------------------- | ------------------------------------- |
 | Cloth, padded, quilted, gambeson | Textilecraft                          |
 | Leather                          | Hideworking                           |
-| Kurbul                           | Weaponcraft (Hideworking)             |
+| Courbuli                         | Weaponcraft (Hideworking)             |
 | Scale                            | Weaponcraft (Hideworking, Metalcraft) |
 | Mail, plate                      | Weaponcraft (Metalcraft, Mineralogy)  |
 
@@ -83,7 +83,7 @@ Armor follows the same shape, with the test set by the material rather than by t
 | Material | Max MWS | Material | Max MWS |
 | -------- | ------- | -------- | ------- |
 | Cloth    | 1       | Gambeson | 2       |
-| Leather  | 1       | Kurbul   | 3       |
+| Leather  | 1       | Courbuli | 3       |
 | Padded   | 1       | Scale    | 4       |
 | Quilted  | 1       | Mail     | 5       |
 |          |         | Plate    | 5       |

@@ -1,6 +1,6 @@
 ---
 shortcode: kbrst
-name: {full: Kûrbúl Breastplate}
+name: {full: Courbuli Breastplate}
 type: armorgear
 description: "Treated leather chest armor offering agility without sacrificing defense."
 tags: []
@@ -8,8 +8,8 @@ data:
   kind: armor
   icon: sohl-none-icon-lorcbreastplate
   armorType: Breastplate
-  detailMaterial: Kûrbúl
-  material: Kûrbúl
+  detailMaterial: Courbuli
+  material: Courbuli
   weight: 4.6
   value: 60
   durability: 13
@@ -18,7 +18,7 @@ data:
   packFolder: armorarmor
 sohl:
   system:
-    material: Kûrbúl
+    material: Courbuli
     locations:
       flexible: []
       rigid: [thrxloc, abdmnloc]
@@ -28,4 +28,4 @@ sohl:
     perceptionPenaltyBase: 0
 ---
 
-The Kûrbúl Breastplate is crafted from specially treated leather, offering moderate protection while maintaining a lightweight feel. Decorated with intricate designs, it serves those who need agility without sacrificing too much defense.
+The Courbuli Breastplate is crafted from specially treated leather, offering moderate protection while maintaining a lightweight feel. Decorated with intricate designs, it serves those who need agility without sacrificing too much defense.

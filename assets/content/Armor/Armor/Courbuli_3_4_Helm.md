@@ -1,6 +1,6 @@
 ---
 shortcode: k34hlm
-name: {full: Kûrbúl ¾-Helm}
+name: {full: Courbuli ¾-Helm}
 type: armorgear
 description: "Treated leather helm with reinforced ridges and embossing for protection and style."
 tags: []
@@ -8,8 +8,8 @@ data:
   kind: armor
   icon: sohl-none-icon-lorccrestedhelmet
   armorType: 3/4-Helm
-  detailMaterial: Kûrbúl
-  material: Kûrbúl
+  detailMaterial: Courbuli
+  material: Courbuli
   weight: 5.3
   value: 35
   durability: 13
@@ -18,7 +18,7 @@ data:
   packFolder: armorarmor
 sohl:
   system:
-    material: Kûrbúl
+    material: Courbuli
     locations:
       flexible: []
       rigid: [skullloc, jawloc, lcheekloc, rcheekloc, learloc, rearloc, mouthloc, noseloc]
@@ -27,4 +27,4 @@ sohl:
     perceptionPenaltyBase: -5
 ---
 
-The Kûrbúl 3/4-Helm offers a unique blend of protection and distinctive style. Made from treated leather known as Kûrbúl, this helm covers a significant portion of the head and face while remaining relatively lightweight. Its design includes reinforced ridges and elaborate embossing, catering to those who require both function and a touch of visual impact.
+The Courbuli 3/4-Helm offers a unique blend of protection and distinctive style. Made from treated leather known as Courbuli, this helm covers a significant portion of the head and face while remaining relatively lightweight. Its design includes reinforced ridges and elaborate embossing, catering to those who require both function and a touch of visual impact.

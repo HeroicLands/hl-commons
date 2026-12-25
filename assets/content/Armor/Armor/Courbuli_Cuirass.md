@@ -1,6 +1,6 @@
 ---
 shortcode: kcui
-name: {full: Kûrbúl Cuirass}
+name: {full: Courbuli Cuirass}
 type: armorgear
 description: "Specially treated leather torso armor for those prioritizing agility."
 tags: []
@@ -8,8 +8,8 @@ data:
   kind: armor
   icon: sohl-none-icon-lorcbreastplate
   armorType: Cuirass
-  detailMaterial: Kûrbúl
-  material: Kûrbúl
+  detailMaterial: Courbuli
+  material: Courbuli
   weight: 9.1
   value: 120
   durability: 13
@@ -18,11 +18,11 @@ data:
   packFolder: armorarmor
 sohl:
   system:
-    material: Kûrbúl
+    material: Courbuli
     locations: {flexible: [], rigid: [thrxloc, abdmnloc]}
     protectionBase: {blunt: 4, edged: 6, piercing: 5, fire: 4}
     encumbrance: 5
     perceptionPenaltyBase: 0
 ---
 
-The Kûrbúl Cuirass is a torso armor made from specially treated leather, offering moderate protection with a lighter weight. Decorated with intricate designs, it caters to those needing agility without sacrificing too much defense.
+The Courbuli Cuirass is a torso armor made from specially treated leather, offering moderate protection with a lighter weight. Decorated with intricate designs, it caters to those needing agility without sacrificing too much defense.

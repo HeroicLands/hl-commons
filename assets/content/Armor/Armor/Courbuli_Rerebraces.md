@@ -1,6 +1,6 @@
 ---
 shortcode: krebr
-name: {full: Kûrbúl Rerebraces}
+name: {full: Courbuli Rerebraces}
 type: armorgear
 description: "Leather upper arm guards offering protection and flexibility with ornamental designs."
 tags: []
@@ -8,8 +8,8 @@ data:
   kind: armor
   icon: sohl-none-icon-lorcdorsalscales
   armorType: Rerebraces
-  detailMaterial: Kûrbúl
-  material: Kûrbúl
+  detailMaterial: Courbuli
+  material: Courbuli
   weight: 3
   value: 40
   durability: 13
@@ -18,7 +18,7 @@ data:
   packFolder: armorarmor
 sohl:
   system:
-    material: Kûrbúl
+    material: Courbuli
     locations: {flexible: [], rigid: [lupaloc, rupaloc, lelbloc, relbloc]}
     protectionBase: {blunt: 4, edged: 6, piercing: 5, fire: 4}
     encumbrance: 0
@@ -26,4 +26,4 @@ sohl:
     perceptionPenaltyBase: 0
 ---
 
-The Kûrbúl Rerebraces are treated leather upper arm guards offering moderate protection and flexibility. Decorated with intricate designs, they provide both function and visual appeal for those needing lightweight upper arm armor.
+The Courbuli Rerebraces are treated leather upper arm guards offering moderate protection and flexibility. Decorated with intricate designs, they provide both function and visual appeal for those needing lightweight upper arm armor.
