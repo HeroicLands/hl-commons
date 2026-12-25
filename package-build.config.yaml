@@ -47,17 +47,25 @@ itemBuilders: [sohl, hm3]
 
 # `journals` is undivided by system: the text of an item compiles into a
 # JournalEntry, which is not a system-specific document. Each item pack holds
-# the Foundry items one system builds from the same notes.
+# the Foundry items one system builds from the same notes, and each actor pack
+# the characters one system builds.
 packs:
-    # No note carries an `hm3:` block, so this pack compiles empty.
     - name: items-hm3
       label: Items
       type: Item
       system: hm3
-      mayBeEmpty: true
     - name: items-sohl
       label: Items
       type: Item
+      system: sohl
+    - name: actors-hm3
+      label: Actors (HârnMaster 3)
+      type: Actor
+      system: hm3
+      default: true
+    - name: actors-sohl
+      label: Actors (Song of Heroic Lands)
+      type: Actor
       system: sohl
     - name: journals
       label: Journals
@@ -99,6 +107,8 @@ packageBuild:
               sorting: m
               color: "#3d5a80"
               packs:
+                  - actors-hm3
+                  - actors-sohl
                   - items-hm3
                   - items-sohl
                   - journals

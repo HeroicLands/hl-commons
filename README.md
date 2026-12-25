@@ -40,11 +40,13 @@ The module has no `requiresSystem`. A world loads the item pack that matches its
 
 ## Packs
 
-| Pack         | Type         | System               |
-| ------------ | ------------ | -------------------- |
-| `items-sohl` | Item         | Song of Heroic Lands |
-| `items-hm3`  | Item         | HârnMaster 3         |
-| `journals`   | JournalEntry | Any                  |
+| Pack          | Type         | System               |
+| ------------- | ------------ | -------------------- |
+| `items-sohl`  | Item         | Song of Heroic Lands |
+| `items-hm3`   | Item         | HârnMaster 3         |
+| `actors-sohl` | Actor        | Song of Heroic Lands |
+| `actors-hm3`  | Actor        | HârnMaster 3         |
+| `journals`    | JournalEntry | Any                  |
 
 ## Building
 
