@@ -15,6 +15,7 @@ data:
   craft: {skill: herb, secondary: []}
   templatePriority: 0
   packFolder: expedition
+hm3: {system: {value: 1}}
 sohl: {}
 ---
 

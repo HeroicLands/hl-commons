@@ -16,6 +16,15 @@ data:
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
+hm3:
+  system:
+    value: 264
+    weight: 19.8
+    material: Quilt
+    armorQuality: 0
+    locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen, Hip, Groin, Thigh]
+    protection: {blunt: 5, edged: 3, piercing: 2, fire: 4}
+    size: 6
 sohl:
   system:
     material: Gambeson

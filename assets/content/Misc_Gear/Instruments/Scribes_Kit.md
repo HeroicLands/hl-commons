@@ -15,6 +15,7 @@ data:
   craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: instruments
+hm3: {system: {value: 36, weight: 2.4, notes: 0.6 lbs. capacity}}
 sohl: {}
 ---
 

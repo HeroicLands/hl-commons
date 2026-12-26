@@ -1,0 +1,17 @@
+---
+shortcode: crucibleglassminer
+name: {full: "Crucible (glass, miner)"}
+type: miscgear
+tags: [instruments]
+data:
+  kind: miscgear
+  icon: icon-lorcswapbag
+  category: instruments
+  weight: 2.3
+  value: 4
+  templatePriority: 0
+  packFolder: instruments
+hm3: {system: {notes: 1 pt. capacity}}
+---
+
+Please refer to rulebook for details.

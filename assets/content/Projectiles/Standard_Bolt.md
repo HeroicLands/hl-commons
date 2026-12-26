@@ -15,6 +15,15 @@ data:
   craft: {skill: fltch, secondary: [wood, mtlc]}
   templatePriority: 0
   packFolder: projectiles
+hm3:
+  system:
+    weight: 0.2
+    assocSkill: Crossbow
+    weaponQuality: 10
+    weaponAspect: Piercing
+    attackModifier: 0
+    range: {short: 100, medium: 200, long: 400, extreme: 800}
+    impact: {short: 8, medium: 7, long: 6, extreme: 5}
 sohl:
   traits: {ARvalue: 4, bleed: false}
   system: {impactBase: {die: 12, modifier: -1, aspect: piercing}}

@@ -14,6 +14,18 @@ data:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    value: 84
+    weight: 4
+    assocSkill: Club
+    weaponQuality: 11
+    attack: 15
+    defense: 5
+    attackModifier: 0
+    blunt: 6
+    edged: -1
+    piercing: -1
 sohl:
   system:
     heftBase: 11

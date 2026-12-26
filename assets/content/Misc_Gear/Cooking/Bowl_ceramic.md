@@ -15,6 +15,7 @@ data:
   craft: {skill: cmcs, secondary: []}
   templatePriority: 0
   packFolder: cooking
+hm3: {system: {weight: 3.4, notes: 4 pt. capacity}}
 sohl: {}
 ---
 

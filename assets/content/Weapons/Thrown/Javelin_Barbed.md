@@ -14,6 +14,17 @@ data:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    value: 0
+    assocSkill: Spear
+    weaponQuality: 10
+    attack: 15
+    defense: 5
+    attackModifier: -10
+    blunt: 2
+    edged: -1
+    piercing: 6
 sohl:
   system:
     heftBase: 11

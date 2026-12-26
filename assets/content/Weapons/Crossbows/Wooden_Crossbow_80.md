@@ -14,6 +14,17 @@ data:
   craft: {skill: fltch, secondary: [wood, timb]}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    weight: 5
+    assocSkill: Bow
+    weaponQuality: 10
+    attack: 5
+    defense: 5
+    attackModifier: 0
+    blunt: 3
+    edged: -1
+    piercing: -1
 sohl:
   system:
     heftBase: 0

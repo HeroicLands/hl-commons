@@ -1,0 +1,17 @@
+---
+shortcode: buoy
+name: {full: Buoy}
+type: miscgear
+tags: [tack]
+data:
+  kind: miscgear
+  icon: icon-lorcswapbag
+  category: tack
+  weight: 6
+  value: 24
+  templatePriority: 0
+  packFolder: tack
+hm3: {system: {}}
+---
+
+Please refer to rulebook for details.
