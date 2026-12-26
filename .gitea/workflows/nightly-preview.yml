@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Builds the HeroicLands Common Items site from `main` once a night, and on demand from the Run
 # workflow button, and publishes it to the internal preview host at
-# https://www.internal.heroiclands.org/commons/. The build runs on the `nightly`
+# https://www.preview.pupluppy.internal/commons/. The build runs on the `nightly`
 # runner label; a failed build files an issue and leaves the last good preview.
 # The cron is in UTC: 10:40 falls inside the midnight to 04:00 Pacific window
 # in winter and in summer.
@@ -17,7 +17,7 @@ permissions:
 
 jobs:
     preview:
-        uses: HeroicLands/.github/.gitea/workflows/nightly-preview.yml@185ef16e63d46f11083e4e60279a0178e9940d87 # main
+        uses: HeroicLands/.github/.gitea/workflows/nightly-preview.yml@14a95ecea128f840ab50b01f25cd0ee7cb1354c3 # main
         with:
             package: commons
         # By name, never `secrets: inherit`.
