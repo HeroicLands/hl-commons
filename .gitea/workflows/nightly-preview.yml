@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Builds the HeroicLands Common Items site from `main` once a night, and on demand from the Run
+# workflow button, and publishes it to the internal preview host at
+# https://www.internal.heroiclands.org/commons/. The build runs on the `nightly`
+# runner label; a failed build files an issue and leaves the last good preview.
+# The cron is in UTC: 10:40 falls inside the midnight to 04:00 Pacific window
+# in winter and in summer.
+name: Nightly site preview
+
+on:
+    schedule:
+        - cron: "40 10 * * *"
+    workflow_dispatch:
+
+permissions:
+    contents: read
+
+jobs:
+    preview:
+        uses: HeroicLands/.github/.gitea/workflows/nightly-preview.yml@185ef16e63d46f11083e4e60279a0178e9940d87 # main
+        with:
+            package: commons
+        # By name, never `secrets: inherit`.
+        secrets:
+            PREVIEW_SSH_PRIVATE_KEY: ${{ secrets.PREVIEW_SSH_PRIVATE_KEY }}
+            RELEASE_BOT_TOKEN: ${{ secrets.RELEASE_BOT_TOKEN }}
+            PACKAGE_BUILD_GITHUB_API_TOKEN: ${{ secrets.PACKAGE_BUILD_GITHUB_API_TOKEN }}
