@@ -17,7 +17,7 @@ permissions:
 
 jobs:
     preview:
-        uses: HeroicLands/.github/.gitea/workflows/nightly-preview.yml@30013f1c51f6b593d39730d285c891dfeaf83145 # main
+        uses: HeroicLands/.github/.gitea/workflows/nightly-preview.yml@185ef16e63d46f11083e4e60279a0178e9940d87 # main
         with:
             package: commons
         # By name, never `secrets: inherit`.
