@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: natural
 hm3: {system: {notes: per bu.}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

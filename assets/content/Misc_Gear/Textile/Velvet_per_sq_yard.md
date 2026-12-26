@@ -15,6 +15,7 @@ data:
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: textile
+hm3: {}
 sohl: {}
 ---
 

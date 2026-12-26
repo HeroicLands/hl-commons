@@ -15,6 +15,7 @@ data:
   craft: {skill: srvl, secondary: []}
   templatePriority: 0
   packFolder: food
+hm3: {}
 sohl: {}
 
 # hmk:

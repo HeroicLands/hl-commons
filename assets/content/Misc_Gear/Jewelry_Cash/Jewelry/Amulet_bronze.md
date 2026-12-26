@@ -15,6 +15,7 @@ data:
   craft: {skill: jewl, secondary: [mtlc]}
   templatePriority: 0
   packFolder: jewelry
+hm3: {}
 sohl: {}
 ---
 

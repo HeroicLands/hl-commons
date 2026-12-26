@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: tack
 hm3: {system: {notes: cost is a minimum}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

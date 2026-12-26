@@ -15,6 +15,7 @@ data:
   craft: {skill: cmcs, secondary: []}
   templatePriority: 0
   packFolder: cooking
+hm3: {}
 sohl: {}
 ---
 

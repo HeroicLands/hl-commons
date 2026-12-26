@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: cooking
 hm3: {system: {notes: ¼ lb. capacity}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

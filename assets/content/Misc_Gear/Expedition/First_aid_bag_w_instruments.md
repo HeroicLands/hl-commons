@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: expedition
 hm3: {system: {notes: 3 lb. capacity}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

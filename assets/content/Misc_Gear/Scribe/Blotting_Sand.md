@@ -15,6 +15,7 @@ data:
   craft: {skill: mnrl, secondary: []}
   templatePriority: 0
   packFolder: scribe
+hm3: {}
 sohl: {}
 ---
 

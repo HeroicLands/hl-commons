@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: tack
 hm3: {system: {notes: 15 lb. capacity}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

@@ -15,6 +15,7 @@ data:
   craft: {skill: pfmy, secondary: []}
   templatePriority: 0
   packFolder: expedition
+hm3: {}
 sohl: {}
 ---
 

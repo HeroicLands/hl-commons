@@ -15,6 +15,7 @@ data:
   craft: {skill: glas, secondary: []}
   templatePriority: 0
   packFolder: instruments
+hm3: {}
 sohl: {}
 ---
 

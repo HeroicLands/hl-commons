@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: stone
 hm3: {system: {notes: 8 in. x 12 in. x ½ in.}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

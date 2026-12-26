@@ -15,6 +15,7 @@ data:
   craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: religious
+hm3: {}
 sohl: {}
 ---
 

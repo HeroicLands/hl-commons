@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: lighting
 hm3: {system: {notes: per gal.}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

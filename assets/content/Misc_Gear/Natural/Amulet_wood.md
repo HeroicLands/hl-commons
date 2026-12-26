@@ -15,6 +15,7 @@ data:
   craft: {skill: wood, secondary: [wood]}
   templatePriority: 0
   packFolder: natural
+hm3: {}
 sohl: {}
 ---
 

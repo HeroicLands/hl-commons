@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: furniture
 hm3: {system: {notes: per ft.}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

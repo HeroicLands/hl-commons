@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: textile
 hm3: {system: {notes: 48 sq. yd.}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

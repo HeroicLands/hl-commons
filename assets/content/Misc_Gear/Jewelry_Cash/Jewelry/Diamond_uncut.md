@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: jewelry
 hm3: {system: {notes: per ct.^3}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

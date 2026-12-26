@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: stone
 hm3: {system: {notes: per sq. ft.}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

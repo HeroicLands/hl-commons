@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: containers
 hm3: {system: {}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.

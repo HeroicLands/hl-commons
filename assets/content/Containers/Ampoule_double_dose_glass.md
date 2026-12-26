@@ -14,6 +14,7 @@ data:
   craft: {skill: glas, secondary: []}
   templatePriority: 0
   packFolder: containers
+hm3: {}
 sohl: {system: {maxCapacityBase: 0.0625}}
 ---
 

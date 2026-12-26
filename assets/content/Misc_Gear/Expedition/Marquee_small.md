@@ -12,6 +12,7 @@ data:
   templatePriority: 0
   packFolder: expedition
 hm3: {system: {notes: 8 ft. x 12 ft.}}
+sohl: {}
 ---
 
 Please refer to rulebook for details.
