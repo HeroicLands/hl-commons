@@ -23,20 +23,6 @@ data:
   occupation: Raider Huscarl, Medium Foot
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 11
-    dex: 13
-    agl: 14
-    int: 9
-    aur: 11
-    wil: 11
-    eye: 5
-    hrg: 11
-    sml: 12
-    voi: 16
-    cml: 5
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,23 @@ hm3:
       system: {weight: 1}
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 11}
+      dexterity: {base: 13}
+      agility: {base: 14}
+      intelligence: {base: 9}
+      aura: {base: 11}
+      will: {base: 11}
+      eyesight: {base: 5}
+      hearing: {base: 11}
+      smell: {base: 12}
+      voice: {base: 16}
+      comeliness: {base: 5}
+      morality: {base: 15}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

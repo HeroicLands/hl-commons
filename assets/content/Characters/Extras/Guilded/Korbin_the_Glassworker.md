@@ -23,20 +23,6 @@ data:
   occupation: Glassworker
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 10
-    dex: 14
-    agl: 11
-    int: 11
-    aur: 14
-    wil: 13
-    eye: 12
-    hrg: 10
-    sml: 18
-    voi: 8
-    cml: 7
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -90,7 +76,23 @@ hm3:
     - {shortcode: LTunic, type: armorgear}
     - {shortcode: Kni, type: weapongear}
     - {shortcode: backbagsmcanvas, type: containergear}
-  system: {species: human, move: 9}
+  system:
+    species: human
+    move: {base: 9}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 10}
+      dexterity: {base: 14}
+      agility: {base: 11}
+      intelligence: {base: 11}
+      aura: {base: 14}
+      will: {base: 13}
+      eyesight: {base: 12}
+      hearing: {base: 10}
+      smell: {base: 18}
+      voice: {base: 8}
+      comeliness: {base: 7}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

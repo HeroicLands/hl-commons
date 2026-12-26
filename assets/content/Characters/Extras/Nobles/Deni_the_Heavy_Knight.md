@@ -23,20 +23,6 @@ data:
   occupation: Feudal Knight, Heavy
 hm3:
   type: character
-  attributes:
-    str: 17
-    sta: 15
-    dex: 8
-    agl: 11
-    int: 10
-    aur: 14
-    wil: 12
-    eye: 16
-    hrg: 13
-    sml: 8
-    voi: 10
-    cml: 4
-    mor: 5
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -103,7 +89,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 17}
+      stamina: {base: 15}
+      dexterity: {base: 8}
+      agility: {base: 11}
+      intelligence: {base: 10}
+      aura: {base: 14}
+      will: {base: 12}
+      eyesight: {base: 16}
+      hearing: {base: 13}
+      smell: {base: 8}
+      voice: {base: 10}
+      comeliness: {base: 4}
+      morality: {base: 5}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 17}}

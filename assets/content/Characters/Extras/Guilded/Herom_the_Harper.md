@@ -23,20 +23,6 @@ data:
   occupation: Harper/Skald
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 11
-    dex: 15
-    agl: 11
-    int: 13
-    aur: 8
-    wil: 16
-    eye: 9
-    hrg: 13
-    sml: 17
-    voi: 11
-    cml: 10
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -105,7 +91,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 4, weight: 0.5}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 11}
+      dexterity: {base: 15}
+      agility: {base: 11}
+      intelligence: {base: 13}
+      aura: {base: 8}
+      will: {base: 16}
+      eyesight: {base: 9}
+      hearing: {base: 13}
+      smell: {base: 17}
+      voice: {base: 11}
+      comeliness: {base: 10}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

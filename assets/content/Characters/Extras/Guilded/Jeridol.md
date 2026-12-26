@@ -23,20 +23,6 @@ data:
   occupation: Miller/Millwright
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 15
-    dex: 12
-    agl: 16
-    int: 18
-    aur: 12
-    wil: 11
-    eye: 7
-    hrg: 7
-    sml: 12
-    voi: 13
-    cml: 11
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {weight: 1}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 15}
+      dexterity: {base: 12}
+      agility: {base: 16}
+      intelligence: {base: 18}
+      aura: {base: 12}
+      will: {base: 11}
+      eyesight: {base: 7}
+      hearing: {base: 7}
+      smell: {base: 12}
+      voice: {base: 13}
+      comeliness: {base: 11}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

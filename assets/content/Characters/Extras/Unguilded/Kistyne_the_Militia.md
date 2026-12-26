@@ -23,20 +23,6 @@ data:
   occupation: Militia
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 13
-    dex: 13
-    agl: 10
-    int: 17
-    aur: 8
-    wil: 16
-    eye: 10
-    hrg: 11
-    sml: 16
-    voi: 14
-    cml: 13
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,23 @@ hm3:
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: spoonpewte, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 13}
+      dexterity: {base: 13}
+      agility: {base: 10}
+      intelligence: {base: 17}
+      aura: {base: 8}
+      will: {base: 16}
+      eyesight: {base: 10}
+      hearing: {base: 11}
+      smell: {base: 16}
+      voice: {base: 14}
+      comeliness: {base: 13}
+      morality: {base: 12}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

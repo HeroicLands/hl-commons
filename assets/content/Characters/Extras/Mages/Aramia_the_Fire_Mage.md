@@ -23,20 +23,6 @@ data:
   occupation: Mage/Fire****
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 12
-    dex: 16
-    agl: 14
-    int: 14
-    aur: 15
-    wil: 12
-    eye: 12
-    hrg: 15
-    sml: 13
-    voi: 12
-    cml: 9
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -116,7 +102,23 @@ hm3:
     - {shortcode: firstaidbagwinstruments, type: miscgear}
     - {shortcode: writingkitportable, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 12}
+      dexterity: {base: 16}
+      agility: {base: 14}
+      intelligence: {base: 14}
+      aura: {base: 15}
+      will: {base: 12}
+      eyesight: {base: 12}
+      hearing: {base: 15}
+      smell: {base: 13}
+      voice: {base: 12}
+      comeliness: {base: 9}
+      morality: {base: 16}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

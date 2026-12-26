@@ -23,20 +23,6 @@ data:
   occupation: Shaman
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 16
-    dex: 11
-    agl: 15
-    int: 9
-    aur: 14
-    wil: 8
-    eye: 16
-    hrg: 12
-    sml: 8
-    voi: 11
-    cml: 12
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -109,7 +95,23 @@ hm3:
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: ropehempperft330lbcap, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 16}
+      dexterity: {base: 11}
+      agility: {base: 15}
+      intelligence: {base: 9}
+      aura: {base: 14}
+      will: {base: 8}
+      eyesight: {base: 16}
+      hearing: {base: 12}
+      smell: {base: 8}
+      voice: {base: 11}
+      comeliness: {base: 12}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

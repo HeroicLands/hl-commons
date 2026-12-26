@@ -23,20 +23,6 @@ data:
   occupation: Miller/Millwright
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 14
-    dex: 18
-    agl: 8
-    int: 11
-    aur: 11
-    wil: 13
-    eye: 13
-    hrg: 7
-    sml: 11
-    voi: 11
-    cml: 10
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 2, weight: 0.1}
-  system: {species: human, move: 6}
+  system:
+    species: human
+    move: {base: 6}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 14}
+      dexterity: {base: 18}
+      agility: {base: 8}
+      intelligence: {base: 11}
+      aura: {base: 11}
+      will: {base: 13}
+      eyesight: {base: 13}
+      hearing: {base: 7}
+      smell: {base: 11}
+      voice: {base: 11}
+      comeliness: {base: 10}
+      morality: {base: 12}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

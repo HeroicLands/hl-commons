@@ -23,20 +23,6 @@ data:
   occupation: Feudal Yeoman, Shortbow
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 11
-    dex: 15
-    agl: 9
-    int: 15
-    aur: 12
-    wil: 13
-    eye: 14
-    hrg: 16
-    sml: 6
-    voi: 9
-    cml: 12
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 9}
+  system:
+    species: human
+    move: {base: 9}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 11}
+      dexterity: {base: 15}
+      agility: {base: 9}
+      intelligence: {base: 15}
+      aura: {base: 12}
+      will: {base: 13}
+      eyesight: {base: 14}
+      hearing: {base: 16}
+      smell: {base: 6}
+      voice: {base: 9}
+      comeliness: {base: 12}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

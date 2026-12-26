@@ -23,20 +23,6 @@ data:
   occupation: Sage/Tutor
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 9
-    dex: 11
-    agl: 3
-    int: 11
-    aur: 16
-    wil: 14
-    eye: 8
-    hrg: 0
-    sml: 10
-    voi: 13
-    cml: 9
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
     - {shortcode: writingkitportable, type: miscgear}
     - {shortcode: spoonpewte, type: miscgear}
     - {shortcode: tankardpew, type: miscgear}
-  system: {species: human, move: 0}
+  system:
+    species: human
+    move: {base: 0}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 9}
+      dexterity: {base: 11}
+      agility: {base: 3}
+      intelligence: {base: 11}
+      aura: {base: 16}
+      will: {base: 14}
+      eyesight: {base: 8}
+      hearing: {base: 0}
+      smell: {base: 10}
+      voice: {base: 13}
+      comeliness: {base: 9}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

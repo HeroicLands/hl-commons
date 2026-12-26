@@ -23,20 +23,6 @@ data:
   occupation: Chandler
 hm3:
   type: character
-  attributes:
-    str: 6
-    sta: 11
-    dex: 7
-    agl: 20
-    int: 14
-    aur: 10
-    wil: 11
-    eye: 7
-    hrg: 14
-    sml: 13
-    voi: 7
-    cml: 13
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -94,7 +80,23 @@ hm3:
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 17}
+  system:
+    species: human
+    move: {base: 17}
+    abilities:
+      strength: {base: 6}
+      stamina: {base: 11}
+      dexterity: {base: 7}
+      agility: {base: 20}
+      intelligence: {base: 14}
+      aura: {base: 10}
+      will: {base: 11}
+      eyesight: {base: 7}
+      hearing: {base: 14}
+      smell: {base: 13}
+      voice: {base: 7}
+      comeliness: {base: 13}
+      morality: {base: 14}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 6}}

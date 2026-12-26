@@ -23,20 +23,6 @@ data:
   occupation: Hideworker
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 10
-    dex: 6
-    agl: 6
-    int: 8
-    aur: 16
-    wil: 7
-    eye: 13
-    hrg: 14
-    sml: 9
-    voi: 12
-    cml: 16
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -91,7 +77,23 @@ hm3:
     - {shortcode: hideworkingkitportable, type: miscgear}
     - {shortcode: hidelambsk, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 8}
+  system:
+    species: human
+    move: {base: 8}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 10}
+      dexterity: {base: 6}
+      agility: {base: 6}
+      intelligence: {base: 8}
+      aura: {base: 16}
+      will: {base: 7}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 9}
+      voice: {base: 12}
+      comeliness: {base: 16}
+      morality: {base: 14}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 18}}

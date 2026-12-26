@@ -23,20 +23,6 @@ data:
   occupation: Metalsmith
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 16
-    dex: 12
-    agl: 7
-    int: 16
-    aur: 13
-    wil: 13
-    eye: 11
-    hrg: 11
-    sml: 13
-    voi: 11
-    cml: 6
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
       system: {value: 24, weight: 10}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 16}
+      dexterity: {base: 12}
+      agility: {base: 7}
+      intelligence: {base: 16}
+      aura: {base: 13}
+      will: {base: 13}
+      eyesight: {base: 11}
+      hearing: {base: 11}
+      smell: {base: 13}
+      voice: {base: 11}
+      comeliness: {base: 6}
+      morality: {base: 16}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

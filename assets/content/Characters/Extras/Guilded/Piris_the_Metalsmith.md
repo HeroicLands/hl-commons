@@ -23,20 +23,6 @@ data:
   occupation: Metalsmith
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 9
-    dex: 17
-    agl: 19
-    int: 7
-    aur: 14
-    wil: 12
-    eye: 13
-    hrg: 6
-    sml: 10
-    voi: 10
-    cml: 11
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
       system: {value: 24, weight: 10}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 17}
+  system:
+    species: human
+    move: {base: 17}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 9}
+      dexterity: {base: 17}
+      agility: {base: 19}
+      intelligence: {base: 7}
+      aura: {base: 14}
+      will: {base: 12}
+      eyesight: {base: 13}
+      hearing: {base: 6}
+      smell: {base: 10}
+      voice: {base: 10}
+      comeliness: {base: 11}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 8}}

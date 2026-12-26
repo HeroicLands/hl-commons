@@ -23,20 +23,6 @@ data:
   occupation: Prostitute/Pimp
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 15
-    dex: 13
-    agl: 13
-    int: 12
-    aur: 11
-    wil: 12
-    eye: 12
-    hrg: 12
-    sml: 15
-    voi: 14
-    cml: 16
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 2, weight: 0.1}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 15}
+      dexterity: {base: 13}
+      agility: {base: 13}
+      intelligence: {base: 12}
+      aura: {base: 11}
+      will: {base: 12}
+      eyesight: {base: 12}
+      hearing: {base: 12}
+      smell: {base: 15}
+      voice: {base: 14}
+      comeliness: {base: 16}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 8}}

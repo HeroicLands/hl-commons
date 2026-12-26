@@ -23,20 +23,6 @@ data:
   occupation: Advocate
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 12
-    dex: 10
-    agl: 7
-    int: 14
-    aur: 12
-    wil: 9
-    eye: 6
-    hrg: 6
-    sml: 17
-    voi: 14
-    cml: 14
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -94,7 +80,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: writingkitportable, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 12}
+      dexterity: {base: 10}
+      agility: {base: 7}
+      intelligence: {base: 14}
+      aura: {base: 12}
+      will: {base: 9}
+      eyesight: {base: 6}
+      hearing: {base: 6}
+      smell: {base: 17}
+      voice: {base: 14}
+      comeliness: {base: 14}
+      morality: {base: 6}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

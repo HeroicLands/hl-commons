@@ -23,20 +23,6 @@ data:
   occupation: Seaman
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 14
-    dex: 13
-    agl: 11
-    int: 14
-    aur: 17
-    wil: 8
-    eye: 15
-    hrg: 10
-    sml: 8
-    voi: 9
-    cml: 3
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {weight: 1}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 14}
+      dexterity: {base: 13}
+      agility: {base: 11}
+      intelligence: {base: 14}
+      aura: {base: 17}
+      will: {base: 8}
+      eyesight: {base: 15}
+      hearing: {base: 10}
+      smell: {base: 8}
+      voice: {base: 9}
+      comeliness: {base: 3}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

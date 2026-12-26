@@ -23,20 +23,6 @@ data:
   occupation: Legionnaire, Shortbow
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 15
-    dex: 13
-    agl: 13
-    int: 11
-    aur: 10
-    wil: 11
-    eye: 11
-    hrg: 12
-    sml: 14
-    voi: 9
-    cml: 11
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -105,7 +91,23 @@ hm3:
     - {shortcode: Bklr, type: weapongear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 15}
+      dexterity: {base: 13}
+      agility: {base: 13}
+      intelligence: {base: 11}
+      aura: {base: 10}
+      will: {base: 11}
+      eyesight: {base: 11}
+      hearing: {base: 12}
+      smell: {base: 14}
+      voice: {base: 9}
+      comeliness: {base: 11}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

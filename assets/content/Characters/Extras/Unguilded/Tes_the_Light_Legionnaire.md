@@ -23,20 +23,6 @@ data:
   occupation: Legionnaire, Light
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 11
-    dex: 12
-    agl: 10
-    int: 5
-    aur: 10
-    wil: 16
-    eye: 16
-    hrg: 11
-    sml: 8
-    voi: 16
-    cml: 12
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: TwrSh, type: weapongear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 6}
+  system:
+    species: human
+    move: {base: 6}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 11}
+      dexterity: {base: 12}
+      agility: {base: 10}
+      intelligence: {base: 5}
+      aura: {base: 10}
+      will: {base: 16}
+      eyesight: {base: 16}
+      hearing: {base: 11}
+      smell: {base: 8}
+      voice: {base: 16}
+      comeliness: {base: 12}
+      morality: {base: 7}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 18}}

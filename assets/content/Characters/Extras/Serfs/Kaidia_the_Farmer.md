@@ -23,20 +23,6 @@ data:
   occupation: Farmer
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 9
-    dex: 12
-    agl: 11
-    int: 14
-    aur: 12
-    wil: 9
-    eye: 11
-    hrg: 9
-    sml: 12
-    voi: 13
-    cml: 9
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -92,7 +78,23 @@ hm3:
     - {shortcode: scythe, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 9}
+  system:
+    species: human
+    move: {base: 9}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 9}
+      dexterity: {base: 12}
+      agility: {base: 11}
+      intelligence: {base: 14}
+      aura: {base: 12}
+      will: {base: 9}
+      eyesight: {base: 11}
+      hearing: {base: 9}
+      smell: {base: 12}
+      voice: {base: 13}
+      comeliness: {base: 9}
+      morality: {base: 12}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

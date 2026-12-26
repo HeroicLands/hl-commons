@@ -23,20 +23,6 @@ data:
   occupation: Elf Horsebow
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 11
-    dex: 12
-    agl: 10
-    int: 16
-    aur: 15
-    wil: 14
-    eye: 13
-    hrg: 13
-    sml: 12
-    voi: 12
-    cml: 15
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -103,7 +89,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: LtLeg, type: armorgear}
     - {shortcode: KnSh, type: weapongear}
-  system: {species: elf, move: 13}
+  system:
+    species: elf
+    move: {base: 13}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 11}
+      dexterity: {base: 12}
+      agility: {base: 10}
+      intelligence: {base: 16}
+      aura: {base: 15}
+      will: {base: 14}
+      eyesight: {base: 13}
+      hearing: {base: 13}
+      smell: {base: 12}
+      voice: {base: 12}
+      comeliness: {base: 15}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

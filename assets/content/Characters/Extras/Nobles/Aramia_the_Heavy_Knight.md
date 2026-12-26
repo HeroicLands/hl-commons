@@ -23,20 +23,6 @@ data:
   occupation: Feudal Knight, Heavy
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 14
-    dex: 7
-    agl: 19
-    int: 8
-    aur: 15
-    wil: 15
-    eye: 6
-    hrg: 8
-    sml: 11
-    voi: 8
-    cml: 11
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -107,7 +93,23 @@ hm3:
       system: {value: 48, weight: 1}
     - {shortcode: spoonpewte, type: miscgear}
     - {shortcode: tankardpew, type: miscgear}
-  system: {species: human, move: 15}
+  system:
+    species: human
+    move: {base: 15}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 14}
+      dexterity: {base: 7}
+      agility: {base: 19}
+      intelligence: {base: 8}
+      aura: {base: 15}
+      will: {base: 15}
+      eyesight: {base: 6}
+      hearing: {base: 8}
+      smell: {base: 11}
+      voice: {base: 8}
+      comeliness: {base: 11}
+      morality: {base: 12}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

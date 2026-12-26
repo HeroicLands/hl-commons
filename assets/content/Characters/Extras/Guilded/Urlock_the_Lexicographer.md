@@ -23,20 +23,6 @@ data:
   occupation: Lexicographer
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 7
-    dex: 11
-    agl: 9
-    int: 16
-    aur: 11
-    wil: 12
-    eye: 12
-    hrg: 10
-    sml: 13
-    voi: 7
-    cml: 13
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 20, weight: 0.1}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 7}
+      dexterity: {base: 11}
+      agility: {base: 9}
+      intelligence: {base: 16}
+      aura: {base: 11}
+      will: {base: 12}
+      eyesight: {base: 12}
+      hearing: {base: 10}
+      smell: {base: 13}
+      voice: {base: 7}
+      comeliness: {base: 13}
+      morality: {base: 15}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

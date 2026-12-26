@@ -23,20 +23,6 @@ data:
   occupation: Elf Knight
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 12
-    dex: 9
-    agl: 15
-    int: 13
-    aur: 11
-    wil: 12
-    eye: 14
-    hrg: 10
-    sml: 14
-    voi: 12
-    cml: 13
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -110,7 +96,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {weight: 1, value: 0}
-  system: {species: elf, move: 14}
+  system:
+    species: elf
+    move: {base: 14}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 12}
+      dexterity: {base: 9}
+      agility: {base: 15}
+      intelligence: {base: 13}
+      aura: {base: 11}
+      will: {base: 12}
+      eyesight: {base: 14}
+      hearing: {base: 10}
+      smell: {base: 14}
+      voice: {base: 12}
+      comeliness: {base: 13}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

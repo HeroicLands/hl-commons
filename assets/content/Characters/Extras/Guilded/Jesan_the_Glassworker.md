@@ -23,20 +23,6 @@ data:
   occupation: Glassworker
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 16
-    dex: 10
-    agl: 14
-    int: 12
-    aur: 11
-    wil: 15
-    eye: 11
-    hrg: 12
-    sml: 12
-    voi: 11
-    cml: 12
-    mor: 5
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -95,7 +81,23 @@ hm3:
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 16}
+  system:
+    species: human
+    move: {base: 16}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 16}
+      dexterity: {base: 10}
+      agility: {base: 14}
+      intelligence: {base: 12}
+      aura: {base: 11}
+      will: {base: 15}
+      eyesight: {base: 11}
+      hearing: {base: 12}
+      smell: {base: 12}
+      voice: {base: 11}
+      comeliness: {base: 12}
+      morality: {base: 5}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

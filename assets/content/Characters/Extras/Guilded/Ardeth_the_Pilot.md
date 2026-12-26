@@ -23,20 +23,6 @@ data:
   occupation: Pilot
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 15
-    dex: 17
-    agl: 12
-    int: 11
-    aur: 11
-    wil: 10
-    eye: 9
-    hrg: 12
-    sml: 11
-    voi: 9
-    cml: 11
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 8}
+  system:
+    species: human
+    move: {base: 8}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 15}
+      dexterity: {base: 17}
+      agility: {base: 12}
+      intelligence: {base: 11}
+      aura: {base: 11}
+      will: {base: 10}
+      eyesight: {base: 9}
+      hearing: {base: 12}
+      smell: {base: 11}
+      voice: {base: 9}
+      comeliness: {base: 11}
+      morality: {base: 14}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

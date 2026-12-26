@@ -23,20 +23,6 @@ data:
   occupation: Herdsman
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 13
-    dex: 9
-    agl: 13
-    int: 5
-    aur: 19
-    wil: 5
-    eye: 7
-    hrg: 6
-    sml: 9
-    voi: 14
-    cml: 16
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 13}
+      dexterity: {base: 9}
+      agility: {base: 13}
+      intelligence: {base: 5}
+      aura: {base: 19}
+      will: {base: 5}
+      eyesight: {base: 7}
+      hearing: {base: 6}
+      smell: {base: 9}
+      voice: {base: 14}
+      comeliness: {base: 16}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

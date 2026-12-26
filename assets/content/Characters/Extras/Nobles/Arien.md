@@ -23,20 +23,6 @@ data:
   occupation: Patrician
 hm3:
   type: character
-  attributes:
-    str: 19
-    sta: 15
-    dex: 9
-    agl: 11
-    int: 11
-    aur: 11
-    wil: 15
-    eye: 11
-    hrg: 12
-    sml: 10
-    voi: 7
-    cml: 6
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,23 @@ hm3:
       system: {value: 5, weight: 0.05}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 19}
+      stamina: {base: 15}
+      dexterity: {base: 9}
+      agility: {base: 11}
+      intelligence: {base: 11}
+      aura: {base: 11}
+      will: {base: 15}
+      eyesight: {base: 11}
+      hearing: {base: 12}
+      smell: {base: 10}
+      voice: {base: 7}
+      comeliness: {base: 6}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 18}}

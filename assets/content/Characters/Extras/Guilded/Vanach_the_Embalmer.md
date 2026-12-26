@@ -23,20 +23,6 @@ data:
   occupation: Embalmer
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 9
-    dex: 12
-    agl: 7
-    int: 15
-    aur: 13
-    wil: 10
-    eye: 15
-    hrg: 7
-    sml: 11
-    voi: 10
-    cml: 7
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {weight: 1}
     - {shortcode: tndrbx, type: miscgear}
-  system: {species: human, move: 8}
+  system:
+    species: human
+    move: {base: 8}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 9}
+      dexterity: {base: 12}
+      agility: {base: 7}
+      intelligence: {base: 15}
+      aura: {base: 13}
+      will: {base: 10}
+      eyesight: {base: 15}
+      hearing: {base: 7}
+      smell: {base: 11}
+      voice: {base: 10}
+      comeliness: {base: 7}
+      morality: {base: 12}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

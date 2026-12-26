@@ -23,20 +23,6 @@ data:
   occupation: Thief
 hm3:
   type: character
-  attributes:
-    str: 6
-    sta: 12
-    dex: 16
-    agl: 13
-    int: 12
-    aur: 13
-    wil: 12
-    eye: 14
-    hrg: 12
-    sml: 10
-    voi: 13
-    cml: 7
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 1, weight: 0.03}
     - {shortcode: ropehempperft330lbcap, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 6}
+      stamina: {base: 12}
+      dexterity: {base: 16}
+      agility: {base: 13}
+      intelligence: {base: 12}
+      aura: {base: 13}
+      will: {base: 12}
+      eyesight: {base: 14}
+      hearing: {base: 12}
+      smell: {base: 10}
+      voice: {base: 13}
+      comeliness: {base: 7}
+      morality: {base: 15}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 6}}

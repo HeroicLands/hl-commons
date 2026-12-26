@@ -23,20 +23,6 @@ data:
   occupation: Metalsmith
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 12
-    dex: 14
-    agl: 12
-    int: 14
-    aur: 13
-    wil: 11
-    eye: 10
-    hrg: 10
-    sml: 13
-    voi: 4
-    cml: 10
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
       system: {value: 24, weight: 10}
     - {shortcode: spoonpewte, type: miscgear}
     - {shortcode: tankardpew, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 12}
+      dexterity: {base: 14}
+      agility: {base: 12}
+      intelligence: {base: 14}
+      aura: {base: 13}
+      will: {base: 11}
+      eyesight: {base: 10}
+      hearing: {base: 10}
+      smell: {base: 13}
+      voice: {base: 4}
+      comeliness: {base: 10}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

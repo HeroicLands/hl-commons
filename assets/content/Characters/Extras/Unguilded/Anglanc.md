@@ -23,20 +23,6 @@ data:
   occupation: Elf Ranger, Light
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 12
-    dex: 12
-    agl: 16
-    int: 14
-    aur: 12
-    wil: 12
-    eye: 13
-    hrg: 13
-    sml: 10
-    voi: 12
-    cml: 12
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
       system: {weight: 1}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: elf, move: 16}
+  system:
+    species: elf
+    move: {base: 16}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 12}
+      dexterity: {base: 12}
+      agility: {base: 16}
+      intelligence: {base: 14}
+      aura: {base: 12}
+      will: {base: 12}
+      eyesight: {base: 13}
+      hearing: {base: 13}
+      smell: {base: 10}
+      voice: {base: 12}
+      comeliness: {base: 12}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

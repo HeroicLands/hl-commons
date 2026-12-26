@@ -23,20 +23,6 @@ data:
   occupation: Cleric/Tempestor
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 8
-    dex: 12
-    agl: 16
-    int: 14
-    aur: 12
-    wil: 5
-    eye: 8
-    hrg: 11
-    sml: 16
-    voi: 16
-    cml: 10
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 8, weight: 0.1}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 8}
+      dexterity: {base: 12}
+      agility: {base: 16}
+      intelligence: {base: 14}
+      aura: {base: 12}
+      will: {base: 5}
+      eyesight: {base: 8}
+      hearing: {base: 11}
+      smell: {base: 16}
+      voice: {base: 16}
+      comeliness: {base: 10}
+      morality: {base: 7}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

@@ -23,20 +23,6 @@ data:
   occupation: Potter
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 10
-    dex: 13
-    agl: 17
-    int: 13
-    aur: 12
-    wil: 15
-    eye: 13
-    hrg: 10
-    sml: 13
-    voi: 15
-    cml: 14
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -91,7 +77,23 @@ hm3:
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 10}
+      dexterity: {base: 13}
+      agility: {base: 17}
+      intelligence: {base: 13}
+      aura: {base: 12}
+      will: {base: 15}
+      eyesight: {base: 13}
+      hearing: {base: 10}
+      smell: {base: 13}
+      voice: {base: 15}
+      comeliness: {base: 14}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 8}}

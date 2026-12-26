@@ -23,20 +23,6 @@ data:
   occupation: Animal Trainer
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 8
-    dex: 10
-    agl: 16
-    int: 13
-    aur: 12
-    wil: 13
-    eye: 7
-    hrg: 10
-    sml: 10
-    voi: 12
-    cml: 11
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 2, weight: 0.1}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 8}
+      dexterity: {base: 10}
+      agility: {base: 16}
+      intelligence: {base: 13}
+      aura: {base: 12}
+      will: {base: 13}
+      eyesight: {base: 7}
+      hearing: {base: 10}
+      smell: {base: 10}
+      voice: {base: 12}
+      comeliness: {base: 11}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

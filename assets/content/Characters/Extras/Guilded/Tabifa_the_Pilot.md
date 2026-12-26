@@ -23,20 +23,6 @@ data:
   occupation: Pilot
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 12
-    dex: 13
-    agl: 9
-    int: 13
-    aur: 13
-    wil: 11
-    eye: 14
-    hrg: 13
-    sml: 9
-    voi: 8
-    cml: 15
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -103,7 +89,23 @@ hm3:
       system: {value: 30, weight: 0.03}
     - {shortcode: spoonpewte, type: miscgear}
     - {shortcode: tankardpew, type: miscgear}
-  system: {species: human, move: 7}
+  system:
+    species: human
+    move: {base: 7}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 12}
+      dexterity: {base: 13}
+      agility: {base: 9}
+      intelligence: {base: 13}
+      aura: {base: 13}
+      will: {base: 11}
+      eyesight: {base: 14}
+      hearing: {base: 13}
+      smell: {base: 9}
+      voice: {base: 8}
+      comeliness: {base: 15}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 8}}

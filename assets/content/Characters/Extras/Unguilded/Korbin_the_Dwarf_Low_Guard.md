@@ -23,20 +23,6 @@ data:
   occupation: Dwarf Low Guard
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 13
-    dex: 6
-    agl: 9
-    int: 12
-    aur: 13
-    wil: 14
-    eye: 16
-    hrg: 12
-    sml: 15
-    voi: 11
-    cml: 13
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 8, weight: 0.25}
-  system: {species: dwarf, move: 10}
+  system:
+    species: dwarf
+    move: {base: 10}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 13}
+      dexterity: {base: 6}
+      agility: {base: 9}
+      intelligence: {base: 12}
+      aura: {base: 13}
+      will: {base: 14}
+      eyesight: {base: 16}
+      hearing: {base: 12}
+      smell: {base: 15}
+      voice: {base: 11}
+      comeliness: {base: 13}
+      morality: {base: 16}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

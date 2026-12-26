@@ -23,20 +23,6 @@ data:
   occupation: Mason
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 14
-    dex: 15
-    agl: 6
-    int: 12
-    aur: 10
-    wil: 11
-    eye: 8
-    hrg: 11
-    sml: 12
-    voi: 13
-    cml: 13
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 1, weight: 0.03}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 14}
+      dexterity: {base: 15}
+      agility: {base: 6}
+      intelligence: {base: 12}
+      aura: {base: 10}
+      will: {base: 11}
+      eyesight: {base: 8}
+      hearing: {base: 11}
+      smell: {base: 12}
+      voice: {base: 13}
+      comeliness: {base: 13}
+      morality: {base: 6}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

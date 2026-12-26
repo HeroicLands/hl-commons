@@ -23,20 +23,6 @@ data:
   occupation: Physician
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 16
-    dex: 10
-    agl: 10
-    int: 12
-    aur: 8
-    wil: 7
-    eye: 12
-    hrg: 12
-    sml: 10
-    voi: 18
-    cml: 10
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
     - {shortcode: firstaidbagwinstruments, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 8}
+  system:
+    species: human
+    move: {base: 8}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 16}
+      dexterity: {base: 10}
+      agility: {base: 10}
+      intelligence: {base: 12}
+      aura: {base: 8}
+      will: {base: 7}
+      eyesight: {base: 12}
+      hearing: {base: 12}
+      smell: {base: 10}
+      voice: {base: 18}
+      comeliness: {base: 10}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

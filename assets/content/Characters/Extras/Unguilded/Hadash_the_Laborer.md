@@ -23,20 +23,6 @@ data:
   occupation: Laborer/Longshoreman
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 9
-    dex: 14
-    agl: 7
-    int: 9
-    aur: 9
-    wil: 7
-    eye: 8
-    hrg: 11
-    sml: 17
-    voi: 12
-    cml: 14
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -94,7 +80,23 @@ hm3:
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 9}
+      dexterity: {base: 14}
+      agility: {base: 7}
+      intelligence: {base: 9}
+      aura: {base: 9}
+      will: {base: 7}
+      eyesight: {base: 8}
+      hearing: {base: 11}
+      smell: {base: 17}
+      voice: {base: 12}
+      comeliness: {base: 14}
+      morality: {base: 14}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

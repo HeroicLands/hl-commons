@@ -23,20 +23,6 @@ data:
   occupation: Cleric/Venusia
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 9
-    dex: 14
-    agl: 10
-    int: 14
-    aur: 16
-    wil: 13
-    eye: 9
-    hrg: 9
-    sml: 5
-    voi: 16
-    cml: 16
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -103,7 +89,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 8, weight: 0.1}
-  system: {species: human, move: 8}
+  system:
+    species: human
+    move: {base: 8}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 9}
+      dexterity: {base: 14}
+      agility: {base: 10}
+      intelligence: {base: 14}
+      aura: {base: 16}
+      will: {base: 13}
+      eyesight: {base: 9}
+      hearing: {base: 9}
+      smell: {base: 5}
+      voice: {base: 16}
+      comeliness: {base: 16}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

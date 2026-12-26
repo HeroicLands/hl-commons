@@ -23,20 +23,6 @@ data:
   occupation: Courtesan
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 4
-    dex: 9
-    agl: 12
-    int: 11
-    aur: 14
-    wil: 18
-    eye: 11
-    hrg: 8
-    sml: 13
-    voi: 17
-    cml: 12
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 2, weight: 0.1}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 4}
+      dexterity: {base: 9}
+      agility: {base: 12}
+      intelligence: {base: 11}
+      aura: {base: 14}
+      will: {base: 18}
+      eyesight: {base: 11}
+      hearing: {base: 8}
+      smell: {base: 13}
+      voice: {base: 17}
+      comeliness: {base: 12}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

@@ -23,20 +23,6 @@ data:
   occupation: Beggar
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 14
-    dex: 13
-    agl: 11
-    int: 8
-    aur: 14
-    wil: 8
-    eye: 14
-    hrg: 14
-    sml: 14
-    voi: 10
-    cml: 10
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 2, weight: 0.1}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 14}
+      dexterity: {base: 13}
+      agility: {base: 11}
+      intelligence: {base: 8}
+      aura: {base: 14}
+      will: {base: 8}
+      eyesight: {base: 14}
+      hearing: {base: 14}
+      smell: {base: 14}
+      voice: {base: 10}
+      comeliness: {base: 10}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

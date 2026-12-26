@@ -23,20 +23,6 @@ data:
   occupation: Cartographer/Artist
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 10
-    dex: 15
-    agl: 16
-    int: 10
-    aur: 11
-    wil: 11
-    eye: 12
-    hrg: 9
-    sml: 7
-    voi: 14
-    cml: 12
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 20, weight: 0.1}
-  system: {species: human, move: 17}
+  system:
+    species: human
+    move: {base: 17}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 10}
+      dexterity: {base: 15}
+      agility: {base: 16}
+      intelligence: {base: 10}
+      aura: {base: 11}
+      will: {base: 11}
+      eyesight: {base: 12}
+      hearing: {base: 9}
+      smell: {base: 7}
+      voice: {base: 14}
+      comeliness: {base: 12}
+      morality: {base: 12}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

@@ -23,20 +23,6 @@ data:
   occupation: Dwarf Clansman
 hm3:
   type: character
-  attributes:
-    str: 7
-    sta: 12
-    dex: 16
-    agl: 4
-    int: 9
-    aur: 9
-    wil: 14
-    eye: 18
-    hrg: 7
-    sml: 12
-    voi: 8
-    cml: 20
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: dwarf, move: 5}
+  system:
+    species: dwarf
+    move: {base: 5}
+    abilities:
+      strength: {base: 7}
+      stamina: {base: 12}
+      dexterity: {base: 16}
+      agility: {base: 4}
+      intelligence: {base: 9}
+      aura: {base: 9}
+      will: {base: 14}
+      eyesight: {base: 18}
+      hearing: {base: 7}
+      smell: {base: 12}
+      voice: {base: 8}
+      comeliness: {base: 20}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 7}}

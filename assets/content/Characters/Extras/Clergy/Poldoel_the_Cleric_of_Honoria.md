@@ -23,20 +23,6 @@ data:
   occupation: Cleric/Honoria
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 13
-    dex: 7
-    agl: 7
-    int: 17
-    aur: 12
-    wil: 17
-    eye: 6
-    hrg: 9
-    sml: 11
-    voi: 13
-    cml: 9
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 8, weight: 0.1}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 13}
+      dexterity: {base: 7}
+      agility: {base: 7}
+      intelligence: {base: 17}
+      aura: {base: 12}
+      will: {base: 17}
+      eyesight: {base: 6}
+      hearing: {base: 9}
+      smell: {base: 11}
+      voice: {base: 13}
+      comeliness: {base: 9}
+      morality: {base: 16}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

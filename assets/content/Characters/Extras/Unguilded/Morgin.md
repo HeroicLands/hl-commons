@@ -23,20 +23,6 @@ data:
   occupation: Animal Trainer
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 10
-    dex: 11
-    agl: 9
-    int: 14
-    aur: 12
-    wil: 13
-    eye: 10
-    hrg: 18
-    sml: 11
-    voi: 10
-    cml: 12
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -95,7 +81,23 @@ hm3:
       system: {weight: 1}
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 10}
+      dexterity: {base: 11}
+      agility: {base: 9}
+      intelligence: {base: 14}
+      aura: {base: 12}
+      will: {base: 13}
+      eyesight: {base: 10}
+      hearing: {base: 18}
+      smell: {base: 11}
+      voice: {base: 10}
+      comeliness: {base: 12}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 18}}

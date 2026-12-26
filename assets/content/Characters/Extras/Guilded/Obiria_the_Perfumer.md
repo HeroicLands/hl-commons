@@ -23,20 +23,6 @@ data:
   occupation: Perfumer
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 9
-    dex: 12
-    agl: 12
-    int: 13
-    aur: 15
-    wil: 5
-    eye: 18
-    hrg: 16
-    sml: 16
-    voi: 10
-    cml: 11
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -98,7 +84,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 2, weight: 0.1}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 9}
+      dexterity: {base: 12}
+      agility: {base: 12}
+      intelligence: {base: 13}
+      aura: {base: 15}
+      will: {base: 5}
+      eyesight: {base: 18}
+      hearing: {base: 16}
+      smell: {base: 16}
+      voice: {base: 10}
+      comeliness: {base: 11}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

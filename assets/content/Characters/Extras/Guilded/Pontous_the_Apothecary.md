@@ -23,20 +23,6 @@ data:
   occupation: Apothecary
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 11
-    dex: 15
-    agl: 20
-    int: 13
-    aur: 11
-    wil: 12
-    eye: 13
-    hrg: 10
-    sml: 13
-    voi: 12
-    cml: 11
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: writingkitportable, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 16}
+  system:
+    species: human
+    move: {base: 16}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 11}
+      dexterity: {base: 15}
+      agility: {base: 20}
+      intelligence: {base: 13}
+      aura: {base: 11}
+      will: {base: 12}
+      eyesight: {base: 13}
+      hearing: {base: 10}
+      smell: {base: 13}
+      voice: {base: 12}
+      comeliness: {base: 11}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

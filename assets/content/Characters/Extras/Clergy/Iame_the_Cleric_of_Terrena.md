@@ -23,20 +23,6 @@ data:
   occupation: Cleric/Terrena
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 9
-    dex: 13
-    agl: 8
-    int: 13
-    aur: 9
-    wil: 11
-    eye: 8
-    hrg: 13
-    sml: 8
-    voi: 17
-    cml: 12
-    mor: 17
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 8, weight: 0.1}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 9}
+      dexterity: {base: 13}
+      agility: {base: 8}
+      intelligence: {base: 13}
+      aura: {base: 9}
+      will: {base: 11}
+      eyesight: {base: 8}
+      hearing: {base: 13}
+      smell: {base: 8}
+      voice: {base: 17}
+      comeliness: {base: 12}
+      morality: {base: 17}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

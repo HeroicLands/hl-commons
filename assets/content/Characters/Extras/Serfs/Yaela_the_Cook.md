@@ -23,20 +23,6 @@ data:
   occupation: Cook/Servant
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 9
-    dex: 15
-    agl: 9
-    int: 12
-    aur: 13
-    wil: 8
-    eye: 9
-    hrg: 14
-    sml: 12
-    voi: 12
-    cml: 16
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -90,7 +76,23 @@ hm3:
     - {shortcode: backbagsmcanvas, type: containergear}
     - {shortcode: cookingkitportable, type: miscgear}
     - {shortcode: textilecraftkit, type: miscgear}
-  system: {species: human, move: 6}
+  system:
+    species: human
+    move: {base: 6}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 9}
+      dexterity: {base: 15}
+      agility: {base: 9}
+      intelligence: {base: 12}
+      aura: {base: 13}
+      will: {base: 8}
+      eyesight: {base: 9}
+      hearing: {base: 14}
+      smell: {base: 12}
+      voice: {base: 12}
+      comeliness: {base: 16}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

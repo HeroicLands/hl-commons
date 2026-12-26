@@ -23,20 +23,6 @@ data:
   occupation: Feudal Guardsman, Light
 hm3:
   type: character
-  attributes:
-    str: 22
-    sta: 15
-    dex: 12
-    agl: 11
-    int: 15
-    aur: 12
-    wil: 12
-    eye: 12
-    hrg: 10
-    sml: 14
-    voi: 7
-    cml: 11
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -105,7 +91,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 22}
+      stamina: {base: 15}
+      dexterity: {base: 12}
+      agility: {base: 11}
+      intelligence: {base: 15}
+      aura: {base: 12}
+      will: {base: 12}
+      eyesight: {base: 12}
+      hearing: {base: 10}
+      smell: {base: 14}
+      voice: {base: 7}
+      comeliness: {base: 11}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 18}}

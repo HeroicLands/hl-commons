@@ -23,20 +23,6 @@ data:
   occupation: Fisherman
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 12
-    dex: 13
-    agl: 10
-    int: 13
-    aur: 16
-    wil: 8
-    eye: 5
-    hrg: 10
-    sml: 12
-    voi: 18
-    cml: 8
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
       system: {value: 10, weight: 0.5}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 8}
+  system:
+    species: human
+    move: {base: 8}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 12}
+      dexterity: {base: 13}
+      agility: {base: 10}
+      intelligence: {base: 13}
+      aura: {base: 16}
+      will: {base: 8}
+      eyesight: {base: 5}
+      hearing: {base: 10}
+      smell: {base: 12}
+      voice: {base: 18}
+      comeliness: {base: 8}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

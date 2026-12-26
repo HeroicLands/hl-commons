@@ -23,20 +23,6 @@ data:
   occupation: Cleric/Necrion
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 11
-    dex: 16
-    agl: 13
-    int: 13
-    aur: 17
-    wil: 8
-    eye: 8
-    hrg: 11
-    sml: 8
-    voi: 14
-    cml: 11
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -94,7 +80,23 @@ hm3:
     - {shortcode: CShoe, type: armorgear}
     - {shortcode: LTunic, type: armorgear}
     - {shortcode: Kni, type: weapongear}
-  system: {species: human, move: 15}
+  system:
+    species: human
+    move: {base: 15}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 11}
+      dexterity: {base: 16}
+      agility: {base: 13}
+      intelligence: {base: 13}
+      aura: {base: 17}
+      will: {base: 8}
+      eyesight: {base: 8}
+      hearing: {base: 11}
+      smell: {base: 8}
+      voice: {base: 14}
+      comeliness: {base: 11}
+      morality: {base: 6}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

@@ -23,20 +23,6 @@ data:
   occupation: Metalsmith
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 14
-    dex: 16
-    agl: 13
-    int: 8
-    aur: 13
-    wil: 11
-    eye: 12
-    hrg: 8
-    sml: 14
-    voi: 13
-    cml: 10
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -95,7 +81,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 24, weight: 10}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 14}
+      dexterity: {base: 16}
+      agility: {base: 13}
+      intelligence: {base: 8}
+      aura: {base: 13}
+      will: {base: 11}
+      eyesight: {base: 12}
+      hearing: {base: 8}
+      smell: {base: 14}
+      voice: {base: 13}
+      comeliness: {base: 10}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

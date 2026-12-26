@@ -23,20 +23,6 @@ data:
   occupation: Legionnaire, Medium
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 13
-    dex: 12
-    agl: 7
-    int: 10
-    aur: 16
-    wil: 13
-    eye: 4
-    hrg: 11
-    sml: 16
-    voi: 9
-    cml: 8
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 8}
+  system:
+    species: human
+    move: {base: 8}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 13}
+      dexterity: {base: 12}
+      agility: {base: 7}
+      intelligence: {base: 10}
+      aura: {base: 16}
+      will: {base: 13}
+      eyesight: {base: 4}
+      hearing: {base: 11}
+      smell: {base: 16}
+      voice: {base: 9}
+      comeliness: {base: 8}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

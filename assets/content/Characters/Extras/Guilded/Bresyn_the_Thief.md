@@ -23,20 +23,6 @@ data:
   occupation: Thief
 hm3:
   type: character
-  attributes:
-    str: 5
-    sta: 14
-    dex: 8
-    agl: 13
-    int: 8
-    aur: 9
-    wil: 11
-    eye: 15
-    hrg: 15
-    sml: 11
-    voi: 14
-    cml: 8
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,23 @@ hm3:
       system: {weight: 1}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 5}
+      stamina: {base: 14}
+      dexterity: {base: 8}
+      agility: {base: 13}
+      intelligence: {base: 8}
+      aura: {base: 9}
+      will: {base: 11}
+      eyesight: {base: 15}
+      hearing: {base: 15}
+      smell: {base: 11}
+      voice: {base: 14}
+      comeliness: {base: 8}
+      morality: {base: 6}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 5}}

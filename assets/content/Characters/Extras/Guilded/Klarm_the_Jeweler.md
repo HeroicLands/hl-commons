@@ -23,20 +23,6 @@ data:
   occupation: Jeweler
 hm3:
   type: character
-  attributes:
-    str: 6
-    sta: 14
-    dex: 16
-    agl: 15
-    int: 8
-    aur: 19
-    wil: 10
-    eye: 10
-    hrg: 14
-    sml: 8
-    voi: 9
-    cml: 15
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 1, weight: 0.03}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 16}
+  system:
+    species: human
+    move: {base: 16}
+    abilities:
+      strength: {base: 6}
+      stamina: {base: 14}
+      dexterity: {base: 16}
+      agility: {base: 15}
+      intelligence: {base: 8}
+      aura: {base: 19}
+      will: {base: 10}
+      eyesight: {base: 10}
+      hearing: {base: 14}
+      smell: {base: 8}
+      voice: {base: 9}
+      comeliness: {base: 15}
+      morality: {base: 15}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 6}}

@@ -23,20 +23,6 @@ data:
   occupation: Alchemist
 hm3:
   type: character
-  attributes:
-    str: 5
-    sta: 12
-    dex: 10
-    agl: 15
-    int: 10
-    aur: 14
-    wil: 11
-    eye: 11
-    hrg: 16
-    sml: 14
-    voi: 16
-    cml: 5
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -99,7 +85,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 16}
+  system:
+    species: human
+    move: {base: 16}
+    abilities:
+      strength: {base: 5}
+      stamina: {base: 12}
+      dexterity: {base: 10}
+      agility: {base: 15}
+      intelligence: {base: 10}
+      aura: {base: 14}
+      will: {base: 11}
+      eyesight: {base: 11}
+      hearing: {base: 16}
+      smell: {base: 14}
+      voice: {base: 16}
+      comeliness: {base: 5}
+      morality: {base: 14}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 5}}

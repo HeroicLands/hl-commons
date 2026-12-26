@@ -23,20 +23,6 @@ data:
   occupation: Laborer/Longshoreman
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 13
-    dex: 13
-    agl: 10
-    int: 11
-    aur: 15
-    wil: 9
-    eye: 9
-    hrg: 13
-    sml: 11
-    voi: 8
-    cml: 11
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -90,7 +76,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 13}
+      dexterity: {base: 13}
+      agility: {base: 10}
+      intelligence: {base: 11}
+      aura: {base: 15}
+      will: {base: 9}
+      eyesight: {base: 9}
+      hearing: {base: 13}
+      smell: {base: 11}
+      voice: {base: 8}
+      comeliness: {base: 11}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 16}}

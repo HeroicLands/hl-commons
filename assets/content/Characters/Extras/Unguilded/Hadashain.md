@@ -23,20 +23,6 @@ data:
   occupation: Militia
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 11
-    dex: 14
-    agl: 4
-    int: 8
-    aur: 12
-    wil: 11
-    eye: 13
-    hrg: 12
-    sml: 13
-    voi: 12
-    cml: 14
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,23 @@ hm3:
       system: {value: 45, weight: 0.05}
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 7}
+  system:
+    species: human
+    move: {base: 7}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 11}
+      dexterity: {base: 14}
+      agility: {base: 4}
+      intelligence: {base: 8}
+      aura: {base: 12}
+      will: {base: 11}
+      eyesight: {base: 13}
+      hearing: {base: 12}
+      smell: {base: 13}
+      voice: {base: 12}
+      comeliness: {base: 14}
+      morality: {base: 7}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

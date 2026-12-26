@@ -23,20 +23,6 @@ data:
   occupation: Charcoaler
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 9
-    dex: 13
-    agl: 11
-    int: 12
-    aur: 7
-    wil: 11
-    eye: 17
-    hrg: 13
-    sml: 11
-    voi: 13
-    cml: 11
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -91,7 +77,23 @@ hm3:
       system: {value: 12, weight: 3}
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: spoonpewte, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 9}
+      dexterity: {base: 13}
+      agility: {base: 11}
+      intelligence: {base: 12}
+      aura: {base: 7}
+      will: {base: 11}
+      eyesight: {base: 17}
+      hearing: {base: 13}
+      smell: {base: 11}
+      voice: {base: 13}
+      comeliness: {base: 11}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

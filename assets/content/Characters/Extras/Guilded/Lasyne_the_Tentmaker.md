@@ -23,20 +23,6 @@ data:
   occupation: Tentmaker
 hm3:
   type: character
-  attributes:
-    str: 6
-    sta: 10
-    dex: 15
-    agl: 12
-    int: 12
-    aur: 8
-    wil: 13
-    eye: 10
-    hrg: 13
-    sml: 14
-    voi: 12
-    cml: 11
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -98,7 +84,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 9}
+  system:
+    species: human
+    move: {base: 9}
+    abilities:
+      strength: {base: 6}
+      stamina: {base: 10}
+      dexterity: {base: 15}
+      agility: {base: 12}
+      intelligence: {base: 12}
+      aura: {base: 8}
+      will: {base: 13}
+      eyesight: {base: 10}
+      hearing: {base: 13}
+      smell: {base: 14}
+      voice: {base: 12}
+      comeliness: {base: 11}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 6}}

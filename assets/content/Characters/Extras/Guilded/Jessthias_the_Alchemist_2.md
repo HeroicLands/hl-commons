@@ -23,20 +23,6 @@ data:
   occupation: Alchemist
 hm3:
   type: character
-  attributes:
-    str: 5
-    sta: 8
-    dex: 12
-    agl: 13
-    int: 12
-    aur: 12
-    wil: 11
-    eye: 11
-    hrg: 11
-    sml: 13
-    voi: 14
-    cml: 7
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -105,7 +91,23 @@ hm3:
       system: {value: 72, weight: 5}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 5}
+      stamina: {base: 8}
+      dexterity: {base: 12}
+      agility: {base: 13}
+      intelligence: {base: 12}
+      aura: {base: 12}
+      will: {base: 11}
+      eyesight: {base: 11}
+      hearing: {base: 11}
+      smell: {base: 13}
+      voice: {base: 14}
+      comeliness: {base: 7}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 5}}

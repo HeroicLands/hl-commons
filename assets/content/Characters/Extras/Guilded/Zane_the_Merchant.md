@@ -23,20 +23,6 @@ data:
   occupation: Merchant
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 12
-    dex: 16
-    agl: 9
-    int: 12
-    aur: 7
-    wil: 9
-    eye: 16
-    hrg: 8
-    sml: 18
-    voi: 13
-    cml: 15
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -92,7 +78,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: WCap, type: armorgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 12}
+      dexterity: {base: 16}
+      agility: {base: 9}
+      intelligence: {base: 12}
+      aura: {base: 7}
+      will: {base: 9}
+      eyesight: {base: 16}
+      hearing: {base: 8}
+      smell: {base: 18}
+      voice: {base: 13}
+      comeliness: {base: 15}
+      morality: {base: 6}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

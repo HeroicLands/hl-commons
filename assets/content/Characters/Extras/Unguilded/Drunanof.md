@@ -23,20 +23,6 @@ data:
   occupation: Dwarf Low Guard
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 14
-    dex: 15
-    agl: 8
-    int: 10
-    aur: 11
-    wil: 16
-    eye: 15
-    hrg: 9
-    sml: 15
-    voi: 9
-    cml: 14
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: pipesmokin, type: miscgear}
-  system: {species: dwarf, move: 4}
+  system:
+    species: dwarf
+    move: {base: 4}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 14}
+      dexterity: {base: 15}
+      agility: {base: 8}
+      intelligence: {base: 10}
+      aura: {base: 11}
+      will: {base: 16}
+      eyesight: {base: 15}
+      hearing: {base: 9}
+      smell: {base: 15}
+      voice: {base: 9}
+      comeliness: {base: 14}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

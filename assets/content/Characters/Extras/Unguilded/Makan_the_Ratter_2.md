@@ -23,20 +23,6 @@ data:
   occupation: Ratter
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 16
-    dex: 8
-    agl: 11
-    int: 7
-    aur: 9
-    wil: 9
-    eye: 5
-    hrg: 15
-    sml: 11
-    voi: 12
-    cml: 11
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 16}
+      dexterity: {base: 8}
+      agility: {base: 11}
+      intelligence: {base: 7}
+      aura: {base: 9}
+      will: {base: 9}
+      eyesight: {base: 5}
+      hearing: {base: 15}
+      smell: {base: 11}
+      voice: {base: 12}
+      comeliness: {base: 11}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

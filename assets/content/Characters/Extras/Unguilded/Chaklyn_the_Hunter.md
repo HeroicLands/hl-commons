@@ -23,20 +23,6 @@ data:
   occupation: Hunter/Trapper
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 11
-    dex: 8
-    agl: 13
-    int: 14
-    aur: 11
-    wil: 13
-    eye: 10
-    hrg: 6
-    sml: 17
-    voi: 13
-    cml: 15
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,23 @@ hm3:
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: tndrbx, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 11}
+      dexterity: {base: 8}
+      agility: {base: 13}
+      intelligence: {base: 14}
+      aura: {base: 11}
+      will: {base: 13}
+      eyesight: {base: 10}
+      hearing: {base: 6}
+      smell: {base: 17}
+      voice: {base: 13}
+      comeliness: {base: 15}
+      morality: {base: 14}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

@@ -23,20 +23,6 @@ data:
   occupation: Prostitute/Pimp
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 9
-    dex: 9
-    agl: 16
-    int: 12
-    aur: 17
-    wil: 15
-    eye: 14
-    hrg: 12
-    sml: 15
-    voi: 11
-    cml: 16
-    mor: 17
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: tndrbx, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 9}
+      dexterity: {base: 9}
+      agility: {base: 16}
+      intelligence: {base: 12}
+      aura: {base: 17}
+      will: {base: 15}
+      eyesight: {base: 14}
+      hearing: {base: 12}
+      smell: {base: 15}
+      voice: {base: 11}
+      comeliness: {base: 16}
+      morality: {base: 17}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

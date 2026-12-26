@@ -23,20 +23,6 @@ data:
   occupation: Elf Knight
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 12
-    dex: 11
-    agl: 13
-    int: 10
-    aur: 15
-    wil: 15
-    eye: 11
-    hrg: 8
-    sml: 14
-    voi: 13
-    cml: 4
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
     - {shortcode: KnSh, type: weapongear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: elf, move: 11}
+  system:
+    species: elf
+    move: {base: 11}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 12}
+      dexterity: {base: 11}
+      agility: {base: 13}
+      intelligence: {base: 10}
+      aura: {base: 15}
+      will: {base: 15}
+      eyesight: {base: 11}
+      hearing: {base: 8}
+      smell: {base: 14}
+      voice: {base: 13}
+      comeliness: {base: 4}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

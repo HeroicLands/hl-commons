@@ -23,20 +23,6 @@ data:
   occupation: Locksmith
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 9
-    dex: 16
-    agl: 11
-    int: 10
-    aur: 15
-    wil: 9
-    eye: 14
-    hrg: 9
-    sml: 8
-    voi: 10
-    cml: 15
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -99,7 +85,23 @@ hm3:
       system: {value: 24, weight: 1}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 9}
+      dexterity: {base: 16}
+      agility: {base: 11}
+      intelligence: {base: 10}
+      aura: {base: 15}
+      will: {base: 9}
+      eyesight: {base: 14}
+      hearing: {base: 9}
+      smell: {base: 8}
+      voice: {base: 10}
+      comeliness: {base: 15}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

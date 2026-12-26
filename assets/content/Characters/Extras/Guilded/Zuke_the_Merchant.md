@@ -23,20 +23,6 @@ data:
   occupation: Merchant
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 9
-    dex: 11
-    agl: 11
-    int: 9
-    aur: 12
-    wil: 13
-    eye: 13
-    hrg: 10
-    sml: 9
-    voi: 16
-    cml: 16
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -95,7 +81,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 2, weight: 0.1}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 9}
+      dexterity: {base: 11}
+      agility: {base: 11}
+      intelligence: {base: 9}
+      aura: {base: 12}
+      will: {base: 13}
+      eyesight: {base: 13}
+      hearing: {base: 10}
+      smell: {base: 9}
+      voice: {base: 16}
+      comeliness: {base: 16}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

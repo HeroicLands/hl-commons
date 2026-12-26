@@ -23,20 +23,6 @@ data:
   occupation: Baliff
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 7
-    dex: 13
-    agl: 15
-    int: 12
-    aur: 13
-    wil: 11
-    eye: 15
-    hrg: 11
-    sml: 17
-    voi: 13
-    cml: 12
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -105,7 +91,23 @@ hm3:
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 7}
+      dexterity: {base: 13}
+      agility: {base: 15}
+      intelligence: {base: 12}
+      aura: {base: 13}
+      will: {base: 11}
+      eyesight: {base: 15}
+      hearing: {base: 11}
+      smell: {base: 17}
+      voice: {base: 13}
+      comeliness: {base: 12}
+      morality: {base: 6}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

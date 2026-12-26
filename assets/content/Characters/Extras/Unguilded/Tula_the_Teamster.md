@@ -23,20 +23,6 @@ data:
   occupation: Teamster
 hm3:
   type: character
-  attributes:
-    str: 6
-    sta: 11
-    dex: 14
-    agl: 15
-    int: 9
-    aur: 15
-    wil: 12
-    eye: 8
-    hrg: 14
-    sml: 12
-    voi: 14
-    cml: 11
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
       system: {weight: 1}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: ropehempperft330lbcap, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 6}
+      stamina: {base: 11}
+      dexterity: {base: 14}
+      agility: {base: 15}
+      intelligence: {base: 9}
+      aura: {base: 15}
+      will: {base: 12}
+      eyesight: {base: 8}
+      hearing: {base: 14}
+      smell: {base: 12}
+      voice: {base: 14}
+      comeliness: {base: 11}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 6}}

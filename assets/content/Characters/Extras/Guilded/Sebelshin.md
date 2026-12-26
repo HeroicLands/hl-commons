@@ -23,20 +23,6 @@ data:
   occupation: Perfumer
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 7
-    dex: 8
-    agl: 13
-    int: 9
-    aur: 9
-    wil: 12
-    eye: 11
-    hrg: 8
-    sml: 15
-    voi: 14
-    cml: 11
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,23 @@ hm3:
       system: {value: 11, weight: 0.25}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 7}
+      dexterity: {base: 8}
+      agility: {base: 13}
+      intelligence: {base: 9}
+      aura: {base: 9}
+      will: {base: 12}
+      eyesight: {base: 11}
+      hearing: {base: 8}
+      smell: {base: 15}
+      voice: {base: 14}
+      comeliness: {base: 11}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

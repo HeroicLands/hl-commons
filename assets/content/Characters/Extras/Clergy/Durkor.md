@@ -23,20 +23,6 @@ data:
   occupation: Cleric/Fabricus
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 16
-    dex: 3
-    agl: 10
-    int: 13
-    aur: 13
-    wil: 12
-    eye: 13
-    hrg: 11
-    sml: 10
-    voi: 13
-    cml: 12
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -112,7 +98,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 8, weight: 0.1}
-  system: {species: human, move: 7}
+  system:
+    species: human
+    move: {base: 7}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 16}
+      dexterity: {base: 3}
+      agility: {base: 10}
+      intelligence: {base: 13}
+      aura: {base: 13}
+      will: {base: 12}
+      eyesight: {base: 13}
+      hearing: {base: 11}
+      smell: {base: 10}
+      voice: {base: 13}
+      comeliness: {base: 12}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

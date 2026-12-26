@@ -23,20 +23,6 @@ data:
   occupation: Feudal Militia
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 11
-    dex: 5
-    agl: 13
-    int: 12
-    aur: 11
-    wil: 16
-    eye: 14
-    hrg: 11
-    sml: 9
-    voi: 15
-    cml: 6
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 11}
+      dexterity: {base: 5}
+      agility: {base: 13}
+      intelligence: {base: 12}
+      aura: {base: 11}
+      will: {base: 16}
+      eyesight: {base: 14}
+      hearing: {base: 11}
+      smell: {base: 9}
+      voice: {base: 15}
+      comeliness: {base: 6}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 8}}

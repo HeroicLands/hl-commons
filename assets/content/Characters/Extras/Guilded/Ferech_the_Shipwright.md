@@ -23,20 +23,6 @@ data:
   occupation: Shipwright
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 13
-    dex: 14
-    agl: 14
-    int: 16
-    aur: 11
-    wil: 10
-    eye: 14
-    hrg: 13
-    sml: 10
-    voi: 11
-    cml: 12
-    mor: 4
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: woodcarvingkitportable, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 13}
+      dexterity: {base: 14}
+      agility: {base: 14}
+      intelligence: {base: 16}
+      aura: {base: 11}
+      will: {base: 10}
+      eyesight: {base: 14}
+      hearing: {base: 13}
+      smell: {base: 10}
+      voice: {base: 11}
+      comeliness: {base: 12}
+      morality: {base: 4}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

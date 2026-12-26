@@ -23,20 +23,6 @@ data:
   occupation: Timberwright
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 12
-    dex: 10
-    agl: 9
-    int: 15
-    aur: 7
-    wil: 7
-    eye: 14
-    hrg: 11
-    sml: 13
-    voi: 14
-    cml: 12
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -95,7 +81,23 @@ hm3:
       system: {value: 10, weight: 2}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 6}
+  system:
+    species: human
+    move: {base: 6}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 12}
+      dexterity: {base: 10}
+      agility: {base: 9}
+      intelligence: {base: 15}
+      aura: {base: 7}
+      will: {base: 7}
+      eyesight: {base: 14}
+      hearing: {base: 11}
+      smell: {base: 13}
+      voice: {base: 14}
+      comeliness: {base: 12}
+      morality: {base: 14}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

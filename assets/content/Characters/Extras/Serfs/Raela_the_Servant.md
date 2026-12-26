@@ -23,20 +23,6 @@ data:
   occupation: Servant
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 8
-    dex: 13
-    agl: 15
-    int: 12
-    aur: 11
-    wil: 10
-    eye: 13
-    hrg: 13
-    sml: 10
-    voi: 16
-    cml: 16
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -92,7 +78,23 @@ hm3:
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: textilecraftkit, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 8}
+      dexterity: {base: 13}
+      agility: {base: 15}
+      intelligence: {base: 12}
+      aura: {base: 11}
+      will: {base: 10}
+      eyesight: {base: 13}
+      hearing: {base: 13}
+      smell: {base: 10}
+      voice: {base: 16}
+      comeliness: {base: 16}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

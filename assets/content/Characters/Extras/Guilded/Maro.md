@@ -23,20 +23,6 @@ data:
   occupation: Apothecary
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 11
-    dex: 10
-    agl: 11
-    int: 14
-    aur: 9
-    wil: 13
-    eye: 12
-    hrg: 12
-    sml: 10
-    voi: 7
-    cml: 6
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -98,7 +84,23 @@ hm3:
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 11}
+      dexterity: {base: 10}
+      agility: {base: 11}
+      intelligence: {base: 14}
+      aura: {base: 9}
+      will: {base: 13}
+      eyesight: {base: 12}
+      hearing: {base: 12}
+      smell: {base: 10}
+      voice: {base: 7}
+      comeliness: {base: 6}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 18}}

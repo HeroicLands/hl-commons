@@ -23,20 +23,6 @@ data:
   occupation: Woodcrafter
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 17
-    dex: 9
-    agl: 11
-    int: 9
-    aur: 9
-    wil: 14
-    eye: 11
-    hrg: 9
-    sml: 9
-    voi: 13
-    cml: 13
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 2, weight: 0.1}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 17}
+      dexterity: {base: 9}
+      agility: {base: 11}
+      intelligence: {base: 9}
+      aura: {base: 9}
+      will: {base: 14}
+      eyesight: {base: 11}
+      hearing: {base: 9}
+      smell: {base: 9}
+      voice: {base: 13}
+      comeliness: {base: 13}
+      morality: {base: 16}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

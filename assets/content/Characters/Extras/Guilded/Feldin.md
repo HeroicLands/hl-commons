@@ -23,20 +23,6 @@ data:
   occupation: Innkeeper
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 13
-    dex: 11
-    agl: 12
-    int: 12
-    aur: 15
-    wil: 16
-    eye: 8
-    hrg: 9
-    sml: 13
-    voi: 12
-    cml: 14
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -91,7 +77,23 @@ hm3:
     - {shortcode: RCap, type: armorgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: tndrbx, type: miscgear}
-  system: {species: human, move: 9}
+  system:
+    species: human
+    move: {base: 9}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 13}
+      dexterity: {base: 11}
+      agility: {base: 12}
+      intelligence: {base: 12}
+      aura: {base: 15}
+      will: {base: 16}
+      eyesight: {base: 8}
+      hearing: {base: 9}
+      smell: {base: 13}
+      voice: {base: 12}
+      comeliness: {base: 14}
+      morality: {base: 7}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

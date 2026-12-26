@@ -23,20 +23,6 @@ data:
   occupation: Dwarf Low Guard
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 17
-    dex: 12
-    agl: 11
-    int: 12
-    aur: 12
-    wil: 15
-    eye: 15
-    hrg: 14
-    sml: 12
-    voi: 13
-    cml: 15
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -103,7 +89,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: dwarf, move: 10}
+  system:
+    species: dwarf
+    move: {base: 10}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 17}
+      dexterity: {base: 12}
+      agility: {base: 11}
+      intelligence: {base: 12}
+      aura: {base: 12}
+      will: {base: 15}
+      eyesight: {base: 15}
+      hearing: {base: 14}
+      smell: {base: 12}
+      voice: {base: 13}
+      comeliness: {base: 15}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

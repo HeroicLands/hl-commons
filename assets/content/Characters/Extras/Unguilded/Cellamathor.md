@@ -23,20 +23,6 @@ data:
   occupation: Elf Ranger, Light
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 12
-    dex: 15
-    agl: 10
-    int: 11
-    aur: 13
-    wil: 13
-    eye: 13
-    hrg: 11
-    sml: 12
-    voi: 16
-    cml: 13
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -99,7 +85,23 @@ hm3:
     - {shortcode: backbagsmcanvas, type: containergear}
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: LtCap, type: armorgear}
-  system: {species: elf, move: 8}
+  system:
+    species: elf
+    move: {base: 8}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 12}
+      dexterity: {base: 15}
+      agility: {base: 10}
+      intelligence: {base: 11}
+      aura: {base: 13}
+      will: {base: 13}
+      eyesight: {base: 13}
+      hearing: {base: 11}
+      smell: {base: 12}
+      voice: {base: 16}
+      comeliness: {base: 13}
+      morality: {base: 16}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

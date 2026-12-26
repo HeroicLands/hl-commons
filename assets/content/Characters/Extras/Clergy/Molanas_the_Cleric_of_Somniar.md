@@ -23,20 +23,6 @@ data:
   occupation: Cleric/Somniar
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 16
-    dex: 12
-    agl: 14
-    int: 16
-    aur: 16
-    wil: 6
-    eye: 9
-    hrg: 7
-    sml: 12
-    voi: 14
-    cml: 10
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -110,7 +96,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 8, weight: 0.1}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 16}
+      dexterity: {base: 12}
+      agility: {base: 14}
+      intelligence: {base: 16}
+      aura: {base: 16}
+      will: {base: 6}
+      eyesight: {base: 9}
+      hearing: {base: 7}
+      smell: {base: 12}
+      voice: {base: 14}
+      comeliness: {base: 10}
+      morality: {base: 14}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

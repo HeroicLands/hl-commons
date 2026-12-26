@@ -23,20 +23,6 @@ data:
   occupation: Salter
 hm3:
   type: character
-  attributes:
-    str: 7
-    sta: 12
-    dex: 13
-    agl: 15
-    int: 15
-    aur: 10
-    wil: 16
-    eye: 13
-    hrg: 14
-    sml: 8
-    voi: 9
-    cml: 7
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -91,7 +77,23 @@ hm3:
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: cookingkitportable, type: miscgear}
     - {shortcode: LtCap, type: armorgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 7}
+      stamina: {base: 12}
+      dexterity: {base: 13}
+      agility: {base: 15}
+      intelligence: {base: 15}
+      aura: {base: 10}
+      will: {base: 16}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 8}
+      voice: {base: 9}
+      comeliness: {base: 7}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 7}}

@@ -23,20 +23,6 @@ data:
   occupation: Thatcher
 hm3:
   type: character
-  attributes:
-    str: 6
-    sta: 13
-    dex: 12
-    agl: 14
-    int: 14
-    aur: 13
-    wil: 10
-    eye: 9
-    hrg: 10
-    sml: 13
-    voi: 9
-    cml: 15
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -92,7 +78,23 @@ hm3:
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 6}
+      stamina: {base: 13}
+      dexterity: {base: 12}
+      agility: {base: 14}
+      intelligence: {base: 14}
+      aura: {base: 13}
+      will: {base: 10}
+      eyesight: {base: 9}
+      hearing: {base: 10}
+      smell: {base: 13}
+      voice: {base: 9}
+      comeliness: {base: 15}
+      morality: {base: 12}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 6}}

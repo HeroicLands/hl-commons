@@ -23,20 +23,6 @@ data:
   occupation: Salter
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 12
-    dex: 8
-    agl: 10
-    int: 10
-    aur: 14
-    wil: 11
-    eye: 12
-    hrg: 15
-    sml: 11
-    voi: 15
-    cml: 9
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -95,7 +81,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 7}
+  system:
+    species: human
+    move: {base: 7}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 12}
+      dexterity: {base: 8}
+      agility: {base: 10}
+      intelligence: {base: 10}
+      aura: {base: 14}
+      will: {base: 11}
+      eyesight: {base: 12}
+      hearing: {base: 15}
+      smell: {base: 11}
+      voice: {base: 15}
+      comeliness: {base: 9}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

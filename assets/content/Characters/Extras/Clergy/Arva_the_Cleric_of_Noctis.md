@@ -23,20 +23,6 @@ data:
   occupation: Cleric/Noctis
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 8
-    dex: 12
-    agl: 17
-    int: 16
-    aur: 13
-    wil: 17
-    eye: 6
-    hrg: 8
-    sml: 9
-    voi: 13
-    cml: 8
-    mor: 5
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -106,7 +92,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 1, weight: 0.03}
-  system: {species: human, move: 15}
+  system:
+    species: human
+    move: {base: 15}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 8}
+      dexterity: {base: 12}
+      agility: {base: 17}
+      intelligence: {base: 16}
+      aura: {base: 13}
+      will: {base: 17}
+      eyesight: {base: 6}
+      hearing: {base: 8}
+      smell: {base: 9}
+      voice: {base: 13}
+      comeliness: {base: 8}
+      morality: {base: 5}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

@@ -23,20 +23,6 @@ data:
   occupation: Astrologer
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 11
-    dex: 11
-    agl: 13
-    int: 11
-    aur: 12
-    wil: 14
-    eye: 12
-    hrg: 13
-    sml: 13
-    voi: 6
-    cml: 13
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 75, weight: 0.5}
-  system: {species: human, move: 15}
+  system:
+    species: human
+    move: {base: 15}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 11}
+      dexterity: {base: 11}
+      agility: {base: 13}
+      intelligence: {base: 11}
+      aura: {base: 12}
+      will: {base: 14}
+      eyesight: {base: 12}
+      hearing: {base: 13}
+      smell: {base: 13}
+      voice: {base: 6}
+      comeliness: {base: 13}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

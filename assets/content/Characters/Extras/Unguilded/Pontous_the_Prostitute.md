@@ -23,20 +23,6 @@ data:
   occupation: Prostitute/Pimp
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 7
-    dex: 17
-    agl: 15
-    int: 10
-    aur: 8
-    wil: 13
-    eye: 15
-    hrg: 10
-    sml: 10
-    voi: 9
-    cml: 9
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -90,7 +76,23 @@ hm3:
     - {shortcode: mirrorbron, type: miscgear}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: tankardpew, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 7}
+      dexterity: {base: 17}
+      agility: {base: 15}
+      intelligence: {base: 10}
+      aura: {base: 8}
+      will: {base: 13}
+      eyesight: {base: 15}
+      hearing: {base: 10}
+      smell: {base: 10}
+      voice: {base: 9}
+      comeliness: {base: 9}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

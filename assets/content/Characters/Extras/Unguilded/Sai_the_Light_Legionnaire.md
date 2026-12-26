@@ -23,20 +23,6 @@ data:
   occupation: Legionnaire, Light
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 10
-    dex: 14
-    agl: 6
-    int: 11
-    aur: 11
-    wil: 10
-    eye: 9
-    hrg: 7
-    sml: 11
-    voi: 16
-    cml: 11
-    mor: 4
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: TwrSh, type: weapongear}
     - {shortcode: tankardpew, type: miscgear}
-  system: {species: human, move: 7}
+  system:
+    species: human
+    move: {base: 7}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 10}
+      dexterity: {base: 14}
+      agility: {base: 6}
+      intelligence: {base: 11}
+      aura: {base: 11}
+      will: {base: 10}
+      eyesight: {base: 9}
+      hearing: {base: 7}
+      smell: {base: 11}
+      voice: {base: 16}
+      comeliness: {base: 11}
+      morality: {base: 4}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 16}}

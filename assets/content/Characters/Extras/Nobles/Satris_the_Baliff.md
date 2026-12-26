@@ -23,20 +23,6 @@ data:
   occupation: Baliff
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 14
-    dex: 6
-    agl: 9
-    int: 10
-    aur: 15
-    wil: 8
-    eye: 11
-    hrg: 16
-    sml: 14
-    voi: 4
-    cml: 13
-    mor: 5
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -105,7 +91,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 48, weight: 1}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 14}
+      dexterity: {base: 6}
+      agility: {base: 9}
+      intelligence: {base: 10}
+      aura: {base: 15}
+      will: {base: 8}
+      eyesight: {base: 11}
+      hearing: {base: 16}
+      smell: {base: 14}
+      voice: {base: 4}
+      comeliness: {base: 13}
+      morality: {base: 5}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

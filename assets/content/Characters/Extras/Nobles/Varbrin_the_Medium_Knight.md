@@ -23,20 +23,6 @@ data:
   occupation: Feudal Knight, Medium
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 12
-    dex: 9
-    agl: 7
-    int: 16
-    aur: 12
-    wil: 17
-    eye: 13
-    hrg: 14
-    sml: 10
-    voi: 13
-    cml: 6
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: KnSh, type: weapongear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 8}
+  system:
+    species: human
+    move: {base: 8}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 12}
+      dexterity: {base: 9}
+      agility: {base: 7}
+      intelligence: {base: 16}
+      aura: {base: 12}
+      will: {base: 17}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 10}
+      voice: {base: 13}
+      comeliness: {base: 6}
+      morality: {base: 14}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

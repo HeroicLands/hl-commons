@@ -23,20 +23,6 @@ data:
   occupation: Seaman
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 7
-    dex: 11
-    agl: 11
-    int: 18
-    aur: 13
-    wil: 16
-    eye: 15
-    hrg: 12
-    sml: 10
-    voi: 13
-    cml: 11
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,23 @@ hm3:
       system: {value: 1, weight: 0.03}
     - {shortcode: ropehempperft330lbcap, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 7}
+      dexterity: {base: 11}
+      agility: {base: 11}
+      intelligence: {base: 18}
+      aura: {base: 13}
+      will: {base: 16}
+      eyesight: {base: 15}
+      hearing: {base: 12}
+      smell: {base: 10}
+      voice: {base: 13}
+      comeliness: {base: 11}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

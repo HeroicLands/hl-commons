@@ -23,20 +23,6 @@ data:
   occupation: Feudal Militia
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 12
-    dex: 13
-    agl: 13
-    int: 7
-    aur: 8
-    wil: 9
-    eye: 12
-    hrg: 12
-    sml: 12
-    voi: 11
-    cml: 13
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -94,7 +80,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: tndrbx, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 12}
+      dexterity: {base: 13}
+      agility: {base: 13}
+      intelligence: {base: 7}
+      aura: {base: 8}
+      will: {base: 9}
+      eyesight: {base: 12}
+      hearing: {base: 12}
+      smell: {base: 12}
+      voice: {base: 11}
+      comeliness: {base: 13}
+      morality: {base: 16}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

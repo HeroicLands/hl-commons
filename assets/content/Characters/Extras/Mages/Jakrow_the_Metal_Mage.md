@@ -23,20 +23,6 @@ data:
   occupation: Mage/Metal****
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 8
-    dex: 14
-    agl: 13
-    int: 14
-    aur: 16
-    wil: 12
-    eye: 11
-    hrg: 7
-    sml: 9
-    voi: 14
-    cml: 11
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -126,7 +112,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 1, weight: 0.03}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 8}
+      dexterity: {base: 14}
+      agility: {base: 13}
+      intelligence: {base: 14}
+      aura: {base: 16}
+      will: {base: 12}
+      eyesight: {base: 11}
+      hearing: {base: 7}
+      smell: {base: 9}
+      voice: {base: 14}
+      comeliness: {base: 11}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

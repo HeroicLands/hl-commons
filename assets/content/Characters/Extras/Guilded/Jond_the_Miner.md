@@ -23,20 +23,6 @@ data:
   occupation: Miner
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 14
-    dex: 11
-    agl: 15
-    int: 10
-    aur: 7
-    wil: 14
-    eye: 11
-    hrg: 11
-    sml: 7
-    voi: 11
-    cml: 14
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
     - {shortcode: pickminers, type: miscgear}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 18}
+  system:
+    species: human
+    move: {base: 18}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 14}
+      dexterity: {base: 11}
+      agility: {base: 15}
+      intelligence: {base: 10}
+      aura: {base: 7}
+      will: {base: 14}
+      eyesight: {base: 11}
+      hearing: {base: 11}
+      smell: {base: 7}
+      voice: {base: 11}
+      comeliness: {base: 14}
+      morality: {base: 6}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

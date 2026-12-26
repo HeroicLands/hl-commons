@@ -23,20 +23,6 @@ data:
   occupation: Cleric/Pyron
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 12
-    dex: 5
-    agl: 14
-    int: 13
-    aur: 13
-    wil: 13
-    eye: 13
-    hrg: 15
-    sml: 8
-    voi: 13
-    cml: 15
-    mor: 4
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -93,7 +79,23 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: SgTunic, type: armorgear}
     - {shortcode: Kni, type: weapongear}
-  system: {species: human, move: 15}
+  system:
+    species: human
+    move: {base: 15}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 12}
+      dexterity: {base: 5}
+      agility: {base: 14}
+      intelligence: {base: 13}
+      aura: {base: 13}
+      will: {base: 13}
+      eyesight: {base: 13}
+      hearing: {base: 15}
+      smell: {base: 8}
+      voice: {base: 13}
+      comeliness: {base: 15}
+      morality: {base: 4}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

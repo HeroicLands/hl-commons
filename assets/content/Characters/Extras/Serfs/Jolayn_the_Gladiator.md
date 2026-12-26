@@ -23,20 +23,6 @@ data:
   occupation: Gladiator
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 11
-    dex: 10
-    agl: 18
-    int: 15
-    aur: 13
-    wil: 11
-    eye: 15
-    hrg: 12
-    sml: 10
-    voi: 12
-    cml: 14
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,23 @@ hm3:
     - {shortcode: Bklr, type: weapongear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 16}
+  system:
+    species: human
+    move: {base: 16}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 11}
+      dexterity: {base: 10}
+      agility: {base: 18}
+      intelligence: {base: 15}
+      aura: {base: 13}
+      will: {base: 11}
+      eyesight: {base: 15}
+      hearing: {base: 12}
+      smell: {base: 10}
+      voice: {base: 12}
+      comeliness: {base: 14}
+      morality: {base: 6}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

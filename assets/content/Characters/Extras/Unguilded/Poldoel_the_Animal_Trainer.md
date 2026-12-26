@@ -23,20 +23,6 @@ data:
   occupation: Animal Trainer
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 6
-    dex: 14
-    agl: 16
-    int: 10
-    aur: 13
-    wil: 11
-    eye: 11
-    hrg: 13
-    sml: 10
-    voi: 14
-    cml: 18
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -92,7 +78,23 @@ hm3:
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: ropehempperft330lbcap, type: miscgear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 6}
+      dexterity: {base: 14}
+      agility: {base: 16}
+      intelligence: {base: 10}
+      aura: {base: 13}
+      will: {base: 11}
+      eyesight: {base: 11}
+      hearing: {base: 13}
+      smell: {base: 10}
+      voice: {base: 14}
+      comeliness: {base: 18}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 8}}

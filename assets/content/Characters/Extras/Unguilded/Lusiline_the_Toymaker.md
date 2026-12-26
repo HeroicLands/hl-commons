@@ -23,20 +23,6 @@ data:
   occupation: Toymaker
 hm3:
   type: character
-  attributes:
-    str: 6
-    sta: 8
-    dex: 12
-    agl: 16
-    int: 7
-    aur: 15
-    wil: 13
-    eye: 12
-    hrg: 15
-    sml: 10
-    voi: 14
-    cml: 17
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -92,7 +78,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: woodcarvingkitportable, type: miscgear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 6}
+      stamina: {base: 8}
+      dexterity: {base: 12}
+      agility: {base: 16}
+      intelligence: {base: 7}
+      aura: {base: 15}
+      will: {base: 13}
+      eyesight: {base: 12}
+      hearing: {base: 15}
+      smell: {base: 10}
+      voice: {base: 14}
+      comeliness: {base: 17}
+      morality: {base: 6}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 6}}

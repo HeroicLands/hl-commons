@@ -23,20 +23,6 @@ data:
   occupation: Weaponcrafter
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 12
-    dex: 14
-    agl: 14
-    int: 12
-    aur: 9
-    wil: 11
-    eye: 13
-    hrg: 14
-    sml: 11
-    voi: 12
-    cml: 13
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
       system: {value: 24, weight: 10}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 12}
+      dexterity: {base: 14}
+      agility: {base: 14}
+      intelligence: {base: 12}
+      aura: {base: 9}
+      will: {base: 11}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 11}
+      voice: {base: 12}
+      comeliness: {base: 13}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

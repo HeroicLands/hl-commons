@@ -23,20 +23,6 @@ data:
   occupation: Beggar
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 12
-    dex: 6
-    agl: 11
-    int: 9
-    aur: 14
-    wil: 9
-    eye: 10
-    hrg: 13
-    sml: 15
-    voi: 9
-    cml: 12
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -86,7 +72,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 7}
+  system:
+    species: human
+    move: {base: 7}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 12}
+      dexterity: {base: 6}
+      agility: {base: 11}
+      intelligence: {base: 9}
+      aura: {base: 14}
+      will: {base: 9}
+      eyesight: {base: 10}
+      hearing: {base: 13}
+      smell: {base: 15}
+      voice: {base: 9}
+      comeliness: {base: 12}
+      morality: {base: 16}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

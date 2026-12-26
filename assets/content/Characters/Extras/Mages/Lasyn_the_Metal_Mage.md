@@ -23,20 +23,6 @@ data:
   occupation: Mage/Metal****
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 13
-    dex: 9
-    agl: 19
-    int: 12
-    aur: 15
-    wil: 13
-    eye: 9
-    hrg: 6
-    sml: 10
-    voi: 15
-    cml: 8
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -112,7 +98,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: writingkitportable, type: miscgear}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 16}
+  system:
+    species: human
+    move: {base: 16}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 13}
+      dexterity: {base: 9}
+      agility: {base: 19}
+      intelligence: {base: 12}
+      aura: {base: 15}
+      will: {base: 13}
+      eyesight: {base: 9}
+      hearing: {base: 6}
+      smell: {base: 10}
+      voice: {base: 15}
+      comeliness: {base: 8}
+      morality: {base: 7}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

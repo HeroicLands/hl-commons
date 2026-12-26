@@ -23,20 +23,6 @@ data:
   occupation: Dwarf High Guard
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 15
-    dex: 14
-    agl: 13
-    int: 7
-    aur: 11
-    wil: 19
-    eye: 11
-    hrg: 10
-    sml: 9
-    voi: 13
-    cml: 15
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -105,7 +91,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: dwarf, move: 14}
+  system:
+    species: dwarf
+    move: {base: 14}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 15}
+      dexterity: {base: 14}
+      agility: {base: 13}
+      intelligence: {base: 7}
+      aura: {base: 11}
+      will: {base: 19}
+      eyesight: {base: 11}
+      hearing: {base: 10}
+      smell: {base: 9}
+      voice: {base: 13}
+      comeliness: {base: 15}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

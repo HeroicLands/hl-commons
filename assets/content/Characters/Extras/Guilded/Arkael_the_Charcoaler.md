@@ -23,20 +23,6 @@ data:
   occupation: Charcoaler
 hm3:
   type: character
-  attributes:
-    str: 5
-    sta: 11
-    dex: 4
-    agl: 13
-    int: 8
-    aur: 12
-    wil: 12
-    eye: 16
-    hrg: 11
-    sml: 15
-    voi: 14
-    cml: 14
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: tndrbx, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 5}
+      stamina: {base: 11}
+      dexterity: {base: 4}
+      agility: {base: 13}
+      intelligence: {base: 8}
+      aura: {base: 12}
+      will: {base: 12}
+      eyesight: {base: 16}
+      hearing: {base: 11}
+      smell: {base: 15}
+      voice: {base: 14}
+      comeliness: {base: 14}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 5}}

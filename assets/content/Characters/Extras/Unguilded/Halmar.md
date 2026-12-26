@@ -23,20 +23,6 @@ data:
   occupation: Militia
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 9
-    dex: 13
-    agl: 9
-    int: 15
-    aur: 11
-    wil: 9
-    eye: 13
-    hrg: 11
-    sml: 15
-    voi: 8
-    cml: 9
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: RndSh, type: weapongear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 9}
+      dexterity: {base: 13}
+      agility: {base: 9}
+      intelligence: {base: 15}
+      aura: {base: 11}
+      will: {base: 9}
+      eyesight: {base: 13}
+      hearing: {base: 11}
+      smell: {base: 15}
+      voice: {base: 8}
+      comeliness: {base: 9}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

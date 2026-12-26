@@ -23,20 +23,6 @@ data:
   occupation: Feudal Yeoman, Longbow
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 12
-    dex: 17
-    agl: 11
-    int: 7
-    aur: 17
-    wil: 13
-    eye: 12
-    hrg: 11
-    sml: 10
-    voi: 12
-    cml: 12
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
     - {shortcode: LBw, type: weapongear}
     - {shortcode: backbagmed, type: containergear}
     - {shortcode: spoonpewte, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 12}
+      dexterity: {base: 17}
+      agility: {base: 11}
+      intelligence: {base: 7}
+      aura: {base: 17}
+      will: {base: 13}
+      eyesight: {base: 12}
+      hearing: {base: 11}
+      smell: {base: 10}
+      voice: {base: 12}
+      comeliness: {base: 12}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

@@ -23,20 +23,6 @@ data:
   occupation: Herald
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 11
-    dex: 12
-    agl: 15
-    int: 13
-    aur: 12
-    wil: 12
-    eye: 12
-    hrg: 16
-    sml: 16
-    voi: 7
-    cml: 16
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -112,7 +98,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 2, weight: 0.1}
-  system: {species: human, move: 16}
+  system:
+    species: human
+    move: {base: 16}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 11}
+      dexterity: {base: 12}
+      agility: {base: 15}
+      intelligence: {base: 13}
+      aura: {base: 12}
+      will: {base: 12}
+      eyesight: {base: 12}
+      hearing: {base: 16}
+      smell: {base: 16}
+      voice: {base: 7}
+      comeliness: {base: 16}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

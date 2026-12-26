@@ -23,20 +23,6 @@ data:
   occupation: Elf Guardian
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 11
-    dex: 15
-    agl: 15
-    int: 9
-    aur: 17
-    wil: 11
-    eye: 18
-    hrg: 10
-    sml: 13
-    voi: 14
-    cml: 10
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,23 @@ hm3:
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: elf, move: 11}
+  system:
+    species: elf
+    move: {base: 11}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 11}
+      dexterity: {base: 15}
+      agility: {base: 15}
+      intelligence: {base: 9}
+      aura: {base: 17}
+      will: {base: 11}
+      eyesight: {base: 18}
+      hearing: {base: 10}
+      smell: {base: 13}
+      voice: {base: 14}
+      comeliness: {base: 10}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

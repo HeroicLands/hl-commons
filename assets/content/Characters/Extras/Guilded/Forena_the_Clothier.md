@@ -23,20 +23,6 @@ data:
   occupation: Clothier
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 11
-    dex: 15
-    agl: 16
-    int: 9
-    aur: 11
-    wil: 16
-    eye: 10
-    hrg: 6
-    sml: 6
-    voi: 11
-    cml: 12
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -93,7 +79,23 @@ hm3:
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: textilecraftkit, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 11}
+      dexterity: {base: 15}
+      agility: {base: 16}
+      intelligence: {base: 9}
+      aura: {base: 11}
+      will: {base: 16}
+      eyesight: {base: 10}
+      hearing: {base: 6}
+      smell: {base: 6}
+      voice: {base: 11}
+      comeliness: {base: 12}
+      morality: {base: 14}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

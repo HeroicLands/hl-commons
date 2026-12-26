@@ -23,20 +23,6 @@ data:
   occupation: Pilot
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 10
-    dex: 12
-    agl: 9
-    int: 11
-    aur: 18
-    wil: 14
-    eye: 15
-    hrg: 7
-    sml: 18
-    voi: 7
-    cml: 15
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 50, weight: 2}
     - {shortcode: pipesmokin, type: miscgear}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 10}
+      dexterity: {base: 12}
+      agility: {base: 9}
+      intelligence: {base: 11}
+      aura: {base: 18}
+      will: {base: 14}
+      eyesight: {base: 15}
+      hearing: {base: 7}
+      smell: {base: 18}
+      voice: {base: 7}
+      comeliness: {base: 15}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

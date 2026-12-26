@@ -23,20 +23,6 @@ data:
   occupation: Mage/Water**
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 14
-    dex: 10
-    agl: 14
-    int: 16
-    aur: 15
-    wil: 13
-    eye: 12
-    hrg: 9
-    sml: 11
-    voi: 10
-    cml: 14
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -108,7 +94,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {weight: 1, value: 0}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 14}
+      dexterity: {base: 10}
+      agility: {base: 14}
+      intelligence: {base: 16}
+      aura: {base: 15}
+      will: {base: 13}
+      eyesight: {base: 12}
+      hearing: {base: 9}
+      smell: {base: 11}
+      voice: {base: 10}
+      comeliness: {base: 14}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}

@@ -23,20 +23,6 @@ data:
   occupation: Legionnaire, Shortbow
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 11
-    dex: 11
-    agl: 2
-    int: 11
-    aur: 7
-    wil: 10
-    eye: 14
-    hrg: 11
-    sml: 4
-    voi: 16
-    cml: 13
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,23 @@ hm3:
       system: {weight: 1}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tndrbx, type: miscgear}
-  system: {species: human, move: 0}
+  system:
+    species: human
+    move: {base: 0}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 11}
+      dexterity: {base: 11}
+      agility: {base: 2}
+      intelligence: {base: 11}
+      aura: {base: 7}
+      will: {base: 10}
+      eyesight: {base: 14}
+      hearing: {base: 11}
+      smell: {base: 4}
+      voice: {base: 16}
+      comeliness: {base: 13}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 12}}

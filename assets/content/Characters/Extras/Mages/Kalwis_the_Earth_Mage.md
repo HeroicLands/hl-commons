@@ -23,20 +23,6 @@ data:
   occupation: Mage/Earth***
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 7
-    dex: 14
-    agl: 11
-    int: 14
-    aur: 16
-    wil: 14
-    eye: 8
-    hrg: 13
-    sml: 15
-    voi: 9
-    cml: 8
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -99,7 +85,23 @@ hm3:
     - {shortcode: writingkitportable, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 7}
+      dexterity: {base: 14}
+      agility: {base: 11}
+      intelligence: {base: 14}
+      aura: {base: 16}
+      will: {base: 14}
+      eyesight: {base: 8}
+      hearing: {base: 13}
+      smell: {base: 15}
+      voice: {base: 9}
+      comeliness: {base: 8}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 18}}

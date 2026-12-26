@@ -23,20 +23,6 @@ data:
   occupation: Fisherman
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 14
-    dex: 12
-    agl: 9
-    int: 10
-    aur: 17
-    wil: 17
-    eye: 7
-    hrg: 15
-    sml: 14
-    voi: 9
-    cml: 9
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -99,7 +85,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 2, weight: 0.1}
-  system: {species: human, move: 7}
+  system:
+    species: human
+    move: {base: 7}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 14}
+      dexterity: {base: 12}
+      agility: {base: 9}
+      intelligence: {base: 10}
+      aura: {base: 17}
+      will: {base: 17}
+      eyesight: {base: 7}
+      hearing: {base: 15}
+      smell: {base: 14}
+      voice: {base: 9}
+      comeliness: {base: 9}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 8}}

@@ -23,20 +23,6 @@ data:
   occupation: Feudal Guardsman, Heavy
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 16
-    dex: 14
-    agl: 14
-    int: 15
-    aur: 12
-    wil: 13
-    eye: 11
-    hrg: 10
-    sml: 11
-    voi: 16
-    cml: 12
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: RHbk, type: armorgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 16}
+      dexterity: {base: 14}
+      agility: {base: 14}
+      intelligence: {base: 15}
+      aura: {base: 12}
+      will: {base: 13}
+      eyesight: {base: 11}
+      hearing: {base: 10}
+      smell: {base: 11}
+      voice: {base: 16}
+      comeliness: {base: 12}
+      morality: {base: 11}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

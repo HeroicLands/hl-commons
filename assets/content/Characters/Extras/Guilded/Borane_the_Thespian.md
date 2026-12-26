@@ -23,20 +23,6 @@ data:
   occupation: Thespian
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 8
-    dex: 7
-    agl: 12
-    int: 12
-    aur: 12
-    wil: 12
-    eye: 3
-    hrg: 17
-    sml: 7
-    voi: 15
-    cml: 15
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 10}
+  system:
+    species: human
+    move: {base: 10}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 8}
+      dexterity: {base: 7}
+      agility: {base: 12}
+      intelligence: {base: 12}
+      aura: {base: 12}
+      will: {base: 12}
+      eyesight: {base: 3}
+      hearing: {base: 17}
+      smell: {base: 7}
+      voice: {base: 15}
+      comeliness: {base: 15}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}

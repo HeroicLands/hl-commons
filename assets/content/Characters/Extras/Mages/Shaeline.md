@@ -23,20 +23,6 @@ data:
   occupation: Mage/Water****
 hm3:
   type: character
-  attributes:
-    str: 7
-    sta: 16
-    dex: 7
-    agl: 12
-    int: 12
-    aur: 18
-    wil: 13
-    eye: 9
-    hrg: 15
-    sml: 8
-    voi: 8
-    cml: 7
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -99,7 +85,23 @@ hm3:
       system: {value: 50, weight: 2}
     - {shortcode: writingkitportable, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 9}
+  system:
+    species: human
+    move: {base: 9}
+    abilities:
+      strength: {base: 7}
+      stamina: {base: 16}
+      dexterity: {base: 7}
+      agility: {base: 12}
+      intelligence: {base: 12}
+      aura: {base: 18}
+      will: {base: 13}
+      eyesight: {base: 9}
+      hearing: {base: 15}
+      smell: {base: 8}
+      voice: {base: 8}
+      comeliness: {base: 7}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 7}}

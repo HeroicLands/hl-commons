@@ -23,20 +23,6 @@ data:
   occupation: Raider Huscarl, Light Horse
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 12
-    dex: 10
-    agl: 14
-    int: 13
-    aur: 15
-    wil: 15
-    eye: 12
-    hrg: 14
-    sml: 10
-    voi: 7
-    cml: 8
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 12}
+      dexterity: {base: 10}
+      agility: {base: 14}
+      intelligence: {base: 13}
+      aura: {base: 15}
+      will: {base: 15}
+      eyesight: {base: 12}
+      hearing: {base: 14}
+      smell: {base: 10}
+      voice: {base: 7}
+      comeliness: {base: 8}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

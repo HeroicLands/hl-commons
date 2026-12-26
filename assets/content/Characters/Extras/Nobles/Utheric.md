@@ -23,20 +23,6 @@ data:
   occupation: Dwarf High Guard
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 13
-    dex: 16
-    agl: 14
-    int: 15
-    aur: 12
-    wil: 12
-    eye: 19
-    hrg: 17
-    sml: 10
-    voi: 10
-    cml: 9
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,23 @@ hm3:
     - {shortcode: Mce, type: weapongear}
     - {shortcode: Dgr, type: weapongear}
     - {shortcode: LtCap, type: armorgear}
-  system: {species: dwarf, move: 13}
+  system:
+    species: dwarf
+    move: {base: 13}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 13}
+      dexterity: {base: 16}
+      agility: {base: 14}
+      intelligence: {base: 15}
+      aura: {base: 12}
+      will: {base: 12}
+      eyesight: {base: 19}
+      hearing: {base: 17}
+      smell: {base: 10}
+      voice: {base: 10}
+      comeliness: {base: 9}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

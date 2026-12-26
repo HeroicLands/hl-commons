@@ -23,20 +23,6 @@ data:
   occupation: Lexicographer
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 13
-    dex: 13
-    agl: 14
-    int: 16
-    aur: 8
-    wil: 15
-    eye: 11
-    hrg: 11
-    sml: 11
-    voi: 11
-    cml: 7
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: writingkitportable, type: miscgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 17}
+  system:
+    species: human
+    move: {base: 17}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 13}
+      dexterity: {base: 13}
+      agility: {base: 14}
+      intelligence: {base: 16}
+      aura: {base: 8}
+      will: {base: 15}
+      eyesight: {base: 11}
+      hearing: {base: 11}
+      smell: {base: 11}
+      voice: {base: 11}
+      comeliness: {base: 7}
+      morality: {base: 12}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

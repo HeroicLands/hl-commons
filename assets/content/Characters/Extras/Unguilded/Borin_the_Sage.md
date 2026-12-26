@@ -23,20 +23,6 @@ data:
   occupation: Sage/Tutor
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 15
-    dex: 15
-    agl: 17
-    int: 14
-    aur: 10
-    wil: 6
-    eye: 9
-    hrg: 9
-    sml: 11
-    voi: 10
-    cml: 11
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 150, weight: 3}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 15}
+      dexterity: {base: 15}
+      agility: {base: 17}
+      intelligence: {base: 14}
+      aura: {base: 10}
+      will: {base: 6}
+      eyesight: {base: 9}
+      hearing: {base: 9}
+      smell: {base: 11}
+      voice: {base: 10}
+      comeliness: {base: 11}
+      morality: {base: 7}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

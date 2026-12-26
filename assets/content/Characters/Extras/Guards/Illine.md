@@ -23,20 +23,6 @@ data:
   occupation: Feudal Guardsman, Light
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 14
-    dex: 7
-    agl: 15
-    int: 12
-    aur: 13
-    wil: 14
-    eye: 5
-    hrg: 15
-    sml: 9
-    voi: 16
-    cml: 12
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 17}
+  system:
+    species: human
+    move: {base: 17}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 14}
+      dexterity: {base: 7}
+      agility: {base: 15}
+      intelligence: {base: 12}
+      aura: {base: 13}
+      will: {base: 14}
+      eyesight: {base: 5}
+      hearing: {base: 15}
+      smell: {base: 9}
+      voice: {base: 16}
+      comeliness: {base: 12}
+      morality: {base: 6}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

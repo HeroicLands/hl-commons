@@ -23,20 +23,6 @@ data:
   occupation: Shaman
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 16
-    dex: 17
-    agl: 16
-    int: 12
-    aur: 5
-    wil: 13
-    eye: 11
-    hrg: 13
-    sml: 15
-    voi: 12
-    cml: 8
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -114,7 +100,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: ropehempperft330lbcap, type: miscgear}
-  system: {species: human, move: 13}
+  system:
+    species: human
+    move: {base: 13}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 16}
+      dexterity: {base: 17}
+      agility: {base: 16}
+      intelligence: {base: 12}
+      aura: {base: 5}
+      will: {base: 13}
+      eyesight: {base: 11}
+      hearing: {base: 13}
+      smell: {base: 15}
+      voice: {base: 12}
+      comeliness: {base: 8}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

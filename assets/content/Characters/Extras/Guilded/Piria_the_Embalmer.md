@@ -23,20 +23,6 @@ data:
   occupation: Embalmer
 hm3:
   type: character
-  attributes:
-    str: 3
-    sta: 13
-    dex: 14
-    agl: 17
-    int: 13
-    aur: 7
-    wil: 8
-    eye: 15
-    hrg: 7
-    sml: 12
-    voi: 12
-    cml: 11
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -99,7 +85,23 @@ hm3:
     - {shortcode: RCap, type: armorgear}
     - {shortcode: tankardpew, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 15}
+  system:
+    species: human
+    move: {base: 15}
+    abilities:
+      strength: {base: 3}
+      stamina: {base: 13}
+      dexterity: {base: 14}
+      agility: {base: 17}
+      intelligence: {base: 13}
+      aura: {base: 7}
+      will: {base: 8}
+      eyesight: {base: 15}
+      hearing: {base: 7}
+      smell: {base: 12}
+      voice: {base: 12}
+      comeliness: {base: 11}
+      morality: {base: 7}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 3}}

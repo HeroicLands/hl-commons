@@ -23,20 +23,6 @@ data:
   occupation: Thespian
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 12
-    dex: 10
-    agl: 17
-    int: 15
-    aur: 9
-    wil: 8
-    eye: 14
-    hrg: 15
-    sml: 17
-    voi: 16
-    cml: 13
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,23 @@ hm3:
       system: {value: 50, weight: 2}
     - {shortcode: spoonpewte, type: miscgear}
     - {shortcode: tankardpew, type: miscgear}
-  system: {species: human, move: 15}
+  system:
+    species: human
+    move: {base: 15}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 12}
+      dexterity: {base: 10}
+      agility: {base: 17}
+      intelligence: {base: 15}
+      aura: {base: 9}
+      will: {base: 8}
+      eyesight: {base: 14}
+      hearing: {base: 15}
+      smell: {base: 17}
+      voice: {base: 16}
+      comeliness: {base: 13}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}

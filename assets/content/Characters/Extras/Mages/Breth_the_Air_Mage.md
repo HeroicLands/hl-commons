@@ -23,20 +23,6 @@ data:
   occupation: Mage/Air****
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 15
-    dex: 11
-    agl: 10
-    int: 17
-    aur: 17
-    wil: 15
-    eye: 9
-    hrg: 13
-    sml: 10
-    voi: 12
-    cml: 8
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -115,7 +101,23 @@ hm3:
     - {shortcode: writingkitportable, type: miscgear}
     - {shortcode: spoonpewte, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-  system: {species: human, move: 9}
+  system:
+    species: human
+    move: {base: 9}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 15}
+      dexterity: {base: 11}
+      agility: {base: 10}
+      intelligence: {base: 17}
+      aura: {base: 17}
+      will: {base: 15}
+      eyesight: {base: 9}
+      hearing: {base: 13}
+      smell: {base: 10}
+      voice: {base: 12}
+      comeliness: {base: 8}
+      morality: {base: 10}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

@@ -23,20 +23,6 @@ data:
   occupation: Ostler
 hm3:
   type: character
-  attributes:
-    str: 2
-    sta: 11
-    dex: 14
-    agl: 11
-    int: 14
-    aur: 12
-    wil: 15
-    eye: 15
-    hrg: 12
-    sml: 8
-    voi: 12
-    cml: 8
-    mor: 18
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -94,7 +80,23 @@ hm3:
     - {shortcode: brushhair, type: miscgear}
     - {shortcode: pipesmokin, type: miscgear}
     - {shortcode: tankardpew, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 2}
+      stamina: {base: 11}
+      dexterity: {base: 14}
+      agility: {base: 11}
+      intelligence: {base: 14}
+      aura: {base: 12}
+      will: {base: 15}
+      eyesight: {base: 15}
+      hearing: {base: 12}
+      smell: {base: 8}
+      voice: {base: 12}
+      comeliness: {base: 8}
+      morality: {base: 18}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 3}}

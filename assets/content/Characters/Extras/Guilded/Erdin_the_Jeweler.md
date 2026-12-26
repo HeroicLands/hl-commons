@@ -23,20 +23,6 @@ data:
   occupation: Jeweler
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 9
-    dex: 15
-    agl: 11
-    int: 14
-    aur: 11
-    wil: 12
-    eye: 14
-    hrg: 12
-    sml: 10
-    voi: 15
-    cml: 11
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -93,7 +79,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: WCap, type: armorgear}
     - {shortcode: tankardwooden, type: miscgear}
-  system: {species: human, move: 7}
+  system:
+    species: human
+    move: {base: 7}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 9}
+      dexterity: {base: 15}
+      agility: {base: 11}
+      intelligence: {base: 14}
+      aura: {base: 11}
+      will: {base: 12}
+      eyesight: {base: 14}
+      hearing: {base: 12}
+      smell: {base: 10}
+      voice: {base: 15}
+      comeliness: {base: 11}
+      morality: {base: 9}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 18}}

@@ -23,20 +23,6 @@ data:
   occupation: Mage/Water***
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 10
-    dex: 10
-    agl: 14
-    int: 13
-    aur: 15
-    wil: 13
-    eye: 13
-    hrg: 12
-    sml: 5
-    voi: 12
-    cml: 9
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -95,7 +81,23 @@ hm3:
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: spoonwooden, type: miscgear}
     - {shortcode: tndrbx, type: miscgear}
-  system: {species: human, move: 12}
+  system:
+    species: human
+    move: {base: 12}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 10}
+      dexterity: {base: 10}
+      agility: {base: 14}
+      intelligence: {base: 13}
+      aura: {base: 15}
+      will: {base: 13}
+      eyesight: {base: 13}
+      hearing: {base: 12}
+      smell: {base: 5}
+      voice: {base: 12}
+      comeliness: {base: 9}
+      morality: {base: 8}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}

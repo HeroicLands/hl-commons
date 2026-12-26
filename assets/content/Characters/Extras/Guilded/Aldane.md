@@ -23,20 +23,6 @@ data:
   occupation: Miller/Millwright
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 18
-    dex: 10
-    agl: 9
-    int: 6
-    aur: 12
-    wil: 12
-    eye: 11
-    hrg: 6
-    sml: 14
-    voi: 16
-    cml: 13
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -92,7 +78,23 @@ hm3:
     - {shortcode: Dgr, type: weapongear}
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: WCap, type: armorgear}
-  system: {species: human, move: 11}
+  system:
+    species: human
+    move: {base: 11}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 18}
+      dexterity: {base: 10}
+      agility: {base: 9}
+      intelligence: {base: 6}
+      aura: {base: 12}
+      will: {base: 12}
+      eyesight: {base: 11}
+      hearing: {base: 6}
+      smell: {base: 14}
+      voice: {base: 16}
+      comeliness: {base: 13}
+      morality: {base: 12}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 16}}

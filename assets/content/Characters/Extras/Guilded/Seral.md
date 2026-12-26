@@ -23,20 +23,6 @@ data:
   occupation: Hideworker
 hm3:
   type: character
-  attributes:
-    str: 7
-    sta: 15
-    dex: 8
-    agl: 16
-    int: 10
-    aur: 14
-    wil: 15
-    eye: 13
-    hrg: 8
-    sml: 15
-    voi: 13
-    cml: 14
-    mor: 4
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -97,7 +83,23 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 24, weight: 5}
-  system: {species: human, move: 15}
+  system:
+    species: human
+    move: {base: 15}
+    abilities:
+      strength: {base: 7}
+      stamina: {base: 15}
+      dexterity: {base: 8}
+      agility: {base: 16}
+      intelligence: {base: 10}
+      aura: {base: 14}
+      will: {base: 15}
+      eyesight: {base: 13}
+      hearing: {base: 8}
+      smell: {base: 15}
+      voice: {base: 13}
+      comeliness: {base: 14}
+      morality: {base: 4}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 7}}

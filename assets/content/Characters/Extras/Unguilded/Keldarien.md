@@ -23,20 +23,6 @@ data:
   occupation: Scribe
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 16
-    dex: 11
-    agl: 14
-    int: 9
-    aur: 7
-    wil: 15
-    eye: 14
-    hrg: 10
-    sml: 8
-    voi: 9
-    cml: 14
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 20, weight: 0.1}
     - {shortcode: waxsealing, type: miscgear}
-  system: {species: human, move: 15}
+  system:
+    species: human
+    move: {base: 15}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 16}
+      dexterity: {base: 11}
+      agility: {base: 14}
+      intelligence: {base: 9}
+      aura: {base: 7}
+      will: {base: 15}
+      eyesight: {base: 14}
+      hearing: {base: 10}
+      smell: {base: 8}
+      voice: {base: 9}
+      comeliness: {base: 14}
+      morality: {base: 7}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 13}}

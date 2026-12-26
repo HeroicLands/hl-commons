@@ -23,20 +23,6 @@ data:
   occupation: Chieftan
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 14
-    dex: 8
-    agl: 6
-    int: 8
-    aur: 12
-    wil: 10
-    eye: 9
-    hrg: 15
-    sml: 13
-    voi: 16
-    cml: 12
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -99,7 +85,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 300, weight: 0.3125}
     - {shortcode: spoonwooden, type: miscgear}
-  system: {species: human, move: 8}
+  system:
+    species: human
+    move: {base: 8}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 14}
+      dexterity: {base: 8}
+      agility: {base: 6}
+      intelligence: {base: 8}
+      aura: {base: 12}
+      will: {base: 10}
+      eyesight: {base: 9}
+      hearing: {base: 15}
+      smell: {base: 13}
+      voice: {base: 16}
+      comeliness: {base: 12}
+      morality: {base: 15}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}

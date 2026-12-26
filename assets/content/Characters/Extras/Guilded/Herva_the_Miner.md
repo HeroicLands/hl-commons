@@ -23,20 +23,6 @@ data:
   occupation: Miner
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 7
-    dex: 7
-    agl: 10
-    int: 17
-    aur: 15
-    wil: 7
-    eye: 11
-    hrg: 12
-    sml: 14
-    voi: 9
-    cml: 12
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,23 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {value: 5, weight: 0.05}
     - {shortcode: pickminers, type: miscgear}
-  system: {species: human, move: 14}
+  system:
+    species: human
+    move: {base: 14}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 7}
+      dexterity: {base: 7}
+      agility: {base: 10}
+      intelligence: {base: 17}
+      aura: {base: 15}
+      will: {base: 7}
+      eyesight: {base: 11}
+      hearing: {base: 12}
+      smell: {base: 14}
+      voice: {base: 9}
+      comeliness: {base: 12}
+      morality: {base: 13}
 sohl:
   items:
     - {model: commons-sohl-attribute-str, system: {scoreBase: 16}}
