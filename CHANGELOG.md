@@ -1,5 +1,25 @@
 # hl-commons
 
+## 0.0.3
+
+**Content and notes**
+
+- Authors find the boiled-leather armor and its crafting notes under the name Courbuli.
+- The generic characters' HârnMaster 3 actors carry their thirteen abilities and their movement where HârnMaster 3 reads them.
+- Gear that matches a HârnMaster 3 catalogue item carries its HM3 statistics, so an HM3 world gets the catalogue's prices, weights, protection and weapon values.
+- Authors find the Game-Icons the notes name shipped with the module, so they show in an HM3 world as well as a SoHL one.
+- Authors find Mithral among the jewelry and the Falcastra polearm named Bill, and no longer find the Reksini whip or the Tabûri dagger, which are Hârn weapons that move to hl-harn.
+
+**Characters**
+
+- Over two thousand generic characters are added: guards, clergy, mages, nobles, guilded and unguilded folk, and serfs. Each has a HârnMaster 3 actor and a Song of Heroic Lands actor, in the new `actors-hm3` and `actors-sohl` packs.
+- A Basic Folk character template is added.
+
+**Skills**
+
+- Nine deity skills are added for HârnMaster 3: Pyron, Venusia, Fabricus, Honoria, Necrion, Noctis, Terrena, Tempestor and Somniar.
+- Seven school skills are added for HârnMaster 3: Fire, Water, Metal, Air, Earth, Psyche and Aether.
+
 ## 0.0.2
 
 The module adds the 16 attributes and 77 skills of Song of Heroic Lands 0.8.12, with their folders.
