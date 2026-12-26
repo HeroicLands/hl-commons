@@ -16,6 +16,15 @@ data:
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
+hm3:
+  system:
+    value: 78
+    weight: 6.6
+    material: Cloth
+    armorQuality: 0
+    locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip]
+    protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
+    size: 6
 sohl:
   system:
     material: Cloth

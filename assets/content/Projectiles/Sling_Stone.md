@@ -15,6 +15,16 @@ data:
   craft: {skill: srvl, secondary: []}
   templatePriority: 0
   packFolder: projectiles
+hm3:
+  system:
+    value: 0
+    weight: 0.1
+    assocSkill: Sling
+    weaponQuality: 0
+    weaponAspect: Blunt
+    attackModifier: 0
+    range: {short: 75, medium: 150, long: 300, extreme: 600}
+    impact: {short: 4, medium: 3, long: 2, extreme: 2}
 sohl:
   traits: {ARvalue: 0, bleed: false}
   system: {impactBase: {die: 10, modifier: -1, aspect: blunt}}

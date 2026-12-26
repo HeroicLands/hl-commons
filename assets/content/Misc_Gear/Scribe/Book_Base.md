@@ -15,6 +15,7 @@ data:
   craft: {skill: hide, secondary: [], cost: 5, time: 40}
   templatePriority: 0
   packFolder: scribe
+hm3: {system: {}}
 sohl: {}
 ---
 

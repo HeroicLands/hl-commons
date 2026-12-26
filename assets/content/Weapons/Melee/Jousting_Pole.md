@@ -14,6 +14,17 @@ data:
   craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    weight: 8
+    assocSkill: Polearm
+    weaponQuality: 8
+    attack: 25
+    defense: 5
+    attackModifier: -25
+    blunt: 3
+    edged: -1
+    piercing: 0
 sohl:
   system:
     heftBase: 16

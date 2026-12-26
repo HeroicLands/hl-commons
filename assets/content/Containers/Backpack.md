@@ -14,6 +14,7 @@ data:
   craft: {skill: hide, secondary: [], cost: 18, time: 30}
   templatePriority: 0
   packFolder: containers
+hm3: {system: {value: 30, capacity: {max: 15}}}
 sohl: {system: {maxCapacityBase: 30}}
 ---
 

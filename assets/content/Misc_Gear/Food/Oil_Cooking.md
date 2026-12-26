@@ -15,6 +15,7 @@ data:
   craft: {skill: cook, secondary: []}
   templatePriority: 0
   packFolder: food
+hm3: {system: {weight: 10, notes: per gal.}}
 sohl: {}
 ---
 

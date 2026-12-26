@@ -15,6 +15,7 @@ data:
   craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: stone
+hm3: {system: {}}
 sohl: {}
 ---
 

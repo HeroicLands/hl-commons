@@ -15,6 +15,16 @@ data:
   craft: {skill: wood, secondary: [txtl]}
   templatePriority: 0
   packFolder: projectiles
+hm3:
+  system:
+    value: 1.25
+    weight: 0.2
+    assocSkill: Blowgun
+    weaponQuality: 10
+    weaponAspect: Piercing
+    attackModifier: 0
+    range: {short: 25, medium: 50, long: 100, extreme: 200}
+    impact: {short: 0, medium: 0, long: 0, extreme: 0}
 sohl:
   traits: {ARvalue: 2, bleed: false}
   system: {impactBase: {die: 4, modifier: -2, aspect: piercing}}

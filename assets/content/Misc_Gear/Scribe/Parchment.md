@@ -15,6 +15,7 @@ data:
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: scribe
+hm3: {system: {notes: per page}}
 sohl: {}
 ---
 

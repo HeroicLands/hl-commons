@@ -15,6 +15,7 @@ data:
   craft: {skill: mnrl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
+hm3: {system: {value: 2665, weight: 1, notes: per lb.}}
 sohl: {}
 ---
 

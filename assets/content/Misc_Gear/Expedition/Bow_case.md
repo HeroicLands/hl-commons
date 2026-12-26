@@ -15,6 +15,7 @@ data:
   craft: {skill: hide, secondary: [], cost: 10, time: 20}
   templatePriority: 0
   packFolder: expedition
+hm3: {system: {}}
 sohl: {}
 ---
 

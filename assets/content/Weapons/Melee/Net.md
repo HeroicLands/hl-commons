@@ -14,6 +14,17 @@ data:
   craft: {skill: txtl, secondary: [mtlc]}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    value: 48
+    assocSkill: Net
+    weaponQuality: 9
+    attack: 20
+    defense: 0
+    attackModifier: 0
+    blunt: 2
+    edged: -1
+    piercing: 1
 sohl:
   system:
     heftBase: 12

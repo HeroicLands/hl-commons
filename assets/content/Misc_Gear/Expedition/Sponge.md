@@ -15,6 +15,7 @@ data:
   craft: {skill: srvl, secondary: []}
   templatePriority: 0
   packFolder: expedition
+hm3: {system: {}}
 sohl: {}
 ---
 

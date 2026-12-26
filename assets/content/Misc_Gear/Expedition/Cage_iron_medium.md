@@ -15,6 +15,7 @@ data:
   craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: expedition
+hm3: {system: {notes: 24 cu. ft.}}
 sohl: {}
 ---
 

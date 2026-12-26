@@ -15,6 +15,7 @@ data:
   craft: {skill: txtl, secondary: [], cost: 432, time: 15}
   templatePriority: 0
   packFolder: expedition
+hm3: {system: {notes: "7 ft. diameter, 3 man capacity"}}
 sohl: {}
 ---
 

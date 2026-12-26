@@ -15,6 +15,7 @@ data:
   craft: {skill: agri, secondary: []}
   templatePriority: 0
   packFolder: food
+hm3: {system: {notes: per oz.}}
 sohl: {}
 ---
 

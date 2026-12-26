@@ -14,6 +14,16 @@ data:
   craft: {skill: mtlc, secondary: [wood]}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    assocSkill: Axe
+    weaponQuality: 9
+    attack: 5
+    defense: 5
+    attackModifier: 0
+    blunt: 1
+    edged: 4
+    piercing: 3
 sohl:
   system:
     heftBase: 9

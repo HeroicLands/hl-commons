@@ -14,6 +14,16 @@ data:
   craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    assocSkill: Club
+    weaponQuality: 9
+    attack: 15
+    defense: 5
+    attackModifier: 0
+    blunt: 4
+    edged: -1
+    piercing: 3
 sohl:
   system:
     heftBase: 11

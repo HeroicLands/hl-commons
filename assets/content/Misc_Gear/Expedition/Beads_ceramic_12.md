@@ -15,6 +15,7 @@ data:
   craft: {skill: cmcs, secondary: []}
   templatePriority: 0
   packFolder: expedition
+hm3: {system: {weight: 2.7}}
 sohl: {}
 ---
 

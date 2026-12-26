@@ -16,6 +16,15 @@ data:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
+hm3:
+  system:
+    value: 50
+    weight: 1.6
+    material: Plate
+    armorQuality: 0
+    locations: []
+    protection: {blunt: 6, edged: 10, piercing: 6, fire: 2}
+    size: 6
 sohl:
   system:
     material: Plate

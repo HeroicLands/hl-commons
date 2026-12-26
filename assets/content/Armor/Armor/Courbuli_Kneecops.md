@@ -16,6 +16,14 @@ data:
   craft: {skill: wpnc, secondary: [hide]}
   templatePriority: 0
   packFolder: armorarmor
+hm3:
+  system:
+    weight: 0.8
+    material: Kurbul
+    armorQuality: 0
+    locations: [Knee]
+    protection: {blunt: 4, edged: 5, piercing: 4, fire: 3}
+    size: 6
 sohl:
   system:
     material: Courbuli

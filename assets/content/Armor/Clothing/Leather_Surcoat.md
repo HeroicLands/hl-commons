@@ -16,6 +16,15 @@ data:
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
+hm3:
+  system:
+    value: 212
+    weight: 10.6
+    material: Leather
+    armorQuality: 0
+    locations: [Shoulder, Thorax, Abdomen, Hip, Groin, Thigh]
+    protection: {blunt: 2, edged: 4, piercing: 3, fire: 3}
+    size: 6
 sohl:
   system:
     material: Leather

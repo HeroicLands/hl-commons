@@ -15,6 +15,7 @@ data:
   craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: tack
+hm3: {system: {weight: 1.5}}
 sohl: {}
 ---
 

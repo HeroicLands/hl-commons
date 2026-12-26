@@ -15,6 +15,7 @@ data:
   craft: {skill: brew, secondary: []}
   templatePriority: 0
   packFolder: spirits
+hm3: {system: {value: 31, weight: 88}}
 sohl: {}
 ---
 

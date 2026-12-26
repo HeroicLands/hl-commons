@@ -15,6 +15,7 @@ data:
   craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: cash
+hm3: {system: {value: 0.004, weight: 0.1}}
 sohl: {}
 ---
 

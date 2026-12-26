@@ -15,6 +15,7 @@ data:
   craft: {skill: lock, secondary: [mtlc]}
   templatePriority: 0
   packFolder: expedition
+hm3: {system: {}}
 sohl: {}
 ---
 

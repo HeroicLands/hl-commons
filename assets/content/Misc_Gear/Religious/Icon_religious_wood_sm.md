@@ -15,6 +15,7 @@ data:
   craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: religious
+hm3: {system: {}}
 sohl: {}
 ---
 

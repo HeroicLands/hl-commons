@@ -15,6 +15,7 @@ data:
   craft: {skill: txtl, secondary: [], cost: 72, time: 16}
   templatePriority: 0
   packFolder: expedition
+hm3: {system: {notes: cool}}
 sohl: {}
 ---
 

@@ -15,6 +15,7 @@ data:
   craft: {skill: srvl, secondary: []}
   templatePriority: 0
   packFolder: natural
+hm3: {system: {weight: 0, notes: "* at least"}}
 sohl: {}
 ---
 

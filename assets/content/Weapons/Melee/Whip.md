@@ -14,6 +14,16 @@ data:
   craft: {skill: hide, secondary: [], cost: 4, time: 25}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    assocSkill: Whip
+    weaponQuality: 9
+    attack: 25
+    defense: 5
+    attackModifier: 0
+    blunt: 2
+    edged: 1
+    piercing: -1
 sohl:
   system:
     heftBase: 9

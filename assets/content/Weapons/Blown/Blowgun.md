@@ -13,6 +13,17 @@ data:
   durability: 8
   templatePriority: null
   packFolder: weapons
+hm3:
+  system:
+    value: 12
+    assocSkill: Blowgun
+    weaponQuality: 8
+    attack: 5
+    defense: 5
+    attackModifier: 0
+    blunt: 1
+    edged: -1
+    piercing: -1
 sohl:
   system:
     heftBase: 10

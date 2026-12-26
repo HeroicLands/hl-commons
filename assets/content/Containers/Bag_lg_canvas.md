@@ -14,6 +14,7 @@ data:
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: containers
+hm3: {system: {value: 20, weight: 3, capacity: {max: 20}}}
 sohl: {system: {maxCapacityBase: 20}}
 ---
 

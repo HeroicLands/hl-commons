@@ -14,6 +14,17 @@ data:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    value: 0
+    assocSkill: Flail
+    weaponQuality: 11
+    attack: 25
+    defense: 10
+    attackModifier: -20
+    blunt: 9
+    edged: -1
+    piercing: 6
 sohl:
   system:
     heftBase: 17

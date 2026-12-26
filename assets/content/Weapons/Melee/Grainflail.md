@@ -14,6 +14,18 @@ data:
   craft: {skill: mtlc, secondary: [wood]}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    value: 12
+    weight: 2
+    assocSkill: Flail
+    weaponQuality: 9
+    attack: 20
+    defense: 5
+    attackModifier: 0
+    blunt: 5
+    edged: -1
+    piercing: -1
 sohl:
   system:
     heftBase: 11

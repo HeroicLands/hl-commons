@@ -14,6 +14,18 @@ data:
   craft: {skill: hide, secondary: [wood]}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    value: 12
+    weight: 1
+    assocSkill: Sling
+    weaponQuality: 10
+    attack: 5
+    defense: 0
+    attackModifier: -10
+    blunt: 1
+    edged: -1
+    piercing: -1
 sohl:
   system:
     heftBase: 11

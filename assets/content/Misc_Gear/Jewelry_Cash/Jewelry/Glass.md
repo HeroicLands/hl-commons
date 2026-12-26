@@ -15,6 +15,7 @@ data:
   craft: {skill: glas, secondary: []}
   templatePriority: 0
   packFolder: jewelry
+hm3: {system: {notes: per oz.}}
 sohl: {}
 ---
 

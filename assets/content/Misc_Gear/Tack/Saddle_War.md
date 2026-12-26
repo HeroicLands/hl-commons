@@ -15,6 +15,7 @@ data:
   craft: {skill: hide, secondary: [], cost: 36, time: 300}
   templatePriority: 0
   packFolder: tack
+hm3: {system: {value: 250}}
 sohl: {}
 ---
 

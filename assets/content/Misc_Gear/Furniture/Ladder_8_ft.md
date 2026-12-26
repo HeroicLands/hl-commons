@@ -15,6 +15,7 @@ data:
   craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: furniture
+hm3: {system: {notes: "8 ft. long, 400 lb. capacity"}}
 sohl: {}
 ---
 

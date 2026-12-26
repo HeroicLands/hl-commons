@@ -15,6 +15,7 @@ data:
   craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: cooking
+hm3: {system: {value: 0.75, weight: 0.25}}
 sohl: {}
 ---
 

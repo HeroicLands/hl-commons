@@ -15,6 +15,7 @@ data:
   craft: {skill: anmcft, secondary: []}
   templatePriority: 0
   packFolder: lighting
+hm3: {system: {notes: 8 hr. duration}}
 sohl: {}
 ---
 

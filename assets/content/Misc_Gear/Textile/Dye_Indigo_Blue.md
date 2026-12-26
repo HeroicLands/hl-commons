@@ -15,6 +15,7 @@ data:
   craft: {skill: herb, secondary: []}
   templatePriority: 0
   packFolder: textile
+hm3: {system: {notes: per oz.}}
 sohl: {}
 ---
 

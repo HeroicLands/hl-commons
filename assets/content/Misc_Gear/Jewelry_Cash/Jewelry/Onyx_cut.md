@@ -15,6 +15,7 @@ data:
   craft: {skill: jewl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
+hm3: {system: {notes: per ct.}}
 sohl: {}
 ---
 

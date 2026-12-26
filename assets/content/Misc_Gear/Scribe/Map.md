@@ -15,6 +15,7 @@ data:
   craft: {skill: draw, secondary: []}
   templatePriority: 0
   packFolder: scribe
+hm3: {system: {notes: "* cost is minimum"}}
 sohl: {}
 ---
 

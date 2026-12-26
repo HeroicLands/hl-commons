@@ -14,6 +14,16 @@ data:
   craft: {skill: mtlc, secondary: [wood]}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    assocSkill: Dagger
+    weaponQuality: 10
+    attack: 5
+    defense: 0
+    attackModifier: 0
+    blunt: 0
+    edged: 1
+    piercing: 4
 sohl:
   system:
     heftBase: 6

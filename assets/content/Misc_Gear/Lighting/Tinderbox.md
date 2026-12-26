@@ -15,6 +15,7 @@ data:
   craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: lighting
+hm3: {system: {}}
 sohl: {}
 ---
 

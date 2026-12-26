@@ -15,6 +15,7 @@ data:
   craft: {skill: jewl, secondary: []}
   templatePriority: 0
   packFolder: scribe
+hm3: {system: {}}
 sohl: {}
 ---
 

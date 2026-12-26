@@ -15,6 +15,7 @@ data:
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: expedition
+hm3: {system: {weight: 0, notes: Cost is 10% of the weapon it holds}}
 sohl: {}
 ---
 

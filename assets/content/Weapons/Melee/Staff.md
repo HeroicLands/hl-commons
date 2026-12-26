@@ -14,6 +14,17 @@ data:
   craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    value: 36
+    assocSkill: Spear
+    weaponQuality: 11
+    attack: 20
+    defense: 15
+    attackModifier: -10
+    blunt: 4
+    edged: -1
+    piercing: -1
 sohl:
   system:
     heftBase: 12

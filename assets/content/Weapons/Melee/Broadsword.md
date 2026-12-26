@@ -14,6 +14,17 @@ data:
   craft: {skill: wpnc, secondary: [mtlc, mnrl], cost: 12, time: 240}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    value: 150
+    assocSkill: Sword
+    weaponQuality: 12
+    attack: 15
+    defense: 10
+    attackModifier: 0
+    blunt: 3
+    edged: 5
+    piercing: 3
 sohl:
   system:
     heftBase: 10

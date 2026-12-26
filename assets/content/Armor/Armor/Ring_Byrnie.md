@@ -16,6 +16,15 @@ data:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
+hm3:
+  system:
+    value: 308
+    weight: 17.6
+    material: Ring
+    armorQuality: 0
+    locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip, Groin]
+    protection: {blunt: 3, edged: 6, piercing: 4, fire: 3}
+    size: 6
 sohl:
   system:
     material: Ring

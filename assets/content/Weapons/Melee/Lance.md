@@ -14,6 +14,17 @@ data:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
+hm3:
+  system:
+    weight: 8
+    assocSkill: Polearm
+    weaponQuality: 11
+    attack: 25
+    defense: 5
+    attackModifier: -15
+    blunt: 4
+    edged: -1
+    piercing: 8
 sohl:
   system:
     heftBase: 17

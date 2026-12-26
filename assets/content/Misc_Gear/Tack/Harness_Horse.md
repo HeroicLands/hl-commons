@@ -15,6 +15,7 @@ data:
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: tack
+hm3: {system: {value: 20}}
 sohl: {}
 ---
 

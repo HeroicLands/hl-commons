@@ -16,6 +16,15 @@ data:
   craft: {skill: wpnc, secondary: [hide, mtlc]}
   templatePriority: 0
   packFolder: armorarmor
+hm3:
+  system:
+    value: 280
+    weight: 19.6
+    material: Scale
+    armorQuality: 0
+    locations: [Shoulder, Thorax, Abdomen]
+    protection: {blunt: 5, edged: 9, piercing: 4, fire: 5}
+    size: 6
 sohl:
   system:
     material: Scale

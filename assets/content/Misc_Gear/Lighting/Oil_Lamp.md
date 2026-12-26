@@ -15,6 +15,7 @@ data:
   craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: lighting
+hm3: {system: {notes: "per gal., 256 hr. duration"}}
 sohl: {}
 ---
 

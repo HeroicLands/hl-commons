@@ -16,6 +16,15 @@ data:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
+hm3:
+  system:
+    value: 990
+    weight: 33
+    material: Mail
+    armorQuality: 0
+    locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen, Hip, Groin, Thigh]
+    protection: {blunt: 2, edged: 8, piercing: 5, fire: 1}
+    size: 6
 sohl:
   system:
     material: Mail
