@@ -1,7 +1,9 @@
 /*
- * Copyright (c) 2026 Tom Rodriguez ("Toasty") — <toasty@heroiclands.org>
+ * This file is part of HeroicLands.
+ * Copyright (c) 2026-2027 Tom Rodriguez ("Toasty") — <toasty@heroiclands.org>
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
+
 // The public site is built by the npm script the deploy workflow names. These
 // checks run that script through npm with `run-s` and `package-build` replaced
 // by recorders, so they prove what npm forwards to the site build without
