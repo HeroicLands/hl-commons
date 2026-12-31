@@ -1,5 +1,13 @@
 # hl-commons
 
+## 0.0.5
+
+Update package-build to 25.13.34.
+
+Update package-build to 25.13.35.
+
+Update the file headers to 2027.
+
 ## 0.0.4
 
 **Content and notes**
